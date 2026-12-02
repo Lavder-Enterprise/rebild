@@ -1,0 +1,78 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/CotEditor",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "CotEditor-Sparkle"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 27B52"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "release-process",
+      "text": "no workflow or script in the repository builds the release: how it is built is not written down here",
+      "where": ""
+    },
+    {
+      "kind": "schemes",
+      "text": "several schemes archive an app: CotEditor-Sparkle, CotEditor; proposed CotEditor-Sparkle",
+      "where": ""
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "CotEditor-Sparkle",
+        "container": "CotEditor.xcodeproj",
+        "archive_configuration": "Release-Sparkle",
+        "products": [
+          "CotEditor.app"
+        ],
+        "archives_app": true
+      },
+      {
+        "scheme": "CotEditor",
+        "container": "CotEditor.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "CotEditor.app"
+        ],
+        "archives_app": true
+      },
+      {
+        "scheme": "Update Help Index",
+        "container": "CotEditor.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "Update Help Index"
+        ],
+        "archives_app": false
+      }
+    ],
+    "archive_commands": [],
+    "make_targets_run_by_release_workflows": [],
+    "xcode_versions_in_ci": [
+      "27.0"
+    ],
+    "runners": [
+      "xcode-27"
+    ],
+    "files_read": [
+      ".github/workflows/codeql.yml",
+      ".github/workflows/test.yml",
+      "scripts/removeTreeSitterBundles.sh",
+      "scripts/updateHelpindex.sh",
+      "Scripts/removeTreeSitterBundles.sh",
+      "Scripts/updateHelpindex.sh"
+    ]
+  },
+  "model": null
+}

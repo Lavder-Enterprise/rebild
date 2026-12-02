@@ -1,0 +1,258 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "CotEditor_7.2.0.dmg",
+      "digest": {
+        "sha256": "7df697c2108e55c1431b6f4563128e1fcb436ee56a7156df9c2846a573d42a27"
+      }
+    }
+  ],
+  "predicateType": "https://github.com/Lavder-Enterprise/rebild/blob/main/docs/attestation-v0.1.md",
+  "predicate": {
+    "verifier": {
+      "id": "https://github.com/Lavder-Enterprise/rebild",
+      "version": "0.2.0"
+    },
+    "signed": false,
+    "verdict": "different",
+    "app": {
+      "name": "CotEditor.app",
+      "bundleId": "com.coteditor.CotEditor",
+      "version": "7.2.0",
+      "build": "860",
+      "architectures": [
+        "x86_64",
+        "arm64"
+      ],
+      "cdhash": {
+        "x86_64": "f08a802e2e802efeaad99d6cb2637b56f240bfd3",
+        "arm64": "39f23bc1fcdfdd8315d4c29f4a95a9baeaad03dd"
+      }
+    },
+    "release": {
+      "signedBy": "Developer ID Application: Mineko IMANISHI (HT3Z3A72WZ)",
+      "teamId": "HT3Z3A72WZ",
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      },
+      "toolchain": {
+        "BuildMachineOSBuild": "26B131",
+        "DTSDKBuild": "26B118",
+        "DTXcodeBuild": "27B52"
+      },
+      "built": "2026-11-23T12:42:46Z"
+    },
+    "source": {
+      "uri": "git+https://github.com/coteditor/CotEditor@7.2.0",
+      "commit": "ffa336f08dc7627c32059f23a3868b52ec696851"
+    },
+    "rebuild": {
+      "started": "2026-12-02T08:37:56+0100",
+      "seconds": 363.2,
+      "recipe": {
+        "xcodebuild": {
+          "scheme": "CotEditor-Sparkle",
+          "configuration": null,
+          "action": "archive"
+        }
+      },
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "toolchainMatches": true,
+      "sourceRootLength": 46,
+      "packages": [
+        {
+          "identity": "sparkle",
+          "version": "2.10.1",
+          "revision": "ab7d71291238df6e0492143b120c9b696a35f603"
+        },
+        {
+          "identity": "swift-argument-parser",
+          "version": "1.8.2",
+          "revision": "6a52f3251125d74daf04fcbd5e6f08a75d074382"
+        },
+        {
+          "identity": "swift-numerics",
+          "version": "1.1.1",
+          "revision": "0c0290ff6b24942dadb83a929ffaaa1481df04a2"
+        },
+        {
+          "identity": "swift-tree-sitter",
+          "version": "0.10.0",
+          "revision": "f97df585296977d8fcaf644cbde567151d1367b8"
+        },
+        {
+          "identity": "swiftlintplugins",
+          "version": "0.65.1",
+          "revision": "ef7d692fc6706e8f5628e26bcafaefa445c58a97"
+        },
+        {
+          "identity": "tree-sitter",
+          "version": "0.25.10",
+          "revision": "da6fe9beb4f7f67beb75914ca8e0d48ae48d6406"
+        },
+        {
+          "identity": "tree-sitter-bash",
+          "version": "0.25.1",
+          "revision": "a06c2e4415e9bc0346c6b86d401879ffb44058f7"
+        },
+        {
+          "identity": "tree-sitter-c",
+          "version": "0.24.2",
+          "revision": "b780e47fc780ddc8da13afa35a3f4ed5c157823d"
+        },
+        {
+          "identity": "tree-sitter-c-sharp",
+          "version": "0.24.0",
+          "revision": "d4bbe18103c3380c6454085e589d2610938da142"
+        },
+        {
+          "identity": "tree-sitter-cpp",
+          "version": "0.23.4",
+          "revision": "f41e1a044c8a84ea9fa8577fdd2eab92ec96de02"
+        },
+        {
+          "identity": "tree-sitter-css",
+          "version": null,
+          "revision": "c094c8650aebcb653b51152f6cc13853b8db1a6f"
+        },
+        {
+          "identity": "tree-sitter-go",
+          "version": "0.25.0",
+          "revision": "1547678a9da59885853f5f5cc8a99cc203fa2e2c"
+        },
+        {
+          "identity": "tree-sitter-html",
+          "version": "0.23.2",
+          "revision": "5a5ca8551a179998360b4a4ca2c0f366a35acc03"
+        },
+        {
+          "identity": "tree-sitter-java",
+          "version": "0.23.5",
+          "revision": "94703d5a6bed02b98e438d7cad1136c01a60ba2c"
+        },
+        {
+          "identity": "tree-sitter-javascript",
+          "version": null,
+          "revision": "0f459c8e007c8ab6488577e0877ee27df0ddcdfc"
+        },
+        {
+          "identity": "tree-sitter-kotlin",
+          "version": "0.3.8",
+          "revision": "e1a2d5ad1f61f5740677183cd4125bb071cd2f30"
+        },
+        {
+          "identity": "tree-sitter-latex",
+          "version": null,
+          "revision": "e27d10e475cb091fb15df58a0d055ff6464e6024"
+        },
+        {
+          "identity": "tree-sitter-lua",
+          "version": null,
+          "revision": "2dd49fe55355fadbf6be2f733b4957646bb96fe6"
+        },
+        {
+          "identity": "tree-sitter-make",
+          "version": "1.1.1",
+          "revision": "5e9e8f8ff3387b0edcaa90f46ddf3629f4cfeb1d"
+        },
+        {
+          "identity": "tree-sitter-markdown",
+          "version": "0.5.4",
+          "revision": "41ff24a6c775492c543b09228aeb98d1cd2b3a0f"
+        },
+        {
+          "identity": "tree-sitter-php",
+          "version": "0.25.2",
+          "revision": "c1e13490bd656b8869cd47e6f74997ed46750a08"
+        },
+        {
+          "identity": "tree-sitter-python",
+          "version": null,
+          "revision": "42b752e6e26c901f39e96fb0163bbdd4a36058a4"
+        },
+        {
+          "identity": "tree-sitter-ruby",
+          "version": "0.23.1",
+          "revision": "71bd32fb7607035768799732addba884a37a6210"
+        },
+        {
+          "identity": "tree-sitter-rust",
+          "version": "0.24.2",
+          "revision": "77a3747266f4d621d0757825e6b11edcbf991ca5"
+        },
+        {
+          "identity": "tree-sitter-scala",
+          "version": "0.26.13",
+          "revision": "e8728b1c62ea096c753a9a70325f77ebbf2192de"
+        },
+        {
+          "identity": "tree-sitter-sql",
+          "version": null,
+          "revision": "2d088525f3f986108d969dab526a0d7129281e24"
+        },
+        {
+          "identity": "tree-sitter-swift",
+          "version": null,
+          "revision": "82bb3a533e0801fd2bbaa11dc49676e10bf41948"
+        },
+        {
+          "identity": "tree-sitter-typescript",
+          "version": "0.23.2",
+          "revision": "f975a621f4e7f532fe322e13c4f79495e0a7b2e7"
+        },
+        {
+          "identity": "wfcolorcode",
+          "version": "4.0.2",
+          "revision": "4c0805e432240f315fb94c7875c992a22f78898b"
+        },
+        {
+          "identity": "yams",
+          "version": "6.2.2",
+          "revision": "a27b21e0c81c5bf42049b897a62aaf387e80f279"
+        }
+      ],
+      "packagesPinned": true,
+      "packagesBefore": null,
+      "attempts": 2
+    },
+    "comparison": {
+      "files": 1940,
+      "identical": 1931,
+      "different": 9,
+      "onlyInRelease": 0,
+      "onlyInRebuild": 0,
+      "machOFiles": 6,
+      "machODifferent": 0,
+      "byCategory": {
+        "generated": 5,
+        "resource": 4
+      },
+      "causes": [
+        "generated",
+        "nibs",
+        "scroll-bars",
+        "locale",
+        "assets",
+        "icons"
+      ],
+      "signedPages": {
+        "matching": 18204,
+        "total": 18204
+      }
+    },
+    "warnings": [
+      "--auto: the previous rebuild was different; the release was built from a source root of 46 characters, this rebuild's has 16, and with a DerivedData folder of 91 characters, this rebuild's has 32; building in /Users/Shared/rebild, where every folder has one spelling, then rebuilt"
+    ]
+  }
+}

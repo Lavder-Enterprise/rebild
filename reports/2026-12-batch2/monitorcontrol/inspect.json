@@ -1,0 +1,614 @@
+{
+  "name": "MonitorControl.app",
+  "bundle_id": "app.monitorcontrol.MonitorControl",
+  "version": "4.4.0",
+  "build": "7152",
+  "minimum_os": "10.14",
+  "toolchain": {
+    "BuildMachineOSBuild": "25G229",
+    "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+    "DTPlatformBuild": "25A352",
+    "DTPlatformName": "macosx",
+    "DTPlatformVersion": "26.0",
+    "DTSDKBuild": "25A352",
+    "DTSDKName": "macosx26.0",
+    "DTXcode": "2601",
+    "DTXcodeBuild": "17A400"
+  },
+  "notarization_ticket": true,
+  "signature": {
+    "signed": true,
+    "authority": [
+      "Developer ID Application: Istvan Toth (299YSU96J7)",
+      "Developer ID Certification Authority",
+      "Apple Root CA"
+    ],
+    "team": "299YSU96J7",
+    "identifier": "app.monitorcontrol.MonitorControl",
+    "timestamp": "15 Sep 2026 at 11:11:59",
+    "flags": "runtime"
+  },
+  "built": "2026-09-15T09:17:08Z",
+  "gatekeeper": {
+    "codesign_verify": "valid",
+    "spctl": "accepted, source=Notarized Developer ID",
+    "stapler": "ticket valid"
+  },
+  "executable": "Contents/MacOS/MonitorControl",
+  "archs": [
+    "x86_64",
+    "arm64"
+  ],
+  "cdhash": {
+    "x86_64": "55e122730608fef2fd5b753ad979bf848533c322",
+    "arm64": "6211cad750b44ecd93cb64325fe657ba760a77eb"
+  },
+  "slices": [
+    {
+      "arch": "x86_64",
+      "uuid": "891EFC30-FCBD-38E4-976A-C60F58F0BE6E",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "10.14",
+        "sdk": "26.0",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "1221.4"
+          }
+        ]
+      },
+      "signed": true
+    },
+    {
+      "arch": "arm64",
+      "uuid": "6A852864-F851-3844-9971-EFDF8EE1C9C5",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "11.0",
+        "sdk": "26.0",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "1221.4"
+          }
+        ]
+      },
+      "signed": true
+    }
+  ],
+  "leaked_paths": {
+    "count": 0,
+    "roots": [],
+    "examples": []
+  },
+  "all_build_paths": [],
+  "nested_bundles": [
+    {
+      "path": "Contents/Frameworks/Sparkle.framework",
+      "kind": "framework"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+      "kind": "app"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.Downloader.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.InstallerLauncher.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app",
+      "kind": "app"
+    },
+    {
+      "path": "Contents/Resources/Settings_Settings.bundle",
+      "kind": "bundle"
+    }
+  ],
+  "macho_files": [
+    {
+      "path": "Contents/Frameworks/libswiftAVFoundation.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftAppKit.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftCore.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftCoreAudio.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftCoreData.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftCoreFoundation.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftCoreGraphics.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftCoreImage.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftCoreMedia.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftDarwin.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftDispatch.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftFoundation.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftIOKit.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftMetal.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftObjectiveC.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftQuartzCore.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftXPC.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftos.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/libswiftsimd.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.Downloader.xpc/Contents/MacOS/org.sparkle-project.Downloader",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.InstallerLauncher.xpc/Contents/MacOS/org.sparkle-project.InstallerLauncher",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftCore.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftCoreFoundation.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftCoreGraphics.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftCoreImage.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftDarwin.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftDispatch.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftFoundation.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftIOKit.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftMetal.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftObjectiveC.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftQuartzCore.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftXPC.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftos.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftsimd.dylib",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/MacOS/MonitorControlHelper",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/MacOS/MonitorControl",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    }
+  ],
+  "input": {
+    "path": "MonitorControl/MonitorControl.4.4.0.dmg",
+    "container": "dmg",
+    "sha256": "e058da598b92f6ca674f4398c0b6fa49b3b5567ccfddccf6c6a5b23c5c625612",
+    "size": 20391423,
+    "dmg_signature": {
+      "signed": false
+    },
+    "dmg_items": [
+      ".DS_Store",
+      ".VolumeIcon.icns",
+      ".background/",
+      "Applications@ -> /Applications",
+      "MonitorControl.app/"
+    ]
+  },
+  "profile": {
+    "name": "MonitorControl.app",
+    "bundle_id": "app.monitorcontrol.MonitorControl",
+    "version": "4.4.0",
+    "build": "7152",
+    "minimum_os": "10.14",
+    "signature": {
+      "signed": true,
+      "team": "299YSU96J7",
+      "authority": "Developer ID Application: Istvan Toth (299YSU96J7)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.Downloader.xpc/Contents/MacOS/org.sparkle-project.Downloader": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.network.client": true
+      },
+      "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/MacOS/MonitorControlHelper": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.cs.allow-jit": true,
+        "com.apple.security.files.user-selected.read-only": true
+      }
+    },
+    "usage_descriptions": {},
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": "https://monitorcontrol.app/appcast2.xml",
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [
+        "MonitorControlHelper.app"
+      ],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.Downloader.xpc",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.InstallerLauncher.xpc"
+      ],
+      "background_only": true
+    },
+    "components": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework",
+        "identifier": "org.sparkle-project.Sparkle",
+        "version": "2.1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "kind": "app",
+        "identifier": "org.sparkle-project.Sparkle.Updater",
+        "version": "2.1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.Downloader.xpc",
+        "kind": "xpc",
+        "identifier": "org.sparkle-project.Downloader",
+        "version": "2.1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.InstallerLauncher.xpc",
+        "kind": "xpc",
+        "identifier": "org.sparkle-project.InstallerLauncher",
+        "version": "2.1.0"
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app",
+        "kind": "app",
+        "identifier": "app.monitorcontrol.MonitorControlHelper",
+        "version": "4.1.0"
+      },
+      {
+        "path": "Contents/Resources/Settings_Settings.bundle",
+        "kind": "bundle",
+        "identifier": "settings.Settings.resources",
+        "version": null
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AVFoundation",
+        "AppKit",
+        "ApplicationServices",
+        "Carbon",
+        "Cocoa",
+        "ColorSync",
+        "CoreAudio",
+        "CoreData",
+        "CoreDisplay",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreMedia",
+        "CoreServices",
+        "Foundation",
+        "IOKit",
+        "ImageIO",
+        "Metal",
+        "QuartzCore",
+        "Security",
+        "ServiceManagement",
+        "SwiftUI",
+        "WebKit"
+      ],
+      "private_frameworks": [
+        "DisplayServices",
+        "OSD"
+      ],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libbz2.1.0.dylib",
+        "libc++.1.dylib",
+        "libcompression.dylib",
+        "libicucore.A.dylib",
+        "libobjc.A.dylib",
+        "libxar.1.dylib",
+        "swift/libswiftAVFoundation.dylib",
+        "swift/libswiftAppKit.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreGraphics.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreMIDI.dylib",
+        "swift/libswiftCoreMedia.dylib",
+        "swift/libswiftDarwin.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftFoundation.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftOSLog.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftSpatial.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "Sparkle",
+        "libswiftAVFoundation.dylib",
+        "libswiftAppKit.dylib",
+        "libswiftCore.dylib",
+        "libswiftCoreAudio.dylib",
+        "libswiftCoreData.dylib",
+        "libswiftCoreFoundation.dylib",
+        "libswiftCoreGraphics.dylib",
+        "libswiftCoreImage.dylib",
+        "libswiftCoreMedia.dylib",
+        "libswiftDarwin.dylib",
+        "libswiftDispatch.dylib",
+        "libswiftFoundation.dylib",
+        "libswiftIOKit.dylib",
+        "libswiftMetal.dylib",
+        "libswiftObjectiveC.dylib",
+        "libswiftQuartzCore.dylib",
+        "libswiftXPC.dylib",
+        "libswiftos.dylib",
+        "libswiftsimd.dylib"
+      ]
+    },
+    "hosts": {
+      "betterdisplay.pro": 1,
+      "github.com": 4,
+      "img.shields.io": 1,
+      "lunar.fyi": 1,
+      "monitorcontrol.app": 7,
+      "opencollective.com": 1,
+      "sparkle-project.org": 2,
+      "www.andymatuschak.org": 1,
+      "www.deviantart.com": 1,
+      "www.iec.ch": 6
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 348,
+      "bytes": 40077970,
+      "not_scanned_for_strings": 0
+    }
+  }
+}

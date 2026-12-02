@@ -1,0 +1,1845 @@
+{
+  "tool": "rebild",
+  "command": "twice",
+  "source": "src/pareto-mac",
+  "scheme": null,
+  "builds": [
+    {
+      "tool": "rebild",
+      "command": "build",
+      "source": "src/pareto-mac",
+      "source_commit": "271ceb0090b4b994b072ef61688d74f1c78ccb36",
+      "scheme": "Pareto Security",
+      "configuration": "Release",
+      "workdir": "/private/tmp/rebild",
+      "source_root": "/tmp/rebild/src/",
+      "derived_root": "/private/tmp/rebild/DerivedData/",
+      "sign": "adhoc",
+      "recipe": "reports/2026-12-batch2/recipes/pareto.json",
+      "action": "archive",
+      "packages_pinned": false,
+      "packages_before": null,
+      "notes": [],
+      "toolchain_checks": [
+        {
+          "command": "xcodebuild -version",
+          "expect": "Build version 27B52",
+          "got": "Xcode 27.2\nBuild version 27B52",
+          "ok": true
+        }
+      ],
+      "xcodebuild": [
+        "xcodebuild",
+        "archive",
+        "-project",
+        "/private/tmp/rebild/src/Pareto Security.xcodeproj",
+        "-scheme",
+        "Pareto Security",
+        "-configuration",
+        "Release",
+        "-destination",
+        "generic/platform=macOS",
+        "-archivePath",
+        "/private/tmp/rebild/archive/Pareto Security.xcarchive",
+        "-derivedDataPath",
+        "/private/tmp/rebild/DerivedData",
+        "-clonedSourcePackagesDirPath",
+        "SourcePackages",
+        "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+        "REBILD_HAS_=NO",
+        "REBILD_ID_NO=",
+        "REBILD_ID_YES=-",
+        "CODE_SIGN_STYLE=Manual",
+        "PROVISIONING_PROFILE_SPECIFIER=",
+        "PROVISIONING_PROFILE=",
+        "ARCHS=x86_64 arm64",
+        "ONLY_ACTIVE_ARCH=NO",
+        "CURRENT_PROJECT_VERSION=16009",
+        "MARKETING_VERSION=1.51.0"
+      ],
+      "exit_code": 0,
+      "seconds": 94.4,
+      "log": "rebuild/xcodebuild.log",
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "packages": [
+        {
+          "identity": "alamofire",
+          "location": "https://github.com/Alamofire/Alamofire",
+          "version": "5.12.2",
+          "revision": "bda9ed57d72988a3a2ada33d824583541f86eac6"
+        },
+        {
+          "identity": "cache",
+          "location": "https://github.com/hyperoslo/Cache",
+          "version": "7.4.0",
+          "revision": "24e47109e31b2031cb26e25cc1b81b607496066c"
+        },
+        {
+          "identity": "defaults",
+          "location": "https://github.com/sindresorhus/Defaults",
+          "version": "9.0.9",
+          "revision": "00a7465a0668a87fa159e779b9d80f1f9652357e"
+        },
+        {
+          "identity": "jwtdecode.swift",
+          "location": "https://github.com/auth0/JWTDecode.swift.git",
+          "version": "2.6.3",
+          "revision": "3cd207fb9e943b6168a117baa3936c823204c2dc"
+        },
+        {
+          "identity": "launchatlogin",
+          "location": "https://github.com/sindresorhus/LaunchAtLogin",
+          "version": "5.0.2",
+          "revision": "9a894d799269cb591037f9f9cb0961510d4dca81"
+        },
+        {
+          "identity": "path.swift",
+          "location": "https://github.com/mxcl/Path.swift.git",
+          "version": "1.6.0",
+          "revision": "74ec90bbe50a3376e399286fed48b60db9b91bb1"
+        },
+        {
+          "identity": "regex",
+          "location": "https://github.com/sindresorhus/Regex",
+          "version": null,
+          "revision": "b16037215af33a9ff9f9fe4542e09dd59112d9bc"
+        },
+        {
+          "identity": "setapp-framework",
+          "location": "https://github.com/MacPaw/Setapp-framework.git",
+          "version": "5.5.6",
+          "revision": "3510910bbb40987d617c2d8ddc1c90383c712964"
+        },
+        {
+          "identity": "settingsaccess",
+          "location": "https://github.com/orchetect/SettingsAccess",
+          "version": "2.1.0",
+          "revision": "08e80c35501f273afa2f5d6f737429bbe395ff81"
+        },
+        {
+          "identity": "swift-syntax",
+          "location": "https://github.com/swiftlang/swift-syntax",
+          "version": "604.0.0",
+          "revision": "050f1a346fbbac0ca2cfb15a95274f7bd1cf0ccf"
+        },
+        {
+          "identity": "swiftsocket",
+          "location": "https://github.com/ParetoSecurity/SwiftSocket",
+          "version": null,
+          "revision": "471a78f22bbd9e37e405f876ef45117216c5c377"
+        },
+        {
+          "identity": "version",
+          "location": "https://github.com/mxcl/Version.git",
+          "version": "2.2.1",
+          "revision": "3043fcd2a50375db76d89ff206a612471833d1c2"
+        },
+        {
+          "identity": "viewinspector",
+          "location": "https://github.com/nalexn/ViewInspector",
+          "version": "0.10.5",
+          "revision": "2dacb6e514be19379c605a5a11564d0f3fea89d9"
+        },
+        {
+          "identity": "yams",
+          "location": "https://github.com/jpsim/Yams.git",
+          "version": null,
+          "revision": "a2bfbce1e81b25c497111762e8082d1062c9cee0"
+        }
+      ],
+      "started": "2026-12-02T08:45:55+0100",
+      "app": "rebuild/Pareto Security.app",
+      "label": "run 1 (reused)"
+    },
+    {
+      "tool": "rebild",
+      "command": "build",
+      "source": "src/pareto-mac",
+      "source_commit": "271ceb0090b4b994b072ef61688d74f1c78ccb36",
+      "scheme": "Pareto Security",
+      "configuration": "Release",
+      "workdir": "/private/tmp/rebild",
+      "source_root": "/tmp/rebild/src/",
+      "derived_root": "/private/tmp/rebild/DerivedData/",
+      "sign": "adhoc",
+      "recipe": "reports/2026-12-batch2/recipes/pareto.json",
+      "action": "archive",
+      "packages_pinned": false,
+      "packages_before": null,
+      "notes": [],
+      "toolchain_checks": [
+        {
+          "command": "xcodebuild -version",
+          "expect": "Build version 27B52",
+          "got": "Xcode 27.2\nBuild version 27B52",
+          "ok": true
+        }
+      ],
+      "xcodebuild": [
+        "xcodebuild",
+        "archive",
+        "-project",
+        "/private/tmp/rebild/src/Pareto Security.xcodeproj",
+        "-scheme",
+        "Pareto Security",
+        "-configuration",
+        "Release",
+        "-destination",
+        "generic/platform=macOS",
+        "-archivePath",
+        "/private/tmp/rebild/archive/Pareto Security.xcarchive",
+        "-derivedDataPath",
+        "/private/tmp/rebild/DerivedData",
+        "-clonedSourcePackagesDirPath",
+        "SourcePackages",
+        "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+        "REBILD_HAS_=NO",
+        "REBILD_ID_NO=",
+        "REBILD_ID_YES=-",
+        "CODE_SIGN_STYLE=Manual",
+        "PROVISIONING_PROFILE_SPECIFIER=",
+        "PROVISIONING_PROFILE=",
+        "ARCHS=x86_64 arm64",
+        "ONLY_ACTIVE_ARCH=NO",
+        "CURRENT_PROJECT_VERSION=16009",
+        "MARKETING_VERSION=1.51.0"
+      ],
+      "exit_code": 0,
+      "seconds": 100.1,
+      "log": "run2/xcodebuild.log",
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "packages": [
+        {
+          "identity": "alamofire",
+          "location": "https://github.com/Alamofire/Alamofire",
+          "version": "5.12.2",
+          "revision": "bda9ed57d72988a3a2ada33d824583541f86eac6"
+        },
+        {
+          "identity": "cache",
+          "location": "https://github.com/hyperoslo/Cache",
+          "version": "7.4.0",
+          "revision": "24e47109e31b2031cb26e25cc1b81b607496066c"
+        },
+        {
+          "identity": "defaults",
+          "location": "https://github.com/sindresorhus/Defaults",
+          "version": "9.0.9",
+          "revision": "00a7465a0668a87fa159e779b9d80f1f9652357e"
+        },
+        {
+          "identity": "jwtdecode.swift",
+          "location": "https://github.com/auth0/JWTDecode.swift.git",
+          "version": "2.6.3",
+          "revision": "3cd207fb9e943b6168a117baa3936c823204c2dc"
+        },
+        {
+          "identity": "launchatlogin",
+          "location": "https://github.com/sindresorhus/LaunchAtLogin",
+          "version": "5.0.2",
+          "revision": "9a894d799269cb591037f9f9cb0961510d4dca81"
+        },
+        {
+          "identity": "path.swift",
+          "location": "https://github.com/mxcl/Path.swift.git",
+          "version": "1.6.0",
+          "revision": "74ec90bbe50a3376e399286fed48b60db9b91bb1"
+        },
+        {
+          "identity": "regex",
+          "location": "https://github.com/sindresorhus/Regex",
+          "version": null,
+          "revision": "b16037215af33a9ff9f9fe4542e09dd59112d9bc"
+        },
+        {
+          "identity": "setapp-framework",
+          "location": "https://github.com/MacPaw/Setapp-framework.git",
+          "version": "5.5.6",
+          "revision": "3510910bbb40987d617c2d8ddc1c90383c712964"
+        },
+        {
+          "identity": "settingsaccess",
+          "location": "https://github.com/orchetect/SettingsAccess",
+          "version": "2.1.0",
+          "revision": "08e80c35501f273afa2f5d6f737429bbe395ff81"
+        },
+        {
+          "identity": "swift-syntax",
+          "location": "https://github.com/swiftlang/swift-syntax",
+          "version": "604.0.0",
+          "revision": "050f1a346fbbac0ca2cfb15a95274f7bd1cf0ccf"
+        },
+        {
+          "identity": "swiftsocket",
+          "location": "https://github.com/ParetoSecurity/SwiftSocket",
+          "version": null,
+          "revision": "471a78f22bbd9e37e405f876ef45117216c5c377"
+        },
+        {
+          "identity": "version",
+          "location": "https://github.com/mxcl/Version.git",
+          "version": "2.2.1",
+          "revision": "3043fcd2a50375db76d89ff206a612471833d1c2"
+        },
+        {
+          "identity": "viewinspector",
+          "location": "https://github.com/nalexn/ViewInspector",
+          "version": "0.10.5",
+          "revision": "2dacb6e514be19379c605a5a11564d0f3fea89d9"
+        },
+        {
+          "identity": "yams",
+          "location": "https://github.com/jpsim/Yams.git",
+          "version": null,
+          "revision": "a2bfbce1e81b25c497111762e8082d1062c9cee0"
+        }
+      ],
+      "started": "2026-12-02T08:51:52+0100",
+      "app": "run2/Pareto Security.app",
+      "label": "run 2, same path"
+    },
+    {
+      "tool": "rebild",
+      "command": "build",
+      "source": "src/pareto-mac",
+      "source_commit": "271ceb0090b4b994b072ef61688d74f1c78ccb36",
+      "scheme": "Pareto Security",
+      "configuration": "Release",
+      "workdir": "/private/tmp/rebild-elsewhere/a/much/longer/path",
+      "source_root": "/tmp/rebild-elsewhere/a/much/longer/path/src/",
+      "derived_root": "/private/tmp/rebild-elsewhere/a/much/longer/path/DerivedData/",
+      "sign": "adhoc",
+      "recipe": "reports/2026-12-batch2/recipes/pareto.json",
+      "action": "archive",
+      "packages_pinned": false,
+      "packages_before": null,
+      "notes": [],
+      "toolchain_checks": [
+        {
+          "command": "xcodebuild -version",
+          "expect": "Build version 27B52",
+          "got": "Xcode 27.2\nBuild version 27B52",
+          "ok": true
+        }
+      ],
+      "xcodebuild": [
+        "xcodebuild",
+        "archive",
+        "-project",
+        "/private/tmp/rebild-elsewhere/a/much/longer/path/src/Pareto Security.xcodeproj",
+        "-scheme",
+        "Pareto Security",
+        "-configuration",
+        "Release",
+        "-destination",
+        "generic/platform=macOS",
+        "-archivePath",
+        "/private/tmp/rebild-elsewhere/a/much/longer/path/archive/Pareto Security.xcarchive",
+        "-derivedDataPath",
+        "/private/tmp/rebild-elsewhere/a/much/longer/path/DerivedData",
+        "-clonedSourcePackagesDirPath",
+        "SourcePackages",
+        "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+        "REBILD_HAS_=NO",
+        "REBILD_ID_NO=",
+        "REBILD_ID_YES=-",
+        "CODE_SIGN_STYLE=Manual",
+        "PROVISIONING_PROFILE_SPECIFIER=",
+        "PROVISIONING_PROFILE=",
+        "ARCHS=x86_64 arm64",
+        "ONLY_ACTIVE_ARCH=NO",
+        "CURRENT_PROJECT_VERSION=16009",
+        "MARKETING_VERSION=1.51.0"
+      ],
+      "exit_code": 0,
+      "seconds": 87.5,
+      "log": "run3/xcodebuild.log",
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "packages": [
+        {
+          "identity": "alamofire",
+          "location": "https://github.com/Alamofire/Alamofire",
+          "version": "5.12.2",
+          "revision": "bda9ed57d72988a3a2ada33d824583541f86eac6"
+        },
+        {
+          "identity": "cache",
+          "location": "https://github.com/hyperoslo/Cache",
+          "version": "7.4.0",
+          "revision": "24e47109e31b2031cb26e25cc1b81b607496066c"
+        },
+        {
+          "identity": "defaults",
+          "location": "https://github.com/sindresorhus/Defaults",
+          "version": "9.0.9",
+          "revision": "00a7465a0668a87fa159e779b9d80f1f9652357e"
+        },
+        {
+          "identity": "jwtdecode.swift",
+          "location": "https://github.com/auth0/JWTDecode.swift.git",
+          "version": "2.6.3",
+          "revision": "3cd207fb9e943b6168a117baa3936c823204c2dc"
+        },
+        {
+          "identity": "launchatlogin",
+          "location": "https://github.com/sindresorhus/LaunchAtLogin",
+          "version": "5.0.2",
+          "revision": "9a894d799269cb591037f9f9cb0961510d4dca81"
+        },
+        {
+          "identity": "path.swift",
+          "location": "https://github.com/mxcl/Path.swift.git",
+          "version": "1.6.0",
+          "revision": "74ec90bbe50a3376e399286fed48b60db9b91bb1"
+        },
+        {
+          "identity": "regex",
+          "location": "https://github.com/sindresorhus/Regex",
+          "version": null,
+          "revision": "b16037215af33a9ff9f9fe4542e09dd59112d9bc"
+        },
+        {
+          "identity": "setapp-framework",
+          "location": "https://github.com/MacPaw/Setapp-framework.git",
+          "version": "5.5.6",
+          "revision": "3510910bbb40987d617c2d8ddc1c90383c712964"
+        },
+        {
+          "identity": "settingsaccess",
+          "location": "https://github.com/orchetect/SettingsAccess",
+          "version": "2.1.0",
+          "revision": "08e80c35501f273afa2f5d6f737429bbe395ff81"
+        },
+        {
+          "identity": "swift-syntax",
+          "location": "https://github.com/swiftlang/swift-syntax",
+          "version": "604.0.0",
+          "revision": "050f1a346fbbac0ca2cfb15a95274f7bd1cf0ccf"
+        },
+        {
+          "identity": "swiftsocket",
+          "location": "https://github.com/ParetoSecurity/SwiftSocket",
+          "version": null,
+          "revision": "471a78f22bbd9e37e405f876ef45117216c5c377"
+        },
+        {
+          "identity": "version",
+          "location": "https://github.com/mxcl/Version.git",
+          "version": "2.2.1",
+          "revision": "3043fcd2a50375db76d89ff206a612471833d1c2"
+        },
+        {
+          "identity": "viewinspector",
+          "location": "https://github.com/nalexn/ViewInspector",
+          "version": "0.10.5",
+          "revision": "2dacb6e514be19379c605a5a11564d0f3fea89d9"
+        },
+        {
+          "identity": "yams",
+          "location": "https://github.com/jpsim/Yams.git",
+          "version": null,
+          "revision": "a2bfbce1e81b25c497111762e8082d1062c9cee0"
+        }
+      ],
+      "started": "2026-12-02T08:53:37+0100",
+      "app": "run3/Pareto Security.app",
+      "label": "run 3, other path"
+    }
+  ],
+  "pairs": {
+    "same path (run 1 vs run 2)": {
+      "tool": "rebild",
+      "command": "compare",
+      "labels": [
+        "run1",
+        "run2"
+      ],
+      "a": {
+        "name": "Pareto Security.app",
+        "bundle_id": "niteo.co.Pareto",
+        "version": "1.51.0",
+        "build": "16009",
+        "minimum_os": "13.0",
+        "toolchain": {
+          "BuildMachineOSBuild": "26B131",
+          "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+          "DTPlatformBuild": "26B118",
+          "DTPlatformName": "macosx",
+          "DTPlatformVersion": "27.2",
+          "DTSDKBuild": "26B118",
+          "DTSDKName": "macosx27.2",
+          "DTXcode": "2720",
+          "DTXcodeBuild": "27B52"
+        },
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "niteo.co.Pareto",
+          "signature": "adhoc",
+          "flags": "adhoc,runtime"
+        },
+        "built": "2026-12-02T07:46:51Z",
+        "gatekeeper": {
+          "codesign_verify": "In architecture: arm64",
+          "spctl": "rejected",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/Pareto Security",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "x86_64": "d8e93580649fe4022d973159cd2f278990c282f5",
+          "arm64": "8773f1ddc15102461c0181c7113bb8123395ef9f"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "04CCAD03-EC00-37F5-803D-7935C97DE948",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "13.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          },
+          {
+            "arch": "arm64",
+            "uuid": "A6E0B3C9-E02D-32B1-A433-C775013703D0",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "13.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "leaked_paths": {
+          "count": 0,
+          "roots": [],
+          "examples": []
+        },
+        "all_build_paths": [],
+        "nested_bundles": [
+          {
+            "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app",
+            "kind": "app"
+          },
+          {
+            "path": "Contents/Resources/Alamofire_Alamofire.bundle",
+            "kind": "bundle"
+          },
+          {
+            "path": "Contents/Resources/Cache_Cache.bundle",
+            "kind": "bundle"
+          },
+          {
+            "path": "Contents/Resources/Defaults_Defaults.bundle",
+            "kind": "bundle"
+          }
+        ],
+        "macho_files": [
+          {
+            "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/Pareto Security",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/ParetoSecurityHelper",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "rebuild/Pareto Security.app",
+          "container": "app"
+        }
+      },
+      "b": {
+        "name": "Pareto Security.app",
+        "bundle_id": "niteo.co.Pareto",
+        "version": "1.51.0",
+        "build": "16009",
+        "minimum_os": "13.0",
+        "toolchain": {
+          "BuildMachineOSBuild": "26B131",
+          "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+          "DTPlatformBuild": "26B118",
+          "DTPlatformName": "macosx",
+          "DTPlatformVersion": "27.2",
+          "DTSDKBuild": "26B118",
+          "DTSDKName": "macosx27.2",
+          "DTXcode": "2720",
+          "DTXcodeBuild": "27B52"
+        },
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "niteo.co.Pareto",
+          "signature": "adhoc",
+          "flags": "adhoc,runtime"
+        },
+        "built": "2026-12-02T07:53:00Z",
+        "gatekeeper": {
+          "codesign_verify": "In architecture: arm64",
+          "spctl": "rejected",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/Pareto Security",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "x86_64": "4842649551241fcf480f7c3bd15abe7fddf61daf",
+          "arm64": "9eff17f6c77716c91b2108ad9ea817a678b94ab9"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "04CCAD03-EC00-37F5-803D-7935C97DE948",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "13.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          },
+          {
+            "arch": "arm64",
+            "uuid": "A6E0B3C9-E02D-32B1-A433-C775013703D0",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "13.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "leaked_paths": {
+          "count": 0,
+          "roots": [],
+          "examples": []
+        },
+        "all_build_paths": [],
+        "nested_bundles": [
+          {
+            "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app",
+            "kind": "app"
+          },
+          {
+            "path": "Contents/Resources/Alamofire_Alamofire.bundle",
+            "kind": "bundle"
+          },
+          {
+            "path": "Contents/Resources/Cache_Cache.bundle",
+            "kind": "bundle"
+          },
+          {
+            "path": "Contents/Resources/Defaults_Defaults.bundle",
+            "kind": "bundle"
+          }
+        ],
+        "macho_files": [
+          {
+            "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/Pareto Security",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/ParetoSecurityHelper",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "run2/Pareto Security.app",
+          "container": "app"
+        }
+      },
+      "normalization": {
+        "run1": {
+          "signatures_removed": 3,
+          "files_removed": [
+            "Contents/_CodeSignature/",
+            "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/_CodeSignature/"
+          ],
+          "linkedit_vmsize_normalized": 3,
+          "universal_headers_normalized": 0,
+          "failures": []
+        },
+        "run2": {
+          "signatures_removed": 3,
+          "files_removed": [
+            "Contents/_CodeSignature/",
+            "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/_CodeSignature/"
+          ],
+          "linkedit_vmsize_normalized": 3,
+          "universal_headers_normalized": 0,
+          "failures": []
+        }
+      },
+      "verdict": "equivalent",
+      "causes": [
+        {
+          "id": "assets",
+          "text": "Asset catalogs differ only in their header",
+          "evidence": {
+            "Contents/Resources/Assets.car": {
+              "header": {
+                "Timestamp": [
+                  1796197611,
+                  1796197980
+                ]
+              },
+              "assets": [
+                42,
+                42
+              ],
+              "renditions": "identical"
+            }
+          }
+        }
+      ],
+      "signed_pages": {
+        "run1": {
+          "slices": 6,
+          "header_pages": 9,
+          "header_pages_matching": 0,
+          "other_pages": 1383,
+          "other_pages_matching": 1383,
+          "files": 3,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 16,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 14,
+              "other_pages_matching": 14,
+              "first_mismatch": null,
+              "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 13,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 11,
+              "other_pages_matching": 11,
+              "first_mismatch": null,
+              "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 266,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 265,
+              "other_pages_matching": 265,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/Pareto Security",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 1082,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 1080,
+              "other_pages_matching": 1080,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/Pareto Security",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 5,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 4,
+              "other_pages_matching": 4,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/ParetoSecurityHelper",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 10,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 9,
+              "other_pages_matching": 9,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/ParetoSecurityHelper",
+              "arch": "x86_64"
+            }
+          ]
+        },
+        "run2": {
+          "slices": 6,
+          "header_pages": 9,
+          "header_pages_matching": 0,
+          "other_pages": 1383,
+          "other_pages_matching": 1383,
+          "files": 3,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 16,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 14,
+              "other_pages_matching": 14,
+              "first_mismatch": null,
+              "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 13,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 11,
+              "other_pages_matching": 11,
+              "first_mismatch": null,
+              "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 266,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 265,
+              "other_pages_matching": 265,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/Pareto Security",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 1082,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 1080,
+              "other_pages_matching": 1080,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/Pareto Security",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 5,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 4,
+              "other_pages_matching": 4,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/ParetoSecurityHelper",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 10,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 9,
+              "other_pages_matching": 9,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/ParetoSecurityHelper",
+              "arch": "x86_64"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "files": 16,
+        "identical": 15,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "macho_files": 3,
+        "macho_different": 0,
+        "by_category": {
+          "metadata": 1
+        },
+        "macho_bytes": {
+          "slices_compared": 0,
+          "slices_of_another_size": 0,
+          "total": 0,
+          "uuid": 0,
+          "build-version": 0,
+          "build-path": 0,
+          "other": 0
+        },
+        "other_files_by_category": {
+          "metadata": 1
+        }
+      },
+      "components": [
+        {
+          "component": "(app)",
+          "files": 7,
+          "different": 1,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "equivalent"
+        },
+        {
+          "component": "Contents/Library/LoginItems/LaunchAtLoginHelper.app",
+          "files": 3,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Resources/Alamofire_Alamofire.bundle",
+          "files": 2,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Resources/Cache_Cache.bundle",
+          "files": 2,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Resources/Defaults_Defaults.bundle",
+          "files": 2,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        }
+      ],
+      "files": [
+        {
+          "kind": "asset-catalog",
+          "category": "metadata",
+          "details": {
+            "header": {
+              "Timestamp": [
+                1796197611,
+                1796197980
+              ]
+            },
+            "assets": [
+              42,
+              42
+            ],
+            "renditions": "identical"
+          },
+          "path": "Contents/Resources/Assets.car"
+        }
+      ],
+      "only_a": [],
+      "only_b": []
+    },
+    "other path (run 1 vs run 3)": {
+      "tool": "rebild",
+      "command": "compare",
+      "labels": [
+        "run1",
+        "run3"
+      ],
+      "a": {
+        "name": "Pareto Security.app",
+        "bundle_id": "niteo.co.Pareto",
+        "version": "1.51.0",
+        "build": "16009",
+        "minimum_os": "13.0",
+        "toolchain": {
+          "BuildMachineOSBuild": "26B131",
+          "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+          "DTPlatformBuild": "26B118",
+          "DTPlatformName": "macosx",
+          "DTPlatformVersion": "27.2",
+          "DTSDKBuild": "26B118",
+          "DTSDKName": "macosx27.2",
+          "DTXcode": "2720",
+          "DTXcodeBuild": "27B52"
+        },
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "niteo.co.Pareto",
+          "signature": "adhoc",
+          "flags": "adhoc,runtime"
+        },
+        "built": "2026-12-02T07:46:51Z",
+        "gatekeeper": {
+          "codesign_verify": "In architecture: arm64",
+          "spctl": "rejected",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/Pareto Security",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "x86_64": "d8e93580649fe4022d973159cd2f278990c282f5",
+          "arm64": "8773f1ddc15102461c0181c7113bb8123395ef9f"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "04CCAD03-EC00-37F5-803D-7935C97DE948",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "13.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          },
+          {
+            "arch": "arm64",
+            "uuid": "A6E0B3C9-E02D-32B1-A433-C775013703D0",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "13.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "leaked_paths": {
+          "count": 0,
+          "roots": [],
+          "examples": []
+        },
+        "all_build_paths": [],
+        "nested_bundles": [
+          {
+            "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app",
+            "kind": "app"
+          },
+          {
+            "path": "Contents/Resources/Alamofire_Alamofire.bundle",
+            "kind": "bundle"
+          },
+          {
+            "path": "Contents/Resources/Cache_Cache.bundle",
+            "kind": "bundle"
+          },
+          {
+            "path": "Contents/Resources/Defaults_Defaults.bundle",
+            "kind": "bundle"
+          }
+        ],
+        "macho_files": [
+          {
+            "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/Pareto Security",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/ParetoSecurityHelper",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "rebuild/Pareto Security.app",
+          "container": "app"
+        }
+      },
+      "b": {
+        "name": "Pareto Security.app",
+        "bundle_id": "niteo.co.Pareto",
+        "version": "1.51.0",
+        "build": "16009",
+        "minimum_os": "13.0",
+        "toolchain": {
+          "BuildMachineOSBuild": "26B131",
+          "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+          "DTPlatformBuild": "26B118",
+          "DTPlatformName": "macosx",
+          "DTPlatformVersion": "27.2",
+          "DTSDKBuild": "26B118",
+          "DTSDKName": "macosx27.2",
+          "DTXcode": "2720",
+          "DTXcodeBuild": "27B52"
+        },
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "niteo.co.Pareto",
+          "signature": "adhoc",
+          "flags": "adhoc,runtime"
+        },
+        "built": "2026-12-02T07:54:28Z",
+        "gatekeeper": {
+          "codesign_verify": "In architecture: arm64",
+          "spctl": "rejected",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/Pareto Security",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "x86_64": "358a867c1da90b5917e61f4cba87acadbc5c9741",
+          "arm64": "5733380be4569f877c97ea5b74dcbccc88a08ff1"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "603F0192-11A6-310F-8ABE-3E3BA44980EF",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "13.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          },
+          {
+            "arch": "arm64",
+            "uuid": "43254787-8FB6-343D-A8C8-BD8CDF6330E3",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "13.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "leaked_paths": {
+          "count": 0,
+          "roots": [],
+          "examples": []
+        },
+        "all_build_paths": [],
+        "nested_bundles": [
+          {
+            "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app",
+            "kind": "app"
+          },
+          {
+            "path": "Contents/Resources/Alamofire_Alamofire.bundle",
+            "kind": "bundle"
+          },
+          {
+            "path": "Contents/Resources/Cache_Cache.bundle",
+            "kind": "bundle"
+          },
+          {
+            "path": "Contents/Resources/Defaults_Defaults.bundle",
+            "kind": "bundle"
+          }
+        ],
+        "macho_files": [
+          {
+            "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/Pareto Security",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/ParetoSecurityHelper",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "run3/Pareto Security.app",
+          "container": "app"
+        }
+      },
+      "normalization": {
+        "run1": {
+          "signatures_removed": 3,
+          "files_removed": [
+            "Contents/_CodeSignature/",
+            "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/_CodeSignature/"
+          ],
+          "linkedit_vmsize_normalized": 3,
+          "universal_headers_normalized": 0,
+          "failures": []
+        },
+        "run3": {
+          "signatures_removed": 3,
+          "files_removed": [
+            "Contents/_CodeSignature/",
+            "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/_CodeSignature/"
+          ],
+          "linkedit_vmsize_normalized": 3,
+          "universal_headers_normalized": 0,
+          "failures": []
+        }
+      },
+      "verdict": "different",
+      "causes": [
+        {
+          "id": "path-length",
+          "text": "In x86_64, the only code differences are `mov edx, imm32` operands that all differ by -29: the source paths of run1 are -29 characters shorter (Swift passes the source path length to swift_isEscapingClosureAtFileLocation). Rebuild with a source root of matching length (--root-length)",
+          "evidence": {
+            "files": [
+              "Contents/MacOS/Pareto Security"
+            ],
+            "delta": -29
+          }
+        },
+        {
+          "id": "code",
+          "text": "1 Mach-O files differ in content (0 of them also embed different paths)",
+          "evidence": {
+            "Contents/MacOS/Pareto Security": [
+              "__TEXT,__text"
+            ]
+          }
+        },
+        {
+          "id": "macho-metadata",
+          "text": "Mach-O files that differ only in UUID or build version load commands",
+          "evidence": [
+            "Contents/MacOS/ParetoSecurityHelper"
+          ]
+        },
+        {
+          "id": "assets",
+          "text": "Asset catalogs differ only in their header",
+          "evidence": {
+            "Contents/Resources/Assets.car": {
+              "header": {
+                "Timestamp": [
+                  1796197611,
+                  1796198068
+                ]
+              },
+              "assets": [
+                42,
+                42
+              ],
+              "renditions": "identical"
+            }
+          }
+        }
+      ],
+      "signed_pages": {
+        "run1": {
+          "slices": 6,
+          "header_pages": 9,
+          "header_pages_matching": 0,
+          "other_pages": 1383,
+          "other_pages_matching": 1381,
+          "files": 3,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 16,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 14,
+              "other_pages_matching": 14,
+              "first_mismatch": null,
+              "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 13,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 11,
+              "other_pages_matching": 11,
+              "first_mismatch": null,
+              "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 266,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 265,
+              "other_pages_matching": 264,
+              "first_mismatch": 174,
+              "path": "Contents/MacOS/Pareto Security",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 1082,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 1080,
+              "other_pages_matching": 1079,
+              "first_mismatch": 735,
+              "path": "Contents/MacOS/Pareto Security",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 5,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 4,
+              "other_pages_matching": 4,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/ParetoSecurityHelper",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 10,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 9,
+              "other_pages_matching": 9,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/ParetoSecurityHelper",
+              "arch": "x86_64"
+            }
+          ]
+        },
+        "run3": {
+          "slices": 6,
+          "header_pages": 9,
+          "header_pages_matching": 0,
+          "other_pages": 1383,
+          "other_pages_matching": 1381,
+          "files": 3,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 16,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 14,
+              "other_pages_matching": 14,
+              "first_mismatch": null,
+              "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 13,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 11,
+              "other_pages_matching": 11,
+              "first_mismatch": null,
+              "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 266,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 265,
+              "other_pages_matching": 264,
+              "first_mismatch": 174,
+              "path": "Contents/MacOS/Pareto Security",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 1082,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 1080,
+              "other_pages_matching": 1079,
+              "first_mismatch": 735,
+              "path": "Contents/MacOS/Pareto Security",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 5,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 4,
+              "other_pages_matching": 4,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/ParetoSecurityHelper",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 10,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 9,
+              "other_pages_matching": 9,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/ParetoSecurityHelper",
+              "arch": "x86_64"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "files": 16,
+        "identical": 13,
+        "different": 3,
+        "only_a": 0,
+        "only_b": 0,
+        "macho_files": 3,
+        "macho_different": 2,
+        "by_category": {
+          "code": 1,
+          "metadata": 2
+        },
+        "macho_bytes": {
+          "slices_compared": 4,
+          "slices_of_another_size": 0,
+          "total": 70,
+          "uuid": 64,
+          "build-version": 0,
+          "build-path": 0,
+          "other": 6
+        },
+        "other_files_by_category": {
+          "metadata": 1
+        }
+      },
+      "components": [
+        {
+          "component": "(app)",
+          "files": 7,
+          "different": 3,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "different"
+        },
+        {
+          "component": "Contents/Library/LoginItems/LaunchAtLoginHelper.app",
+          "files": 3,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Resources/Alamofire_Alamofire.bundle",
+          "files": 2,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Resources/Cache_Cache.bundle",
+          "files": 2,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Resources/Defaults_Defaults.bundle",
+          "files": 2,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        }
+      ],
+      "files": [
+        {
+          "kind": "mach-o",
+          "category": "code",
+          "details": {
+            "archs": [
+              [
+                "x86_64",
+                "arm64"
+              ],
+              [
+                "x86_64",
+                "arm64"
+              ]
+            ],
+            "slices": [
+              {
+                "arch": "x86_64",
+                "identical": false,
+                "size": [
+                  4428032,
+                  4428032
+                ],
+                "uuid": [
+                  "04CCAD03-EC00-37F5-803D-7935C97DE948",
+                  "603F0192-11A6-310F-8ABE-3E3BA44980EF"
+                ],
+                "bytes": {
+                  "total": 18,
+                  "uuid": 16,
+                  "build-version": 0,
+                  "build-path": 0,
+                  "other": 2
+                },
+                "load_commands": [
+                  {
+                    "command": "LC_UUID"
+                  }
+                ],
+                "regions_changed": 1,
+                "regions": [
+                  {
+                    "name": "__TEXT,__text",
+                    "kind": "section",
+                    "size": [
+                      3018975,
+                      3018975
+                    ],
+                    "moved": false,
+                    "differing_bytes": 2,
+                    "paths_only": false
+                  }
+                ],
+                "edx_immediates": {
+                  "count": 2,
+                  "deltas": [
+                    -29
+                  ],
+                  "by_delta": {
+                    "-29": 2
+                  },
+                  "pairs": [
+                    [
+                      94,
+                      123
+                    ],
+                    [
+                      94,
+                      123
+                    ]
+                  ]
+                },
+                "paths": [
+                  0,
+                  0
+                ],
+                "paths_differ": false,
+                "metadata_only": false,
+                "paths_only": false
+              },
+              {
+                "arch": "arm64",
+                "identical": false,
+                "size": [
+                  4347880,
+                  4347880
+                ],
+                "uuid": [
+                  "A6E0B3C9-E02D-32B1-A433-C775013703D0",
+                  "43254787-8FB6-343D-A8C8-BD8CDF6330E3"
+                ],
+                "bytes": {
+                  "total": 20,
+                  "uuid": 16,
+                  "build-version": 0,
+                  "build-path": 0,
+                  "other": 4
+                },
+                "load_commands": [
+                  {
+                    "command": "LC_UUID"
+                  }
+                ],
+                "regions_changed": 1,
+                "regions": [
+                  {
+                    "name": "__TEXT,__text",
+                    "kind": "section",
+                    "size": [
+                      2856324,
+                      2856324
+                    ],
+                    "moved": false,
+                    "differing_bytes": 4,
+                    "paths_only": false
+                  }
+                ],
+                "paths": [
+                  0,
+                  0
+                ],
+                "paths_differ": false,
+                "metadata_only": false,
+                "paths_only": false
+              }
+            ],
+            "paths_differ": false
+          },
+          "path": "Contents/MacOS/Pareto Security"
+        },
+        {
+          "kind": "mach-o",
+          "category": "metadata",
+          "details": {
+            "archs": [
+              [
+                "x86_64",
+                "arm64"
+              ],
+              [
+                "x86_64",
+                "arm64"
+              ]
+            ],
+            "slices": [
+              {
+                "arch": "x86_64",
+                "identical": false,
+                "size": [
+                  38616,
+                  38616
+                ],
+                "uuid": [
+                  "F19AB665-2DFB-33F7-B734-0855AC9BF3C2",
+                  "D0C3A150-2ECB-31A2-A645-CEDC2DB3199F"
+                ],
+                "bytes": {
+                  "total": 16,
+                  "uuid": 16,
+                  "build-version": 0,
+                  "build-path": 0,
+                  "other": 0
+                },
+                "load_commands": [
+                  {
+                    "command": "LC_UUID"
+                  }
+                ],
+                "regions_changed": 0,
+                "regions": [],
+                "paths": [
+                  0,
+                  0
+                ],
+                "paths_differ": false,
+                "metadata_only": true,
+                "paths_only": false
+              },
+              {
+                "arch": "arm64",
+                "identical": false,
+                "size": [
+                  75488,
+                  75488
+                ],
+                "uuid": [
+                  "44509767-993D-3FBE-B315-D4BC99FBB45F",
+                  "EF3E5230-56E6-31D5-9492-6BEC6A3E7D22"
+                ],
+                "bytes": {
+                  "total": 16,
+                  "uuid": 16,
+                  "build-version": 0,
+                  "build-path": 0,
+                  "other": 0
+                },
+                "load_commands": [
+                  {
+                    "command": "LC_UUID"
+                  }
+                ],
+                "regions_changed": 0,
+                "regions": [],
+                "paths": [
+                  0,
+                  0
+                ],
+                "paths_differ": false,
+                "metadata_only": true,
+                "paths_only": false
+              }
+            ],
+            "paths_differ": false
+          },
+          "path": "Contents/MacOS/ParetoSecurityHelper"
+        },
+        {
+          "kind": "asset-catalog",
+          "category": "metadata",
+          "details": {
+            "header": {
+              "Timestamp": [
+                1796197611,
+                1796198068
+              ]
+            },
+            "assets": [
+              42,
+              42
+            ],
+            "renditions": "identical"
+          },
+          "path": "Contents/Resources/Assets.car"
+        }
+      ],
+      "only_a": [],
+      "only_b": []
+    }
+  }
+}

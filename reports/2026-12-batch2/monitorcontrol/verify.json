@@ -1,0 +1,538 @@
+{
+  "tool": "rebild",
+  "command": "verify",
+  "release": {
+    "name": "MonitorControl.app",
+    "bundle_id": "app.monitorcontrol.MonitorControl",
+    "version": "4.4.0",
+    "build": "7152",
+    "minimum_os": "10.14",
+    "toolchain": {
+      "BuildMachineOSBuild": "25G229",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "25A352",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "26.0",
+      "DTSDKBuild": "25A352",
+      "DTSDKName": "macosx26.0",
+      "DTXcode": "2601",
+      "DTXcodeBuild": "17A400"
+    },
+    "notarization_ticket": true,
+    "signature": {
+      "signed": true,
+      "authority": [
+        "Developer ID Application: Istvan Toth (299YSU96J7)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "team": "299YSU96J7",
+      "identifier": "app.monitorcontrol.MonitorControl",
+      "timestamp": "15 Sep 2026 at 11:11:59",
+      "flags": "runtime"
+    },
+    "built": "2026-09-15T09:17:08Z",
+    "gatekeeper": {
+      "codesign_verify": "valid",
+      "spctl": "accepted, source=Notarized Developer ID",
+      "stapler": "ticket valid"
+    },
+    "executable": "Contents/MacOS/MonitorControl",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "cdhash": {
+      "x86_64": "55e122730608fef2fd5b753ad979bf848533c322",
+      "arm64": "6211cad750b44ecd93cb64325fe657ba760a77eb"
+    },
+    "slices": [
+      {
+        "arch": "x86_64",
+        "uuid": "891EFC30-FCBD-38E4-976A-C60F58F0BE6E",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "10.14",
+          "sdk": "26.0",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "1221.4"
+            }
+          ]
+        },
+        "signed": true
+      },
+      {
+        "arch": "arm64",
+        "uuid": "6A852864-F851-3844-9971-EFDF8EE1C9C5",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "11.0",
+          "sdk": "26.0",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "1221.4"
+            }
+          ]
+        },
+        "signed": true
+      }
+    ],
+    "leaked_paths": {
+      "count": 0,
+      "roots": [],
+      "examples": []
+    },
+    "all_build_paths": [],
+    "nested_bundles": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "kind": "app"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.Downloader.xpc",
+        "kind": "xpc"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.InstallerLauncher.xpc",
+        "kind": "xpc"
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app",
+        "kind": "app"
+      },
+      {
+        "path": "Contents/Resources/Settings_Settings.bundle",
+        "kind": "bundle"
+      }
+    ],
+    "macho_files": [
+      {
+        "path": "Contents/Frameworks/libswiftAVFoundation.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftAppKit.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftCore.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftCoreAudio.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftCoreData.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftCoreFoundation.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftCoreGraphics.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftCoreImage.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftCoreMedia.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftDarwin.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftDispatch.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftFoundation.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftIOKit.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftMetal.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftObjectiveC.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftQuartzCore.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftXPC.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftos.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/libswiftsimd.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.Downloader.xpc/Contents/MacOS/org.sparkle-project.Downloader",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/org.sparkle-project.InstallerLauncher.xpc/Contents/MacOS/org.sparkle-project.InstallerLauncher",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftCore.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftCoreFoundation.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftCoreGraphics.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftCoreImage.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftDarwin.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftDispatch.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftFoundation.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftIOKit.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftMetal.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftObjectiveC.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftQuartzCore.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftXPC.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftos.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/Frameworks/libswiftsimd.dylib",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/MonitorControlHelper.app/Contents/MacOS/MonitorControlHelper",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/MacOS/MonitorControl",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ],
+    "input": {
+      "path": "MonitorControl/MonitorControl.4.4.0.dmg",
+      "container": "dmg",
+      "sha256": "e058da598b92f6ca674f4398c0b6fa49b3b5567ccfddccf6c6a5b23c5c625612",
+      "size": 20391423,
+      "dmg_signature": {
+        "signed": false
+      },
+      "dmg_items": [
+        ".DS_Store",
+        ".VolumeIcon.icns",
+        ".background/",
+        "Applications@ -> /Applications",
+        "MonitorControl.app/"
+      ]
+    }
+  },
+  "local_toolchain": {
+    "Xcode": "27.2",
+    "DTXcodeBuild": "27B52",
+    "DTSDKBuild": "26B118",
+    "SDKVersion": "27.2",
+    "BuildMachineOSBuild": "26B131",
+    "macOS": "27.2.1",
+    "machine": "arm64"
+  },
+  "warnings": [
+    "DTXcodeBuild: release 17A400, this machine 27B52",
+    "DTSDKBuild: release 25A352, this machine 26B118",
+    "BuildMachineOSBuild: release 25G229, this machine 26B131",
+    "toolchain: `xcodebuild -version` gave 'Xcode 27.2\\nBuild version 27B52', the recipe expects 'Build version 17A400'"
+  ],
+  "attestation": null,
+  "build": {
+    "tool": "rebild",
+    "command": "build",
+    "source": "src/MonitorControl",
+    "source_commit": "fa7ed0abef68c3e5320936259779775f22d40dbb",
+    "scheme": "MonitorControl",
+    "configuration": null,
+    "workdir": "/private/tmp/rebild",
+    "source_root": "/tmp/rebild/src/",
+    "derived_root": "/private/tmp/rebild/DerivedData/",
+    "sign": "adhoc",
+    "recipe": "reports/2026-12-batch2/recipes/monitorcontrol.json",
+    "action": "archive",
+    "packages_pinned": true,
+    "packages_before": null,
+    "notes": [],
+    "toolchain_checks": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 17A400",
+        "got": "Xcode 27.2\nBuild version 27B52",
+        "ok": false
+      }
+    ],
+    "xcodebuild": [
+      "xcodebuild",
+      "archive",
+      "-project",
+      "/private/tmp/rebild/src/MonitorControl.xcodeproj",
+      "-scheme",
+      "MonitorControl",
+      "-destination",
+      "generic/platform=macOS",
+      "-archivePath",
+      "/private/tmp/rebild/archive/MonitorControl.xcarchive",
+      "-derivedDataPath",
+      "/private/tmp/rebild/DerivedData",
+      "-onlyUsePackageVersionsFromResolvedFile",
+      "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+      "REBILD_HAS_=NO",
+      "REBILD_ID_NO=",
+      "REBILD_ID_YES=-",
+      "CODE_SIGN_STYLE=Manual",
+      "PROVISIONING_PROFILE_SPECIFIER=",
+      "PROVISIONING_PROFILE=",
+      "ARCHS=x86_64 arm64",
+      "ONLY_ACTIVE_ARCH=NO"
+    ],
+    "exit_code": 65,
+    "seconds": 17.7,
+    "log": "rebuild/xcodebuild.log",
+    "toolchain": {
+      "Xcode": "27.2",
+      "DTXcodeBuild": "27B52",
+      "DTSDKBuild": "26B118",
+      "SDKVersion": "27.2",
+      "BuildMachineOSBuild": "26B131",
+      "macOS": "27.2.1",
+      "machine": "arm64"
+    },
+    "packages": [
+      {
+        "identity": "mediakeytap",
+        "location": "https://github.com/MonitorControl/MediaKeyTap",
+        "version": null,
+        "revision": "22293b608bb9e7072960a2002d77ebbbdb3ba859"
+      },
+      {
+        "identity": "settings",
+        "location": "https://github.com/sindresorhus/Settings",
+        "version": null,
+        "revision": "879ea83a7bbc6dbebf62bed8c547f090146372a6"
+      },
+      {
+        "identity": "simplycoreaudio",
+        "location": "https://github.com/rnine/SimplyCoreAudio",
+        "version": null,
+        "revision": "75970285e2470f12a569cdff68ef5a75498a4646"
+      },
+      {
+        "identity": "sparkle",
+        "location": "https://github.com/sparkle-project/Sparkle",
+        "version": null,
+        "revision": "9042c8dbd9c6f6a1bebc2e4c4b878eac6984ddbd"
+      },
+      {
+        "identity": "swift-atomics",
+        "location": "https://github.com/apple/swift-atomics.git",
+        "version": "0.0.3",
+        "revision": "3e95ba32cd1b4c877f6163e8eea54afc4e63bf9f"
+      }
+    ],
+    "started": "2026-12-02T09:35:41+0100",
+    "error": "xcodebuild failed, see the log",
+    "log_tail": [
+      "/tmp/rebild/src/MonitorControl.xcodeproj: error: The macOS deployment target 'MACOSX_DEPLOYMENT_TARGET' is set to 10.14, but the range of supported deployment target versions is 12.0 to 27.2.x. (in target 'MonitorControlHelper' from project 'MonitorControl')",
+      "/tmp/rebild/src/MonitorControl.xcodeproj: error: The macOS deployment target 'MACOSX_DEPLOYMENT_TARGET' is set to 10.14, but the range of supported deployment target versions is 12.0 to 27.2.x. (in target 'MonitorControl' from project 'MonitorControl')"
+    ]
+  },
+  "compare": null,
+  "verdict": "build-failed"
+}

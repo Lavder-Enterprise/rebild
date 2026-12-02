@@ -1,0 +1,1051 @@
+{
+  "tool": "rebild",
+  "command": "verify",
+  "release": {
+    "name": "Cinny.app",
+    "bundle_id": "in.cinny.app",
+    "version": "4.12.8",
+    "build": "4.12.8",
+    "minimum_os": "10.13",
+    "toolchain": {},
+    "notarization_ticket": false,
+    "signature": {
+      "signed": true,
+      "team": "not set",
+      "identifier": "cinny-e544328afcb28259",
+      "signature": "adhoc",
+      "flags": "adhoc,linker-signed"
+    },
+    "gatekeeper": {
+      "codesign_verify": "code object is not signed at all",
+      "spctl": "rejected, source=no usable signature",
+      "stapler": "no valid stapled ticket"
+    },
+    "executable": "Contents/MacOS/cinny",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "cdhash": {
+      "arm64": "95a08e10c60934a0c64918db95caca0500029a1d"
+    },
+    "slices": [
+      {
+        "arch": "x86_64",
+        "uuid": "ABE456ED-E8D8-31A9-9380-3CBD6EF38676",
+        "build_version": null,
+        "signed": false
+      },
+      {
+        "arch": "arm64",
+        "uuid": "DDCEF655-3293-3242-9055-9AFC3FF6EFF7",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "11.0",
+          "sdk": "26.5",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "1267.0"
+            }
+          ]
+        },
+        "signed": true
+      }
+    ],
+    "rustc_commits": [
+      "58cf8f9c35b355199727627d07ae34a4e2846d67"
+    ],
+    "leaked_paths": {
+      "count": 0,
+      "roots": [],
+      "examples": []
+    },
+    "all_build_paths": [],
+    "nested_bundles": [],
+    "macho_files": [
+      {
+        "path": "Contents/MacOS/cinny",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ],
+    "input": {
+      "path": "cinny-desktop/Cinny_desktop-universal.dmg",
+      "container": "dmg",
+      "sha256": "b869835b68555eedfb3ee1eed02283f3a456d24eecf1847f70814e72027e73b4",
+      "size": 44895079,
+      "dmg_signature": {
+        "signed": false
+      },
+      "dmg_items": [
+        ".DS_Store",
+        ".VolumeIcon.icns",
+        "Applications@ -> /Applications",
+        "Cinny.app/"
+      ]
+    }
+  },
+  "local_toolchain": {
+    "Xcode": "27.2",
+    "DTXcodeBuild": "27B52",
+    "DTSDKBuild": "26B118",
+    "SDKVersion": "27.2",
+    "BuildMachineOSBuild": "26B131",
+    "macOS": "27.2.1",
+    "machine": "arm64"
+  },
+  "warnings": [
+    "linker and SDK: arm64: release SDK 26.5, ld 1267.0, rebuild SDK 27.2, ld 27106.1"
+  ],
+  "attestation": null,
+  "build": {
+    "tool": "rebild",
+    "command": "build",
+    "source": "src/cinny-desktop",
+    "source_commit": "58800607f734f7625bcb4f6cb1d4e16f18f002d9",
+    "workdir": "/private/tmp/rebild-c",
+    "source_root": "/private/tmp/rebild-c/src/",
+    "recipe": "reports/2026-12-batch2/recipes/cinny.json",
+    "commands": [
+      "cd cinny && npm ci",
+      "npm ci",
+      "npm run tauri -- build --target universal-apple-darwin --bundles app || test -d src-tauri/target/universal-apple-darwin/release/bundle/macos/Cinny.app"
+    ],
+    "env": {
+      "RUSTUP_TOOLCHAIN": "1.99.1",
+      "CARGO_HOME": "/private/tmp/rbcargo",
+      "NODE_OPTIONS": "--max_old_space_size=4096"
+    },
+    "toolchain_checks": [
+      {
+        "command": "node --version",
+        "expect": "v24.13.1",
+        "got": "v24.13.1",
+        "ok": true
+      },
+      {
+        "command": "rustc --version",
+        "expect": "rustc 1.99.1 (58cf8f9c3",
+        "got": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+        "ok": true
+      },
+      {
+        "command": "rustup target list --installed",
+        "expect": "x86_64-apple-darwin",
+        "got": "aarch64-apple-darwin\nx86_64-apple-darwin",
+        "ok": true
+      }
+    ],
+    "exit_code": 0,
+    "seconds": 437.0,
+    "log": "rebuild/build.log",
+    "toolchain": {
+      "Xcode": "27.2",
+      "DTXcodeBuild": "27B52",
+      "DTSDKBuild": "26B118",
+      "SDKVersion": "27.2",
+      "BuildMachineOSBuild": "26B131",
+      "macOS": "27.2.1",
+      "machine": "arm64"
+    },
+    "packages": [],
+    "started": "2026-12-02T08:47:01+0100",
+    "app": "rebuild/Cinny.app"
+  },
+  "compare": {
+    "tool": "rebild",
+    "command": "compare",
+    "labels": [
+      "release",
+      "rebuild"
+    ],
+    "a": {
+      "name": "Cinny.app",
+      "bundle_id": "in.cinny.app",
+      "version": "4.12.8",
+      "build": "4.12.8",
+      "minimum_os": "10.13",
+      "toolchain": {},
+      "notarization_ticket": false,
+      "signature": {
+        "signed": true,
+        "team": "not set",
+        "identifier": "cinny-e544328afcb28259",
+        "signature": "adhoc",
+        "flags": "adhoc,linker-signed"
+      },
+      "gatekeeper": {
+        "codesign_verify": "code object is not signed at all",
+        "spctl": "rejected, source=no usable signature",
+        "stapler": "no valid stapled ticket"
+      },
+      "executable": "Contents/MacOS/cinny",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ],
+      "cdhash": {
+        "arm64": "95a08e10c60934a0c64918db95caca0500029a1d"
+      },
+      "slices": [
+        {
+          "arch": "x86_64",
+          "uuid": "ABE456ED-E8D8-31A9-9380-3CBD6EF38676",
+          "build_version": null,
+          "signed": false
+        },
+        {
+          "arch": "arm64",
+          "uuid": "DDCEF655-3293-3242-9055-9AFC3FF6EFF7",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "11.0",
+            "sdk": "26.5",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "1267.0"
+              }
+            ]
+          },
+          "signed": true
+        }
+      ],
+      "rustc_commits": [
+        "58cf8f9c35b355199727627d07ae34a4e2846d67"
+      ],
+      "leaked_paths": {
+        "count": 0,
+        "roots": [],
+        "examples": []
+      },
+      "all_build_paths": [],
+      "nested_bundles": [],
+      "macho_files": [
+        {
+          "path": "Contents/MacOS/cinny",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "input": {
+        "path": "cinny-desktop/Cinny_desktop-universal.dmg",
+        "container": "dmg",
+        "dmg_signature": {
+          "signed": false
+        },
+        "dmg_items": [
+          ".DS_Store",
+          ".VolumeIcon.icns",
+          "Applications@ -> /Applications",
+          "Cinny.app/"
+        ]
+      }
+    },
+    "b": {
+      "name": "Cinny.app",
+      "bundle_id": "in.cinny.app",
+      "version": "4.12.8",
+      "build": "4.12.8",
+      "minimum_os": "10.13",
+      "toolchain": {},
+      "notarization_ticket": false,
+      "signature": {
+        "signed": true,
+        "team": "not set",
+        "identifier": "cinny-e544328afcb28259",
+        "signature": "adhoc",
+        "flags": "adhoc,linker-signed"
+      },
+      "gatekeeper": {
+        "codesign_verify": "code object is not signed at all",
+        "spctl": "rejected, source=no usable signature",
+        "stapler": "no valid stapled ticket"
+      },
+      "executable": "Contents/MacOS/cinny",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ],
+      "cdhash": {
+        "arm64": "568daf4094641a00573fb6c392a12789722069ec"
+      },
+      "slices": [
+        {
+          "arch": "x86_64",
+          "uuid": "EE7FD96C-718A-3040-B15C-8B3A996E0EDF",
+          "build_version": null,
+          "signed": false
+        },
+        {
+          "arch": "arm64",
+          "uuid": "1B32D9B6-6CB4-329B-A5C5-47A5259EDE6B",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "11.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27106.1"
+              }
+            ]
+          },
+          "signed": true
+        }
+      ],
+      "rustc_commits": [
+        "58cf8f9c35b355199727627d07ae34a4e2846d67"
+      ],
+      "leaked_paths": {
+        "count": 0,
+        "roots": [],
+        "examples": []
+      },
+      "all_build_paths": [],
+      "nested_bundles": [],
+      "macho_files": [
+        {
+          "path": "Contents/MacOS/cinny",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "input": {
+        "path": "rebuild/Cinny.app",
+        "container": "app"
+      }
+    },
+    "normalization": {
+      "release": {
+        "signatures_removed": 1,
+        "files_removed": [],
+        "linkedit_vmsize_normalized": 1,
+        "universal_headers_normalized": 0,
+        "failures": []
+      },
+      "rebuild": {
+        "signatures_removed": 1,
+        "files_removed": [],
+        "linkedit_vmsize_normalized": 1,
+        "universal_headers_normalized": 0,
+        "failures": []
+      }
+    },
+    "verdict": "different",
+    "causes": [
+      {
+        "id": "toolchain",
+        "text": "Different toolchain or build machine",
+        "evidence": {
+          "linked arm64": [
+            "SDK 26.5, ld 1267.0",
+            "SDK 27.2, ld 27106.1"
+          ]
+        }
+      },
+      {
+        "id": "code",
+        "text": "1 Mach-O files differ in content (0 of them also embed different paths)",
+        "evidence": {
+          "Contents/MacOS/cinny": [
+            "__DATA,__const",
+            "__DATA,__data",
+            "__DATA,__got",
+            "__DATA,__la_symbol_ptr",
+            "__DATA_CONST,__const",
+            "__DATA_CONST,__got",
+            "__DATA_CONST,__mod_init_func",
+            "__LINKEDIT:bind_info",
+            "__LINKEDIT:export_info",
+            "__LINKEDIT:function_starts",
+            "__LINKEDIT:indirect_symbols",
+            "__LINKEDIT:lazy_bind_info"
+          ]
+        }
+      }
+    ],
+    "signed_pages": {
+      "release": {
+        "slices": 1,
+        "header_pages": 1,
+        "header_pages_matching": 0,
+        "other_pages": 8454,
+        "other_pages_matching": 326,
+        "files": 1,
+        "per_slice": [
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 8455,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 8454,
+            "other_pages_matching": 326,
+            "first_mismatch": 1,
+            "path": "Contents/MacOS/cinny",
+            "arch": "arm64"
+          }
+        ]
+      },
+      "rebuild": {
+        "slices": 1,
+        "header_pages": 1,
+        "header_pages_matching": 0,
+        "other_pages": 8454,
+        "other_pages_matching": 326,
+        "files": 1,
+        "per_slice": [
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 8455,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 8454,
+            "other_pages_matching": 326,
+            "first_mismatch": 1,
+            "path": "Contents/MacOS/cinny",
+            "arch": "arm64"
+          }
+        ]
+      }
+    },
+    "summary": {
+      "files": 3,
+      "identical": 2,
+      "different": 1,
+      "only_a": 0,
+      "only_b": 0,
+      "macho_files": 1,
+      "macho_different": 1,
+      "by_category": {
+        "code": 1
+      },
+      "macho_bytes": {
+        "slices_compared": 0,
+        "slices_of_another_size": 2,
+        "total": 0,
+        "uuid": 0,
+        "build-version": 0,
+        "build-path": 0,
+        "other": 0
+      },
+      "other_files_by_category": {}
+    },
+    "components": [
+      {
+        "component": "(app)",
+        "files": 3,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      }
+    ],
+    "files": [
+      {
+        "kind": "mach-o",
+        "category": "code",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                35459992,
+                35464072
+              ],
+              "uuid": [
+                "ABE456ED-E8D8-31A9-9380-3CBD6EF38676",
+                "EE7FD96C-718A-3040-B15C-8B3A996E0EDF"
+              ],
+              "bytes": null,
+              "load_commands": [
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__TEXT"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__DATA"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__LINKEDIT"
+                },
+                {
+                  "command": "LC_DYLD_INFO_ONLY"
+                },
+                {
+                  "command": "LC_SYMTAB"
+                },
+                {
+                  "command": "LC_DYSYMTAB"
+                },
+                {
+                  "command": "LC_UUID"
+                },
+                {
+                  "command": "LC_VERSION_MIN_MACOSX"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_FUNCTION_STARTS"
+                },
+                {
+                  "command": "LC_DATA_IN_CODE"
+                }
+              ],
+              "regions_changed": 18,
+              "regions": [
+                {
+                  "name": "__DATA,__const",
+                  "kind": "section",
+                  "size": [
+                    520080,
+                    520080
+                  ],
+                  "moved": true,
+                  "differing_bytes": 23898
+                },
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    11784,
+                    11784
+                  ],
+                  "moved": true,
+                  "differing_bytes": 689
+                },
+                {
+                  "name": "__DATA,__got",
+                  "kind": "section",
+                  "size": [
+                    384,
+                    384
+                  ],
+                  "moved": true,
+                  "differing_bytes": 10
+                },
+                {
+                  "name": "__LINKEDIT:bind_info",
+                  "kind": "linkedit",
+                  "size": [
+                    3632,
+                    3632
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3508
+                },
+                {
+                  "name": "__LINKEDIT:export_info",
+                  "kind": "linkedit",
+                  "size": [
+                    305208,
+                    305208
+                  ],
+                  "moved": true,
+                  "differing_bytes": 742
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    34288,
+                    34288
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3
+                },
+                {
+                  "name": "__LINKEDIT:indirect_symbols",
+                  "kind": "linkedit",
+                  "size": [
+                    2352,
+                    2352
+                  ],
+                  "moved": true,
+                  "differing_bytes": 497
+                },
+                {
+                  "name": "__LINKEDIT:lazy_bind_info",
+                  "kind": "linkedit",
+                  "size": [
+                    6528,
+                    6512
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6255
+                },
+                {
+                  "name": "__LINKEDIT:rebase_info",
+                  "kind": "linkedit",
+                  "size": [
+                    10144,
+                    10144
+                  ],
+                  "moved": true,
+                  "differing_bytes": 7932
+                },
+                {
+                  "name": "__LINKEDIT:symbol_table",
+                  "kind": "linkedit",
+                  "size": [
+                    684608,
+                    684608
+                  ],
+                  "moved": true,
+                  "differing_bytes": 15522
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    17744096,
+                    17748192
+                  ],
+                  "moved": false,
+                  "differing_bytes": 17527500
+                },
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    142015,
+                    142015
+                  ],
+                  "moved": true,
+                  "differing_bytes": 10934
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    558936,
+                    558936
+                  ],
+                  "moved": true,
+                  "differing_bytes": 44376
+                },
+                {
+                  "name": "__TEXT,__gcc_except_tab",
+                  "kind": "section",
+                  "size": [
+                    655240,
+                    655240
+                  ],
+                  "moved": false,
+                  "differing_bytes": 2,
+                  "paths_only": false
+                },
+                {
+                  "name": "__TEXT,__stub_helper",
+                  "kind": "section",
+                  "size": [
+                    3254,
+                    3254
+                  ],
+                  "moved": false,
+                  "differing_bytes": 288,
+                  "paths_only": false
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    1620,
+                    1620
+                  ],
+                  "moved": false,
+                  "differing_bytes": 540,
+                  "paths_only": false
+                },
+                {
+                  "name": "__TEXT,__text",
+                  "kind": "section",
+                  "size": [
+                    9926416,
+                    9926416
+                  ],
+                  "moved": false,
+                  "differing_bytes": 104483,
+                  "paths_only": false
+                },
+                {
+                  "name": "__TEXT,__unwind_info",
+                  "kind": "section",
+                  "size": [
+                    201080,
+                    201464
+                  ],
+                  "moved": true,
+                  "differing_bytes": 32112
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                34628936,
+                34628944
+              ],
+              "uuid": [
+                "DDCEF655-3293-3242-9055-9AFC3FF6EFF7",
+                "1B32D9B6-6CB4-329B-A5C5-47A5259EDE6B"
+              ],
+              "build_version": [
+                {
+                  "platform": "macOS",
+                  "minos": "11.0",
+                  "sdk": "26.5",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "1267.0"
+                    }
+                  ]
+                },
+                {
+                  "platform": "macOS",
+                  "minos": "11.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27106.1"
+                    }
+                  ]
+                }
+              ],
+              "bytes": null,
+              "load_commands": [
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__TEXT"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__DATA_CONST"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__LINKEDIT"
+                },
+                {
+                  "command": "LC_DYLD_INFO_ONLY"
+                },
+                {
+                  "command": "LC_SYMTAB"
+                },
+                {
+                  "command": "LC_DYSYMTAB"
+                },
+                {
+                  "command": "LC_UUID"
+                },
+                {
+                  "command": "LC_BUILD_VERSION"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_FUNCTION_STARTS"
+                },
+                {
+                  "command": "LC_DATA_IN_CODE"
+                }
+              ],
+              "regions_changed": 18,
+              "regions": [
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    11776,
+                    11776
+                  ],
+                  "moved": false,
+                  "differing_bytes": 689,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__la_symbol_ptr",
+                  "kind": "section",
+                  "size": [
+                    2160,
+                    2160
+                  ],
+                  "moved": false,
+                  "differing_bytes": 540,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA_CONST,__const",
+                  "kind": "section",
+                  "size": [
+                    521240,
+                    521240
+                  ],
+                  "moved": true,
+                  "differing_bytes": 12868
+                },
+                {
+                  "name": "__DATA_CONST,__got",
+                  "kind": "section",
+                  "size": [
+                    328,
+                    328
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2
+                },
+                {
+                  "name": "__DATA_CONST,__mod_init_func",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2
+                },
+                {
+                  "name": "__LINKEDIT:bind_info",
+                  "kind": "linkedit",
+                  "size": [
+                    3624,
+                    3632
+                  ],
+                  "moved": false,
+                  "differing_bytes": 3523
+                },
+                {
+                  "name": "__LINKEDIT:export_info",
+                  "kind": "linkedit",
+                  "size": [
+                    304608,
+                    304608
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3423
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    34160,
+                    34160
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4
+                },
+                {
+                  "name": "__LINKEDIT:rebase_info",
+                  "kind": "linkedit",
+                  "size": [
+                    10112,
+                    10112
+                  ],
+                  "moved": false,
+                  "differing_bytes": 10081
+                },
+                {
+                  "name": "__LINKEDIT:symbol_table",
+                  "kind": "linkedit",
+                  "size": [
+                    673776,
+                    673776
+                  ],
+                  "moved": true,
+                  "differing_bytes": 47498
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    17786000,
+                    17786000
+                  ],
+                  "moved": false,
+                  "differing_bytes": 16777070,
+                  "paths_only": false
+                },
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    140672,
+                    140672
+                  ],
+                  "moved": false,
+                  "differing_bytes": 10780,
+                  "paths_only": false
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    1248780,
+                    1248780
+                  ],
+                  "moved": true,
+                  "differing_bytes": 38594
+                },
+                {
+                  "name": "__TEXT,__gcc_except_tab",
+                  "kind": "section",
+                  "size": [
+                    651316,
+                    651316
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3
+                },
+                {
+                  "name": "__TEXT,__stub_helper",
+                  "kind": "section",
+                  "size": [
+                    3264,
+                    3264
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    3240,
+                    3240
+                  ],
+                  "moved": true,
+                  "differing_bytes": 32
+                },
+                {
+                  "name": "__TEXT,__text",
+                  "kind": "section",
+                  "size": [
+                    8429372,
+                    8429756
+                  ],
+                  "moved": false,
+                  "differing_bytes": 3007090
+                },
+                {
+                  "name": "__TEXT,__unwind_info",
+                  "kind": "section",
+                  "size": [
+                    228032,
+                    228400
+                  ],
+                  "moved": false,
+                  "differing_bytes": 65707
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            }
+          ],
+          "paths_differ": false
+        },
+        "path": "Contents/MacOS/cinny"
+      }
+    ],
+    "only_a": [],
+    "only_b": []
+  },
+  "verdict": "different",
+  "verifiable_here": false
+}

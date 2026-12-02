@@ -1,0 +1,171 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/pareto-mac",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "Pareto Security",
+      "args": [
+        "-clonedSourcePackagesDirPath",
+        "SourcePackages"
+      ],
+      "settings": [
+        "CURRENT_PROJECT_VERSION=16009",
+        "MARKETING_VERSION=1.51.0"
+      ],
+      "resolve_packages": true,
+      "packages_before": "2026-11-29T15:00:22Z"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 27B52"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes and Makefile. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "secrets",
+      "text": "the release workflow uses secrets that are not about signing: SENTRY_AUTH_TOKEN, SETAPP_AUTOMATION_TOKEN",
+      "where": ".github/workflows/release.yml"
+    },
+    {
+      "kind": "signing",
+      "text": "8 signing or notarization secrets are used; rebild does not need them, it removes signatures",
+      "where": ""
+    },
+    {
+      "kind": "dependencies",
+      "text": "Swift packages are used but no Package.resolved is committed: dependency versions are not pinned, a rebuild gets the versions of its own day (use --packages-before with the date of the release)",
+      "where": ""
+    },
+    {
+      "kind": "dependencies",
+      "text": "5 package references follow a branch (main, spm), not a version",
+      "where": ""
+    },
+    {
+      "kind": "variables",
+      "text": "the build command takes settings from variables rebild cannot see: $(VERSION_FLAGS)",
+      "where": "Makefile"
+    },
+    {
+      "kind": "variables",
+      "text": "the version and build number are computed in CI: taken from the release (1.51.0, 16009)",
+      "where": "Makefile"
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "Pareto Security",
+        "container": "Pareto Security.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "Pareto Security.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [
+      {
+        "line": "xcodebuild -project \"Pareto Security.xcodeproj\" -clonedSourcePackagesDirPath SourcePackages -scheme \"Pareto Security\" -destination platform=macOS archive -archivePath app.xcarchive -configuration Release -allowProvisioningUpdates $(VERSION_FLAGS)",
+        "settings": [],
+        "args": [
+          "-clonedSourcePackagesDirPath",
+          "SourcePackages"
+        ],
+        "variables": [
+          "$(VERSION_FLAGS)"
+        ],
+        "action": "archive",
+        "project": "Pareto Security.xcodeproj",
+        "scheme": "Pareto Security",
+        "destination": "platform=macOS",
+        "configuration": "Release",
+        "file": "Makefile",
+        "make_target": "archive-release"
+      },
+      {
+        "line": "xcodebuild -project \"Pareto Security.xcodeproj\" -clonedSourcePackagesDirPath SourcePackages -scheme \"Pareto Security SetApp\" -destination platform=macOS archive -archivePath setapp.xcarchive -configuration Release -allowProvisioningUpdates $(VERSION_FLAGS)",
+        "settings": [],
+        "args": [
+          "-clonedSourcePackagesDirPath",
+          "SourcePackages"
+        ],
+        "variables": [
+          "$(VERSION_FLAGS)"
+        ],
+        "action": "archive",
+        "project": "Pareto Security.xcodeproj",
+        "scheme": "Pareto Security SetApp",
+        "destination": "platform=macOS",
+        "configuration": "Release",
+        "file": "Makefile",
+        "make_target": "archive-release-setapp"
+      },
+      {
+        "line": "xcodebuild -project \"Pareto Security.xcodeproj\" -clonedSourcePackagesDirPath SourcePackages -scheme \"Pareto Security\" -destination platform=macOS archive -archivePath app.xcarchive -configuration Release -allowProvisioningUpdates $(VERSION_FLAGS)",
+        "settings": [],
+        "args": [
+          "-clonedSourcePackagesDirPath",
+          "SourcePackages"
+        ],
+        "variables": [
+          "$(VERSION_FLAGS)"
+        ],
+        "action": "archive",
+        "project": "Pareto Security.xcodeproj",
+        "scheme": "Pareto Security",
+        "destination": "platform=macOS",
+        "configuration": "Release",
+        "file": "makefile",
+        "make_target": "archive-release"
+      },
+      {
+        "line": "xcodebuild -project \"Pareto Security.xcodeproj\" -clonedSourcePackagesDirPath SourcePackages -scheme \"Pareto Security SetApp\" -destination platform=macOS archive -archivePath setapp.xcarchive -configuration Release -allowProvisioningUpdates $(VERSION_FLAGS)",
+        "settings": [],
+        "args": [
+          "-clonedSourcePackagesDirPath",
+          "SourcePackages"
+        ],
+        "variables": [
+          "$(VERSION_FLAGS)"
+        ],
+        "action": "archive",
+        "project": "Pareto Security.xcodeproj",
+        "scheme": "Pareto Security SetApp",
+        "destination": "platform=macOS",
+        "configuration": "Release",
+        "file": "makefile",
+        "make_target": "archive-release-setapp"
+      }
+    ],
+    "make_targets_run_by_release_workflows": [
+      "archive-release",
+      "archive-release-setapp",
+      "build-release-setapp",
+      "dmg",
+      "sentry-debug-upload",
+      "sentry-debug-upload-setapp"
+    ],
+    "xcode_versions_in_ci": [
+      "${{"
+    ],
+    "runners": [
+      "ubuntu-26.04",
+      "xcode-27"
+    ],
+    "files_read": [
+      "[one workflow file name withheld]",
+      ".github/workflows/release.yml",
+      ".github/workflows/test.yml",
+      ".github/workflows/verify-lockfile.yml",
+      "Makefile",
+      "makefile"
+    ]
+  },
+  "model": null
+}

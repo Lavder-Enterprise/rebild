@@ -1,0 +1,55 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/Rectangle",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "Rectangle"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 27B52"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes and .github/workflows/build.yml. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "toolchain",
+      "text": "CI does not pin an Xcode version: read the one that built a release from its Info.plist (rebild inspect)",
+      "where": ""
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "Rectangle",
+        "container": "Rectangle.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "Rectangle.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [
+      {
+        "line": "xcodebuild -project \"$XCODE_PROJECT\" -scheme \"$XCODE_SCHEME\" archive CODE_SIGN_IDENTITY=\"$CODE_SIGN_IDENTITY\" -archivePath \"$BUILD_DIR/$XCODE_ARCHIVE\"",
+        "settings": [],
+        "project": "$XCODE_PROJECT",
+        "scheme": "$XCODE_SCHEME",
+        "file": ".github/workflows/build.yml"
+      }
+    ],
+    "xcode_versions_in_ci": [],
+    "runners": [
+      "xcode-27"
+    ],
+    "files_read": [
+      ".github/workflows/build.yml"
+    ]
+  },
+  "model": null
+}

@@ -1,0 +1,790 @@
+{
+  "tool": "rebild",
+  "command": "twice",
+  "source": "src/cinny-desktop",
+  "scheme": null,
+  "builds": [
+    {
+      "tool": "rebild",
+      "command": "build",
+      "source": "src/cinny-desktop",
+      "source_commit": "58800607f734f7625bcb4f6cb1d4e16f18f002d9",
+      "workdir": "/private/tmp/rebild-c",
+      "source_root": "/private/tmp/rebild-c/src/",
+      "recipe": "reports/2026-12-batch2/recipes/cinny.json",
+      "commands": [
+        "cd cinny && npm ci",
+        "npm ci",
+        "npm run tauri -- build --target universal-apple-darwin --bundles app || test -d src-tauri/target/universal-apple-darwin/release/bundle/macos/Cinny.app"
+      ],
+      "env": {
+        "RUSTUP_TOOLCHAIN": "1.99.1",
+        "CARGO_HOME": "/private/tmp/rbcargo",
+        "NODE_OPTIONS": "--max_old_space_size=4096"
+      },
+      "toolchain_checks": [
+        {
+          "command": "node --version",
+          "expect": "v24.13.1",
+          "got": "v24.13.1",
+          "ok": true
+        },
+        {
+          "command": "rustc --version",
+          "expect": "rustc 1.99.1 (58cf8f9c3",
+          "got": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+          "ok": true
+        },
+        {
+          "command": "rustup target list --installed",
+          "expect": "x86_64-apple-darwin",
+          "got": "aarch64-apple-darwin\nx86_64-apple-darwin",
+          "ok": true
+        }
+      ],
+      "exit_code": 0,
+      "seconds": 437.0,
+      "log": "rebuild/build.log",
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "packages": [],
+      "started": "2026-12-02T08:47:01+0100",
+      "app": "rebuild/Cinny.app",
+      "label": "run 1 (reused)"
+    },
+    {
+      "tool": "rebild",
+      "command": "build",
+      "source": "src/cinny-desktop",
+      "source_commit": "58800607f734f7625bcb4f6cb1d4e16f18f002d9",
+      "workdir": "/private/tmp/rebild-c",
+      "source_root": "/private/tmp/rebild-c/src/",
+      "recipe": "reports/2026-12-batch2/recipes/cinny.json",
+      "commands": [
+        "cd cinny && npm ci",
+        "npm ci",
+        "npm run tauri -- build --target universal-apple-darwin --bundles app || test -d src-tauri/target/universal-apple-darwin/release/bundle/macos/Cinny.app"
+      ],
+      "env": {
+        "RUSTUP_TOOLCHAIN": "1.99.1",
+        "CARGO_HOME": "/private/tmp/rbcargo",
+        "NODE_OPTIONS": "--max_old_space_size=4096"
+      },
+      "toolchain_checks": [
+        {
+          "command": "node --version",
+          "expect": "v24.13.1",
+          "got": "v24.13.1",
+          "ok": true
+        },
+        {
+          "command": "rustc --version",
+          "expect": "rustc 1.99.1 (58cf8f9c3",
+          "got": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+          "ok": true
+        },
+        {
+          "command": "rustup target list --installed",
+          "expect": "x86_64-apple-darwin",
+          "got": "aarch64-apple-darwin\nx86_64-apple-darwin",
+          "ok": true
+        }
+      ],
+      "exit_code": 0,
+      "seconds": 405.8,
+      "log": "run2/build.log",
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "packages": [],
+      "started": "2026-12-02T08:55:49+0100",
+      "app": "run2/Cinny.app",
+      "label": "run 2, same path"
+    },
+    {
+      "tool": "rebild",
+      "command": "build",
+      "source": "src/cinny-desktop",
+      "source_commit": "58800607f734f7625bcb4f6cb1d4e16f18f002d9",
+      "workdir": "/private/tmp/rebild-c-elsewhere/a/much/longer/path",
+      "source_root": "/private/tmp/rebild-c-elsewhere/a/much/longer/path/src/",
+      "recipe": "reports/2026-12-batch2/recipes/cinny.json",
+      "commands": [
+        "cd cinny && npm ci",
+        "npm ci",
+        "npm run tauri -- build --target universal-apple-darwin --bundles app || test -d src-tauri/target/universal-apple-darwin/release/bundle/macos/Cinny.app"
+      ],
+      "env": {
+        "RUSTUP_TOOLCHAIN": "1.99.1",
+        "CARGO_HOME": "/private/tmp/rbcargo",
+        "NODE_OPTIONS": "--max_old_space_size=4096"
+      },
+      "toolchain_checks": [
+        {
+          "command": "node --version",
+          "expect": "v24.13.1",
+          "got": "v24.13.1",
+          "ok": true
+        },
+        {
+          "command": "rustc --version",
+          "expect": "rustc 1.99.1 (58cf8f9c3",
+          "got": "rustc 1.99.1 (58cf8f9c3 2026-10-13)",
+          "ok": true
+        },
+        {
+          "command": "rustup target list --installed",
+          "expect": "x86_64-apple-darwin",
+          "got": "aarch64-apple-darwin\nx86_64-apple-darwin",
+          "ok": true
+        }
+      ],
+      "exit_code": 0,
+      "seconds": 288.1,
+      "log": "run3/build.log",
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "packages": [],
+      "started": "2026-12-02T09:02:35+0100",
+      "app": "run3/Cinny.app",
+      "label": "run 3, other path"
+    }
+  ],
+  "pairs": {
+    "same path (run 1 vs run 2)": {
+      "tool": "rebild",
+      "command": "compare",
+      "labels": [
+        "run1",
+        "run2"
+      ],
+      "a": {
+        "name": "Cinny.app",
+        "bundle_id": "in.cinny.app",
+        "version": "4.12.8",
+        "build": "4.12.8",
+        "minimum_os": "10.13",
+        "toolchain": {},
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "cinny-e544328afcb28259",
+          "signature": "adhoc",
+          "flags": "adhoc,linker-signed"
+        },
+        "gatekeeper": {
+          "codesign_verify": "code object is not signed at all",
+          "spctl": "rejected, source=no usable signature",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/cinny",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "arm64": "568daf4094641a00573fb6c392a12789722069ec"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "EE7FD96C-718A-3040-B15C-8B3A996E0EDF",
+            "build_version": null,
+            "signed": false
+          },
+          {
+            "arch": "arm64",
+            "uuid": "1B32D9B6-6CB4-329B-A5C5-47A5259EDE6B",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "11.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "rustc_commits": [
+          "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        ],
+        "leaked_paths": {
+          "count": 0,
+          "roots": [],
+          "examples": []
+        },
+        "all_build_paths": [],
+        "nested_bundles": [],
+        "macho_files": [
+          {
+            "path": "Contents/MacOS/cinny",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "rebuild/Cinny.app",
+          "container": "app"
+        }
+      },
+      "b": {
+        "name": "Cinny.app",
+        "bundle_id": "in.cinny.app",
+        "version": "4.12.8",
+        "build": "4.12.8",
+        "minimum_os": "10.13",
+        "toolchain": {},
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "cinny-e544328afcb28259",
+          "signature": "adhoc",
+          "flags": "adhoc,linker-signed"
+        },
+        "gatekeeper": {
+          "codesign_verify": "code object is not signed at all",
+          "spctl": "rejected, source=no usable signature",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/cinny",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "arm64": "568daf4094641a00573fb6c392a12789722069ec"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "EE7FD96C-718A-3040-B15C-8B3A996E0EDF",
+            "build_version": null,
+            "signed": false
+          },
+          {
+            "arch": "arm64",
+            "uuid": "1B32D9B6-6CB4-329B-A5C5-47A5259EDE6B",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "11.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "rustc_commits": [
+          "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        ],
+        "leaked_paths": {
+          "count": 0,
+          "roots": [],
+          "examples": []
+        },
+        "all_build_paths": [],
+        "nested_bundles": [],
+        "macho_files": [
+          {
+            "path": "Contents/MacOS/cinny",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "run2/Cinny.app",
+          "container": "app"
+        }
+      },
+      "normalization": {
+        "run1": {
+          "signatures_removed": 1,
+          "files_removed": [],
+          "linkedit_vmsize_normalized": 1,
+          "universal_headers_normalized": 0,
+          "failures": []
+        },
+        "run2": {
+          "signatures_removed": 1,
+          "files_removed": [],
+          "linkedit_vmsize_normalized": 1,
+          "universal_headers_normalized": 0,
+          "failures": []
+        }
+      },
+      "verdict": "identical",
+      "causes": [],
+      "signed_pages": {
+        "run1": {
+          "slices": 1,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 8454,
+          "other_pages_matching": 8454,
+          "files": 1,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 8455,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 8454,
+              "other_pages_matching": 8454,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/cinny",
+              "arch": "arm64"
+            }
+          ]
+        },
+        "run2": {
+          "slices": 1,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 8454,
+          "other_pages_matching": 8454,
+          "files": 1,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 8455,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 8454,
+              "other_pages_matching": 8454,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/cinny",
+              "arch": "arm64"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "files": 3,
+        "identical": 3,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "macho_files": 1,
+        "macho_different": 0,
+        "by_category": {},
+        "macho_bytes": {
+          "slices_compared": 0,
+          "slices_of_another_size": 0,
+          "total": 0,
+          "uuid": 0,
+          "build-version": 0,
+          "build-path": 0,
+          "other": 0
+        },
+        "other_files_by_category": {}
+      },
+      "components": [
+        {
+          "component": "(app)",
+          "files": 3,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        }
+      ],
+      "files": [],
+      "only_a": [],
+      "only_b": []
+    },
+    "other path (run 1 vs run 3)": {
+      "tool": "rebild",
+      "command": "compare",
+      "labels": [
+        "run1",
+        "run3"
+      ],
+      "a": {
+        "name": "Cinny.app",
+        "bundle_id": "in.cinny.app",
+        "version": "4.12.8",
+        "build": "4.12.8",
+        "minimum_os": "10.13",
+        "toolchain": {},
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "cinny-e544328afcb28259",
+          "signature": "adhoc",
+          "flags": "adhoc,linker-signed"
+        },
+        "gatekeeper": {
+          "codesign_verify": "code object is not signed at all",
+          "spctl": "rejected, source=no usable signature",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/cinny",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "arm64": "568daf4094641a00573fb6c392a12789722069ec"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "EE7FD96C-718A-3040-B15C-8B3A996E0EDF",
+            "build_version": null,
+            "signed": false
+          },
+          {
+            "arch": "arm64",
+            "uuid": "1B32D9B6-6CB4-329B-A5C5-47A5259EDE6B",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "11.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "rustc_commits": [
+          "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        ],
+        "leaked_paths": {
+          "count": 0,
+          "roots": [],
+          "examples": []
+        },
+        "all_build_paths": [],
+        "nested_bundles": [],
+        "macho_files": [
+          {
+            "path": "Contents/MacOS/cinny",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "rebuild/Cinny.app",
+          "container": "app"
+        }
+      },
+      "b": {
+        "name": "Cinny.app",
+        "bundle_id": "in.cinny.app",
+        "version": "4.12.8",
+        "build": "4.12.8",
+        "minimum_os": "10.13",
+        "toolchain": {},
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "cinny-e544328afcb28259",
+          "signature": "adhoc",
+          "flags": "adhoc,linker-signed"
+        },
+        "gatekeeper": {
+          "codesign_verify": "code object is not signed at all",
+          "spctl": "rejected, source=no usable signature",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/cinny",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "arm64": "ff5acc3ce9a98f0ed81b09d80a10ce6e60f2951d"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "C7CC8CCA-8F37-323F-A39A-B1522B0EB544",
+            "build_version": null,
+            "signed": false
+          },
+          {
+            "arch": "arm64",
+            "uuid": "E18BDC2E-5538-3A3A-92F6-95DD0E106EA5",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "11.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "rustc_commits": [
+          "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        ],
+        "leaked_paths": {
+          "count": 0,
+          "roots": [],
+          "examples": []
+        },
+        "all_build_paths": [],
+        "nested_bundles": [],
+        "macho_files": [
+          {
+            "path": "Contents/MacOS/cinny",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "run3/Cinny.app",
+          "container": "app"
+        }
+      },
+      "normalization": {
+        "run1": {
+          "signatures_removed": 1,
+          "files_removed": [],
+          "linkedit_vmsize_normalized": 1,
+          "universal_headers_normalized": 0,
+          "failures": []
+        },
+        "run3": {
+          "signatures_removed": 1,
+          "files_removed": [],
+          "linkedit_vmsize_normalized": 1,
+          "universal_headers_normalized": 0,
+          "failures": []
+        }
+      },
+      "verdict": "equivalent",
+      "causes": [
+        {
+          "id": "macho-metadata",
+          "text": "Mach-O files that differ only in UUID or build version load commands",
+          "evidence": [
+            "Contents/MacOS/cinny"
+          ]
+        }
+      ],
+      "signed_pages": {
+        "run1": {
+          "slices": 1,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 8454,
+          "other_pages_matching": 8454,
+          "files": 1,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 8455,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 8454,
+              "other_pages_matching": 8454,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/cinny",
+              "arch": "arm64"
+            }
+          ]
+        },
+        "run3": {
+          "slices": 1,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 8454,
+          "other_pages_matching": 8454,
+          "files": 1,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 8455,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 8454,
+              "other_pages_matching": 8454,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/cinny",
+              "arch": "arm64"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "files": 3,
+        "identical": 2,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "macho_files": 1,
+        "macho_different": 1,
+        "by_category": {
+          "metadata": 1
+        },
+        "macho_bytes": {
+          "slices_compared": 2,
+          "slices_of_another_size": 0,
+          "total": 32,
+          "uuid": 32,
+          "build-version": 0,
+          "build-path": 0,
+          "other": 0
+        },
+        "other_files_by_category": {}
+      },
+      "components": [
+        {
+          "component": "(app)",
+          "files": 3,
+          "different": 1,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "equivalent"
+        }
+      ],
+      "files": [
+        {
+          "kind": "mach-o",
+          "category": "metadata",
+          "details": {
+            "archs": [
+              [
+                "x86_64",
+                "arm64"
+              ],
+              [
+                "x86_64",
+                "arm64"
+              ]
+            ],
+            "slices": [
+              {
+                "arch": "x86_64",
+                "identical": false,
+                "size": [
+                  35464072,
+                  35464072
+                ],
+                "uuid": [
+                  "EE7FD96C-718A-3040-B15C-8B3A996E0EDF",
+                  "C7CC8CCA-8F37-323F-A39A-B1522B0EB544"
+                ],
+                "bytes": {
+                  "total": 16,
+                  "uuid": 16,
+                  "build-version": 0,
+                  "build-path": 0,
+                  "other": 0
+                },
+                "load_commands": [
+                  {
+                    "command": "LC_UUID"
+                  }
+                ],
+                "regions_changed": 0,
+                "regions": [],
+                "paths": [
+                  0,
+                  0
+                ],
+                "paths_differ": false,
+                "metadata_only": true,
+                "paths_only": false
+              },
+              {
+                "arch": "arm64",
+                "identical": false,
+                "size": [
+                  34628944,
+                  34628944
+                ],
+                "uuid": [
+                  "1B32D9B6-6CB4-329B-A5C5-47A5259EDE6B",
+                  "E18BDC2E-5538-3A3A-92F6-95DD0E106EA5"
+                ],
+                "bytes": {
+                  "total": 16,
+                  "uuid": 16,
+                  "build-version": 0,
+                  "build-path": 0,
+                  "other": 0
+                },
+                "load_commands": [
+                  {
+                    "command": "LC_UUID"
+                  }
+                ],
+                "regions_changed": 0,
+                "regions": [],
+                "paths": [
+                  0,
+                  0
+                ],
+                "paths_differ": false,
+                "metadata_only": true,
+                "paths_only": false
+              }
+            ],
+            "paths_differ": false
+          },
+          "path": "Contents/MacOS/cinny"
+        }
+      ],
+      "only_a": [],
+      "only_b": []
+    }
+  }
+}

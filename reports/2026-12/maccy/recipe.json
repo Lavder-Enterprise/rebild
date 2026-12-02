@@ -1,0 +1,43 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/Maccy",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "Maccy"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 27A9275"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "release-process",
+      "text": "no workflow or script in the repository builds the release: how it is built is not written down here",
+      "where": ""
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "Maccy",
+        "container": "Maccy.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "Maccy.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [],
+    "xcode_versions_in_ci": [],
+    "runners": [],
+    "files_read": []
+  },
+  "model": null
+}

@@ -1,0 +1,496 @@
+{
+  "name": "CotEditor.app",
+  "bundle_id": "com.coteditor.CotEditor",
+  "version": "7.2.0",
+  "build": "860",
+  "minimum_os": "26.0",
+  "toolchain": {
+    "BuildMachineOSBuild": "26B131",
+    "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+    "DTPlatformBuild": "26B118",
+    "DTPlatformName": "macosx",
+    "DTPlatformVersion": "27.2",
+    "DTSDKBuild": "26B118",
+    "DTSDKName": "macosx27.2",
+    "DTXcode": "2720",
+    "DTXcodeBuild": "27B52"
+  },
+  "notarization_ticket": true,
+  "signature": {
+    "signed": true,
+    "authority": [
+      "Developer ID Application: Mineko IMANISHI (HT3Z3A72WZ)",
+      "Developer ID Certification Authority",
+      "Apple Root CA"
+    ],
+    "team": "HT3Z3A72WZ",
+    "identifier": "com.coteditor.CotEditor",
+    "timestamp": "23 Nov 2026 at 13:44:23",
+    "flags": "runtime"
+  },
+  "built": "2026-11-23T12:42:46Z",
+  "gatekeeper": {
+    "codesign_verify": "valid",
+    "spctl": "accepted, source=Notarized Developer ID",
+    "stapler": "ticket valid"
+  },
+  "executable": "Contents/MacOS/CotEditor",
+  "archs": [
+    "x86_64",
+    "arm64"
+  ],
+  "cdhash": {
+    "x86_64": "f08a802e2e802efeaad99d6cb2637b56f240bfd3",
+    "arm64": "39f23bc1fcdfdd8315d4c29f4a95a9baeaad03dd"
+  },
+  "slices": [
+    {
+      "arch": "x86_64",
+      "uuid": "E31EDD38-C119-33A7-8691-DFF1078C0854",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "26.0",
+        "sdk": "27.2",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "27106.1"
+          }
+        ]
+      },
+      "signed": true
+    },
+    {
+      "arch": "arm64",
+      "uuid": "5D77257D-EC25-38FB-B045-63B8D4DF1484",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "26.0",
+        "sdk": "27.2",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "27106.1"
+          }
+        ]
+      },
+      "signed": true
+    }
+  ],
+  "leaked_paths": {
+    "count": 0,
+    "roots": [],
+    "examples": []
+  },
+  "all_build_paths": [],
+  "nested_bundles": [
+    {
+      "path": "Contents/Frameworks/Sparkle.framework",
+      "kind": "framework"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+      "kind": "app"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/Resources/EditorCore_CharacterInfo.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/EditorCore_FileEncoding.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/EditorCore_LineEnding.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/EditorCore_StringUtils.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/MacUI_ControlUI.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/MacUI_Shortcut.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/Syntax_SyntaxFormat.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/Syntax_SyntaxParsers.bundle",
+      "kind": "bundle"
+    }
+  ],
+  "macho_files": [
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/MacOS/CotEditor",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    }
+  ],
+  "input": {
+    "path": "CotEditor/CotEditor_7.2.0.dmg",
+    "container": "dmg",
+    "sha256": "7df697c2108e55c1431b6f4563128e1fcb436ee56a7156df9c2846a573d42a27",
+    "size": 27885568,
+    "dmg_signature": {
+      "signed": false
+    },
+    "dmg_items": [
+      ".DS_Store",
+      ".fseventsd/",
+      ".gitignore",
+      "CotEditor.app/"
+    ]
+  },
+  "profile": {
+    "name": "CotEditor.app",
+    "bundle_id": "com.coteditor.CotEditor",
+    "version": "7.2.0",
+    "build": "860",
+    "minimum_os": "26.0",
+    "signature": {
+      "signed": true,
+      "team": "HT3Z3A72WZ",
+      "authority": "Developer ID Application: Mineko IMANISHI (HT3Z3A72WZ)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate": {
+        "com.apple.application-identifier": "org.sparkle-project.Sparkle.Autoupdate"
+      },
+      "Contents/MacOS/CotEditor": {
+        "com.apple.application-identifier": "HT3Z3A72WZ.com.coteditor.CotEditor",
+        "com.apple.developer.icloud-container-environment": "Production",
+        "com.apple.developer.icloud-container-identifiers": [
+          "iCloud.com.coteditor.CotEditor"
+        ],
+        "com.apple.developer.icloud-services": [
+          "CloudDocuments"
+        ],
+        "com.apple.developer.team-identifier": "HT3Z3A72WZ",
+        "com.apple.developer.ubiquity-container-identifiers": [
+          "iCloud.com.coteditor.CotEditor"
+        ],
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.files.user-selected.executable": true,
+        "com.apple.security.files.user-selected.read-write": true,
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2",
+        "com.apple.security.network.client": true,
+        "com.apple.security.network.server": true,
+        "com.apple.security.print": true,
+        "com.apple.security.temporary-exception.mach-lookup.global-name": [
+          "com.coteditor.CotEditor-spks",
+          "com.coteditor.CotEditor-spki"
+        ]
+      }
+    },
+    "usage_descriptions": {
+      "NSAppleEventsUsageDescription": "CotEditor needs your approval to control other applications with AppleScript."
+    },
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc"
+      ],
+      "background_only": false
+    },
+    "components": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework",
+        "identifier": "org.sparkle-project.Sparkle",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "kind": "app",
+        "identifier": "org.sparkle-project.Sparkle.Updater",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "kind": "xpc",
+        "identifier": "org.sparkle-project.DownloaderService",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "kind": "xpc",
+        "identifier": "org.sparkle-project.InstallerLauncher",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Resources/EditorCore_CharacterInfo.bundle",
+        "kind": "bundle",
+        "identifier": "editorcore.CharacterInfo.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/EditorCore_FileEncoding.bundle",
+        "kind": "bundle",
+        "identifier": "editorcore.FileEncoding.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/EditorCore_LineEnding.bundle",
+        "kind": "bundle",
+        "identifier": "editorcore.LineEnding.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/EditorCore_StringUtils.bundle",
+        "kind": "bundle",
+        "identifier": "editorcore.StringUtils.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/MacUI_ControlUI.bundle",
+        "kind": "bundle",
+        "identifier": "macui.ControlUI.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/MacUI_Shortcut.bundle",
+        "kind": "bundle",
+        "identifier": "macui.Shortcut.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/Syntax_SyntaxFormat.bundle",
+        "kind": "bundle",
+        "identifier": "syntax.SyntaxFormat.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/Syntax_SyntaxParsers.bundle",
+        "kind": "bundle",
+        "identifier": "syntax.SyntaxParsers.resources",
+        "version": null
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AVFoundation",
+        "Accessibility",
+        "AppIntents",
+        "AppKit",
+        "AudioToolbox",
+        "Carbon",
+        "Cocoa",
+        "Combine",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreServices",
+        "CoreText",
+        "CoreTransferable",
+        "DeveloperToolsSupport",
+        "Foundation",
+        "IOKit",
+        "ImageIO",
+        "Network",
+        "OSAKit",
+        "QuartzCore",
+        "QuickLookUI",
+        "Security",
+        "ServiceManagement",
+        "StoreKit",
+        "SwiftUI",
+        "Symbols",
+        "SystemConfiguration",
+        "VisionKit",
+        "WebKit",
+        "_StoreKit_SwiftUI"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libbz2.1.0.dylib",
+        "libc++.1.dylib",
+        "libcompression.dylib",
+        "libobjc.A.dylib",
+        "libxar.1.dylib",
+        "libz.1.dylib",
+        "swift/libswiftAVFoundation.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreLocation.dylib",
+        "swift/libswiftCoreMIDI.dylib",
+        "swift/libswiftCoreMedia.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftOSLog.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftObservation.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftQuickLookUI.dylib",
+        "swift/libswiftSpatial.dylib",
+        "swift/libswiftSynchronization.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswift_Builtin_float.dylib",
+        "swift/libswift_Concurrency.dylib",
+        "swift/libswift_DarwinFoundation1.dylib",
+        "swift/libswift_StringProcessing.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "Sparkle"
+      ]
+    },
+    "hosts": {
+      "aki-null.net": 1,
+      "apps.apple.com": 2,
+      "bibtex.tug.org": 1,
+      "blog.livedoor.jp": 1,
+      "blogs.dion.ne.jp": 1,
+      "certs.apple.com": 7,
+      "coteditor.com": 143,
+      "d.hatena.ne.jp": 1,
+      "dart.dev": 1,
+      "decayed-sea.sakura.ne.jp": 1,
+      "developer.apple.com": 2,
+      "dlang.org": 1,
+      "docutils.sourceforge.io": 1,
+      "doratex.hatenablog.jp": 1,
+      "drumsoft.com": 2,
+      "github.com": 19,
+      "go.dev": 1,
+      "gururi.com": 1,
+      "gururi.macj.net": 1,
+      "hetima.com": 2,
+      "jamlog.podzone.org": 1,
+      "julialang.org": 1,
+      "kapeli.com": 2,
+      "kirika.la.coocan.jp": 1,
+      "konn-san.com": 1,
+      "kotlinlang.org": 1,
+      "mahonet.info": 1,
+      "mount-q.com": 1,
+      "naotaka.com": 1,
+      "onevcat.com": 1,
+      "pisces-319.seesaa.net": 1,
+      "shiki.inmu.pro": 1,
+      "sites.google.com": 1,
+      "sparkle-project.org": 6,
+      "support.apple.com": 14,
+      "travel-lab.info": 1,
+      "tree-sitter.github.io": 2,
+      "twitter.com": 2,
+      "unicode-org.github.io": 3,
+      "wolfrosch.com": 2,
+      "www.andymatuschak.org": 1,
+      "www.aynimac.com": 1,
+      "www.bbcode.org": 1,
+      "www.daemonology.net": 1,
+      "www.drycarbon.com": 1,
+      "www.fan.gr.jp": 2,
+      "www.haskell.org": 1,
+      "www.lua.org": 1,
+      "www.m-m-j.com": 1,
+      "www.nasm.us": 1,
+      "www.rottel.net": 1,
+      "www.rust-lang.org": 1,
+      "www.scala-lang.org": 1,
+      "www.tomapd.net": 1,
+      "www.zim.jp": 1,
+      "www001.upp.so-net.ne.jp": 1,
+      "zumuya.com": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 1947,
+      "bytes": 140899828,
+      "not_scanned_for_strings": 0
+    }
+  }
+}

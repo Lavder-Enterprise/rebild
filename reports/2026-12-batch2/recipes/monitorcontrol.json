@@ -1,0 +1,5 @@
+{
+  "xcodebuild": {"scheme": "MonitorControl"},
+  "toolchain": [{"command": "xcodebuild -version", "expect": "Build version 17A400"}],
+  "notes": "MonitorControl 4.4.0. No workflow or script in the repository builds the release. The «Increase Build Number» phase adds 1 to CFBundleVersion in the source tree when files changed."
+}

@@ -1,0 +1,11 @@
+{
+  "xcodebuild": {
+    "scheme": "Pareto Security",
+    "configuration": "Release",
+    "args": ["-clonedSourcePackagesDirPath", "SourcePackages"],
+    "settings": ["CURRENT_PROJECT_VERSION=16009", "MARKETING_VERSION=1.51.0"],
+    "resolve_packages": true
+  },
+  "toolchain": [{"command": "xcodebuild -version", "expect": "Build version 27B52"}],
+  "notes": "Pareto Security 1.51.0, as `make archive-release` builds it from .github/workflows/release.yml. The Makefile computes CURRENT_PROJECT_VERSION from the number of commits (16009 = 909 commits + 15100), so a shallow clone needs it passed. No Package.resolved is committed: packages resolve to the newest versions the project allows on the day of the build."
+}

@@ -1,0 +1,74 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/MonitorControl",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "MonitorControl"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 17A400"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "release-process",
+      "text": "no workflow or script in the repository builds the release: how it is built is not written down here",
+      "where": ""
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00ab[Format] Run SwiftFormat\u00bb needs a tool that the repository may not pin",
+      "where": "MonitorControl.xcodeproj"
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abIncrease Build Number\u00bb writes values into a plist",
+      "where": "MonitorControl.xcodeproj"
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abSync Version Numbers\u00bb writes values into a plist",
+      "where": "MonitorControl.xcodeproj"
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00ab[Lint] Run SwiftLint\u00bb needs a tool that the repository may not pin",
+      "where": "MonitorControl.xcodeproj"
+    },
+    {
+      "kind": "dependencies",
+      "text": "3 package references follow a branch (2.x, main, master), not a version",
+      "where": ""
+    },
+    {
+      "kind": "toolchain",
+      "text": "the project targets macOS 10.14; the installed Xcode builds for 12.0 or later and refuses it: this project needs the older Xcode that built the release",
+      "where": ""
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "MonitorControl",
+        "container": "MonitorControl.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "MonitorControl.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [],
+    "make_targets_run_by_release_workflows": [],
+    "xcode_versions_in_ci": [],
+    "runners": [],
+    "files_read": []
+  },
+  "model": null
+}

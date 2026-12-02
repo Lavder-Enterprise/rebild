@@ -1,0 +1,3345 @@
+{
+  "tool": "rebild",
+  "command": "verify",
+  "release": {
+    "name": "Stats.app",
+    "bundle_id": "eu.exelban.Stats",
+    "version": "3.1.2",
+    "build": "859",
+    "minimum_os": "12.0",
+    "toolchain": {
+      "BuildMachineOSBuild": "26B131",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "26B118",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "27.2",
+      "DTSDKBuild": "26B118",
+      "DTSDKName": "macosx27.2",
+      "DTXcode": "2720",
+      "DTXcodeBuild": "27B52"
+    },
+    "notarization_ticket": true,
+    "signature": {
+      "signed": true,
+      "authority": [
+        "Developer ID Application: Serhiy Mytrovtsiy (RP2S87B72W)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "team": "RP2S87B72W",
+      "identifier": "eu.exelban.Stats",
+      "timestamp": "29 Nov 2026 at 11:31:00",
+      "flags": "runtime"
+    },
+    "built": "2026-11-29T10:30:07Z",
+    "gatekeeper": {
+      "codesign_verify": "valid",
+      "spctl": "accepted, source=Notarized Developer ID",
+      "stapler": "ticket valid"
+    },
+    "executable": "Contents/MacOS/Stats",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "cdhash": {
+      "x86_64": "12a94a356226c3a7d5293a116c5526299f367d6f",
+      "arm64": "81207be4a5ed30bbc7009bf28d00b66649e70bfb"
+    },
+    "slices": [
+      {
+        "arch": "x86_64",
+        "uuid": "E8F5E11E-AE65-3270-8C93-7D82DE35F648",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "12.0",
+          "sdk": "27.2",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27106.1"
+            }
+          ]
+        },
+        "signed": true
+      },
+      {
+        "arch": "arm64",
+        "uuid": "0198C47C-C17C-37A3-916E-90C9FB9102E2",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "12.0",
+          "sdk": "27.2",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27106.1"
+            }
+          ]
+        },
+        "signed": true
+      }
+    ],
+    "leaked_paths": {
+      "count": 3,
+      "roots": [
+        "/Users/[user]/Projects/stats/Stats/"
+      ],
+      "examples": [
+        "/Users/[user]/Projects/stats/Stats/AppDelegate.swift",
+        "/Users/[user]/Projects/stats/Stats/Views/AppSettings.swift",
+        "/Users/[user]/Projects/stats/Stats/helpers.swift"
+      ]
+    },
+    "all_build_paths": [
+      "/Users/[user]/Projects/stats/Kit/helpers.swift",
+      "/Users/[user]/Projects/stats/Kit/module/module.swift",
+      "/Users/[user]/Projects/stats/Kit/module/reader.swift",
+      "/Users/[user]/Projects/stats/Kit/module/widget.swift",
+      "/Users/[user]/Projects/stats/Kit/plugins/Reachability.swift",
+      "/Users/[user]/Projects/stats/Kit/plugins/SystemKit.swift",
+      "/Users/[user]/Projects/stats/Kit/plugins/SystemStats.swift",
+      "/Users/[user]/Projects/stats/Modules/Battery/readers.swift",
+      "/Users/[user]/Projects/stats/Modules/Bluetooth/readers.swift",
+      "/Users/[user]/Projects/stats/Modules/CPU/readers.swift",
+      "/Users/[user]/Projects/stats/Modules/Disk/preview.swift",
+      "/Users/[user]/Projects/stats/Modules/Disk/readers.swift",
+      "/Users/[user]/Projects/stats/Modules/GPU/reader.swift",
+      "/Users/[user]/Projects/stats/Modules/Net/main.swift",
+      "/Users/[user]/Projects/stats/Modules/Net/readers.swift",
+      "/Users/[user]/Projects/stats/Modules/RAM/readers.swift",
+      "/Users/[user]/Projects/stats/Modules/Sensors/readers.swift",
+      "/Users/[user]/Projects/stats/Stats/AppDelegate.swift",
+      "/Users/[user]/Projects/stats/Stats/Views/AppSettings.swift",
+      "/Users/[user]/Projects/stats/Stats/helpers.swift"
+    ],
+    "nested_bundles": [
+      {
+        "path": "Contents/Frameworks/Battery.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Bluetooth.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/CPU.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Clock.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Disk.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/GPU.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Kit.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Net.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/RAM.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Remote.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Sensors.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Library/LoginItems/LaunchAtLogin.app",
+        "kind": "app"
+      },
+      {
+        "path": "Contents/PlugIns/WidgetsExtension.appex",
+        "kind": "appex"
+      },
+      {
+        "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework",
+        "kind": "framework"
+      }
+    ],
+    "macho_files": [
+      {
+        "path": "Contents/Frameworks/Battery.framework/Versions/A/Battery",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Bluetooth.framework/Versions/A/Bluetooth",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/CPU.framework/Versions/A/CPU",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Clock.framework/Versions/A/Clock",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Disk.framework/Versions/A/Disk",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/GPU.framework/Versions/A/GPU",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Kit.framework/Versions/A/Kit",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Net.framework/Versions/A/Net",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/RAM.framework/Versions/A/RAM",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Remote.framework/Versions/A/Remote",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sensors.framework/Versions/A/Sensors",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/MacOS/LaunchAtLogin",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/MacOS/Stats",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/Net",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/MacOS/WidgetsExtension",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Resources/smc",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ],
+    "input": {
+      "path": "stats/Stats.dmg",
+      "container": "dmg",
+      "sha256": "9fb5b95bc5dbe28767e88aff3c54e033cb25d5ca14332ac40e24f03a82f2bc44",
+      "size": 8762918,
+      "dmg_signature": {
+        "signed": false
+      },
+      "dmg_items": [
+        ".DS_Store",
+        ".background/",
+        "Applications@ -> /Applications",
+        "Stats.app/"
+      ]
+    }
+  },
+  "local_toolchain": {
+    "Xcode": "27.2",
+    "DTXcodeBuild": "27B52",
+    "DTSDKBuild": "26B118",
+    "SDKVersion": "27.2",
+    "BuildMachineOSBuild": "26B131",
+    "macOS": "27.2.1",
+    "machine": "arm64"
+  },
+  "warnings": [],
+  "attestation": null,
+  "build": {
+    "tool": "rebild",
+    "command": "build",
+    "source": "src/stats",
+    "source_commit": "fa4235cd83f19f05d9369dd10c3d2ca8ab880fc6",
+    "scheme": "Stats",
+    "configuration": null,
+    "workdir": "/Users/Shared/rebild",
+    "source_root": "/Users/Shared/rebild/src-xxxxxxx/",
+    "derived_root": "/Users/Shared/rebild/DD-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/",
+    "sign": "adhoc",
+    "recipe": null,
+    "action": "archive",
+    "packages_pinned": true,
+    "packages_before": null,
+    "notes": [],
+    "toolchain_checks": [],
+    "xcodebuild": [
+      "xcodebuild",
+      "archive",
+      "-project",
+      "/Users/Shared/rebild/src-xxxxxxx/Stats.xcodeproj",
+      "-scheme",
+      "Stats",
+      "-destination",
+      "generic/platform=macOS",
+      "-archivePath",
+      "/Users/Shared/rebild/archive/Stats.xcarchive",
+      "-derivedDataPath",
+      "/Users/Shared/rebild/DD-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "-onlyUsePackageVersionsFromResolvedFile",
+      "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+      "REBILD_HAS_=NO",
+      "REBILD_ID_NO=",
+      "REBILD_ID_YES=-",
+      "CODE_SIGN_STYLE=Manual",
+      "PROVISIONING_PROFILE_SPECIFIER=",
+      "PROVISIONING_PROFILE=",
+      "ARCHS=x86_64 arm64",
+      "ONLY_ACTIVE_ARCH=NO"
+    ],
+    "exit_code": 0,
+    "seconds": 120.6,
+    "log": "rebuild/xcodebuild.log",
+    "toolchain": {
+      "Xcode": "27.2",
+      "DTXcodeBuild": "27B52",
+      "DTSDKBuild": "26B118",
+      "SDKVersion": "27.2",
+      "BuildMachineOSBuild": "26B131",
+      "macOS": "27.2.1",
+      "machine": "arm64"
+    },
+    "packages": [],
+    "started": "2026-12-02T09:31:28+0100",
+    "app": "rebuild/Stats.app"
+  },
+  "compare": {
+    "tool": "rebild",
+    "command": "compare",
+    "labels": [
+      "release",
+      "rebuild"
+    ],
+    "a": {
+      "name": "Stats.app",
+      "bundle_id": "eu.exelban.Stats",
+      "version": "3.1.2",
+      "build": "859",
+      "minimum_os": "12.0",
+      "toolchain": {
+        "BuildMachineOSBuild": "26B131",
+        "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+        "DTPlatformBuild": "26B118",
+        "DTPlatformName": "macosx",
+        "DTPlatformVersion": "27.2",
+        "DTSDKBuild": "26B118",
+        "DTSDKName": "macosx27.2",
+        "DTXcode": "2720",
+        "DTXcodeBuild": "27B52"
+      },
+      "notarization_ticket": true,
+      "signature": {
+        "signed": true,
+        "authority": [
+          "Developer ID Application: Serhiy Mytrovtsiy (RP2S87B72W)",
+          "Developer ID Certification Authority",
+          "Apple Root CA"
+        ],
+        "team": "RP2S87B72W",
+        "identifier": "eu.exelban.Stats",
+        "timestamp": "29 Nov 2026 at 11:31:00",
+        "flags": "runtime"
+      },
+      "built": "2026-11-29T10:30:07Z",
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      },
+      "executable": "Contents/MacOS/Stats",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ],
+      "cdhash": {
+        "x86_64": "12a94a356226c3a7d5293a116c5526299f367d6f",
+        "arm64": "81207be4a5ed30bbc7009bf28d00b66649e70bfb"
+      },
+      "slices": [
+        {
+          "arch": "x86_64",
+          "uuid": "E8F5E11E-AE65-3270-8C93-7D82DE35F648",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "12.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27106.1"
+              }
+            ]
+          },
+          "signed": true
+        },
+        {
+          "arch": "arm64",
+          "uuid": "0198C47C-C17C-37A3-916E-90C9FB9102E2",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "12.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27106.1"
+              }
+            ]
+          },
+          "signed": true
+        }
+      ],
+      "leaked_paths": {
+        "count": 3,
+        "roots": [
+          "/Users/[user]/Projects/stats/Stats/"
+        ],
+        "examples": [
+          "/Users/[user]/Projects/stats/Stats/AppDelegate.swift",
+          "/Users/[user]/Projects/stats/Stats/Views/AppSettings.swift",
+          "/Users/[user]/Projects/stats/Stats/helpers.swift"
+        ]
+      },
+      "all_build_paths": [
+        "/Users/[user]/Projects/stats/Kit/helpers.swift",
+        "/Users/[user]/Projects/stats/Kit/module/module.swift",
+        "/Users/[user]/Projects/stats/Kit/module/reader.swift",
+        "/Users/[user]/Projects/stats/Kit/module/widget.swift",
+        "/Users/[user]/Projects/stats/Kit/plugins/Reachability.swift",
+        "/Users/[user]/Projects/stats/Kit/plugins/SystemKit.swift",
+        "/Users/[user]/Projects/stats/Kit/plugins/SystemStats.swift",
+        "/Users/[user]/Projects/stats/Modules/Battery/readers.swift",
+        "/Users/[user]/Projects/stats/Modules/Bluetooth/readers.swift",
+        "/Users/[user]/Projects/stats/Modules/CPU/readers.swift",
+        "/Users/[user]/Projects/stats/Modules/Disk/preview.swift",
+        "/Users/[user]/Projects/stats/Modules/Disk/readers.swift",
+        "/Users/[user]/Projects/stats/Modules/GPU/reader.swift",
+        "/Users/[user]/Projects/stats/Modules/Net/main.swift",
+        "/Users/[user]/Projects/stats/Modules/Net/readers.swift",
+        "/Users/[user]/Projects/stats/Modules/RAM/readers.swift",
+        "/Users/[user]/Projects/stats/Modules/Sensors/readers.swift",
+        "/Users/[user]/Projects/stats/Stats/AppDelegate.swift",
+        "/Users/[user]/Projects/stats/Stats/Views/AppSettings.swift",
+        "/Users/[user]/Projects/stats/Stats/helpers.swift"
+      ],
+      "nested_bundles": [
+        {
+          "path": "Contents/Frameworks/Battery.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Bluetooth.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/CPU.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Clock.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Disk.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/GPU.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Kit.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Net.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/RAM.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Remote.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Sensors.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Library/LoginItems/LaunchAtLogin.app",
+          "kind": "app"
+        },
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex",
+          "kind": "appex"
+        },
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework",
+          "kind": "framework"
+        }
+      ],
+      "macho_files": [
+        {
+          "path": "Contents/Frameworks/Battery.framework/Versions/A/Battery",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Bluetooth.framework/Versions/A/Bluetooth",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/CPU.framework/Versions/A/CPU",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Clock.framework/Versions/A/Clock",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Disk.framework/Versions/A/Disk",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/GPU.framework/Versions/A/GPU",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Kit.framework/Versions/A/Kit",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Net.framework/Versions/A/Net",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/RAM.framework/Versions/A/RAM",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Remote.framework/Versions/A/Remote",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sensors.framework/Versions/A/Sensors",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/MacOS/LaunchAtLogin",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/MacOS/Stats",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/Net",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/MacOS/WidgetsExtension",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Resources/smc",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "input": {
+        "path": "stats/Stats.dmg",
+        "container": "dmg",
+        "dmg_signature": {
+          "signed": false
+        },
+        "dmg_items": [
+          ".DS_Store",
+          ".background/",
+          "Applications@ -> /Applications",
+          "Stats.app/"
+        ]
+      }
+    },
+    "b": {
+      "name": "Stats.app",
+      "bundle_id": "eu.exelban.Stats",
+      "version": "3.1.2",
+      "build": "859",
+      "minimum_os": "12.0",
+      "toolchain": {
+        "BuildMachineOSBuild": "26B131",
+        "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+        "DTPlatformBuild": "26B118",
+        "DTPlatformName": "macosx",
+        "DTPlatformVersion": "27.2",
+        "DTSDKBuild": "26B118",
+        "DTSDKName": "macosx27.2",
+        "DTXcode": "2720",
+        "DTXcodeBuild": "27B52"
+      },
+      "notarization_ticket": false,
+      "signature": {
+        "signed": true,
+        "team": "not set",
+        "identifier": "eu.exelban.Stats",
+        "signature": "adhoc",
+        "flags": "adhoc,runtime"
+      },
+      "built": "2026-12-02T08:33:15Z",
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "rejected",
+        "stapler": "no valid stapled ticket"
+      },
+      "executable": "Contents/MacOS/Stats",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ],
+      "cdhash": {
+        "x86_64": "040e770763c4a0b3899de3385400207fa0acf7a4",
+        "arm64": "9154326850e010f51ea1af1ebea862afe686f884"
+      },
+      "slices": [
+        {
+          "arch": "x86_64",
+          "uuid": "458765D5-8237-3E9F-A201-7075973A07A4",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "12.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27106.1"
+              }
+            ]
+          },
+          "signed": true
+        },
+        {
+          "arch": "arm64",
+          "uuid": "D4E5309D-6FA3-31DC-A5E3-9C56F3ABAF67",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "12.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27106.1"
+              }
+            ]
+          },
+          "signed": true
+        }
+      ],
+      "leaked_paths": {
+        "count": 3,
+        "roots": [
+          "/Users/Shared/rebild/src-xxxxxxx/Stats/"
+        ],
+        "examples": [
+          "/Users/Shared/rebild/src-xxxxxxx/Stats/AppDelegate.swift",
+          "/Users/Shared/rebild/src-xxxxxxx/Stats/Views/AppSettings.swift",
+          "/Users/Shared/rebild/src-xxxxxxx/Stats/helpers.swift"
+        ]
+      },
+      "all_build_paths": [
+        "/Users/Shared/rebild/src-xxxxxxx/Kit/helpers.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Kit/module/module.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Kit/module/reader.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Kit/module/widget.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Kit/plugins/Reachability.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Kit/plugins/SystemKit.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Kit/plugins/SystemStats.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/Battery/readers.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/Bluetooth/readers.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/CPU/readers.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/Disk/preview.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/Disk/readers.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/GPU/reader.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/Net/main.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/Net/readers.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/RAM/readers.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Modules/Sensors/readers.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Stats/AppDelegate.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Stats/Views/AppSettings.swift",
+        "/Users/Shared/rebild/src-xxxxxxx/Stats/helpers.swift"
+      ],
+      "nested_bundles": [
+        {
+          "path": "Contents/Frameworks/Battery.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Bluetooth.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/CPU.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Clock.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Disk.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/GPU.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Kit.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Net.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/RAM.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Remote.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Sensors.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Library/LoginItems/LaunchAtLogin.app",
+          "kind": "app"
+        },
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex",
+          "kind": "appex"
+        },
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework",
+          "kind": "framework"
+        }
+      ],
+      "macho_files": [
+        {
+          "path": "Contents/Frameworks/Battery.framework/Versions/A/Battery",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Bluetooth.framework/Versions/A/Bluetooth",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/CPU.framework/Versions/A/CPU",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Clock.framework/Versions/A/Clock",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Disk.framework/Versions/A/Disk",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/GPU.framework/Versions/A/GPU",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Kit.framework/Versions/A/Kit",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Net.framework/Versions/A/Net",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/RAM.framework/Versions/A/RAM",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Remote.framework/Versions/A/Remote",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sensors.framework/Versions/A/Sensors",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/MacOS/LaunchAtLogin",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/MacOS/Stats",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/Net",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/MacOS/WidgetsExtension",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Resources/smc",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "input": {
+        "path": "rebuild/Stats.app",
+        "container": "app"
+      }
+    },
+    "normalization": {
+      "release": {
+        "signatures_removed": 17,
+        "files_removed": [
+          "Contents/CodeResources",
+          "Contents/_CodeSignature/",
+          "Contents/Frameworks/Battery.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Bluetooth.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/CPU.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Clock.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Disk.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/GPU.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Kit.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Net.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/RAM.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Remote.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Sensors.framework/Versions/A/_CodeSignature/",
+          "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/_CodeSignature/",
+          "Contents/PlugIns/WidgetsExtension.appex/Contents/_CodeSignature/",
+          "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/_CodeSignature/"
+        ],
+        "linkedit_vmsize_normalized": 34,
+        "universal_headers_normalized": 0,
+        "failures": []
+      },
+      "rebuild": {
+        "signatures_removed": 17,
+        "files_removed": [
+          "Contents/_CodeSignature/",
+          "Contents/Frameworks/Battery.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Bluetooth.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/CPU.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Clock.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Disk.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/GPU.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Kit.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Net.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/RAM.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Remote.framework/Versions/A/_CodeSignature/",
+          "Contents/Frameworks/Sensors.framework/Versions/A/_CodeSignature/",
+          "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/_CodeSignature/",
+          "Contents/PlugIns/WidgetsExtension.appex/Contents/_CodeSignature/",
+          "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/_CodeSignature/"
+        ],
+        "linkedit_vmsize_normalized": 6,
+        "universal_headers_normalized": 0,
+        "failures": []
+      }
+    },
+    "verdict": "equivalent",
+    "causes": [
+      {
+        "id": "build-path",
+        "text": "Absolute build paths are embedded in the binaries and differ",
+        "evidence": {
+          "roots_a": [
+            "/Users/[user]/Projects/stats/"
+          ],
+          "roots_b": [
+            "/Users/Shared/rebild/src-xxxxxxx/"
+          ],
+          "files_with_paths": [
+            11,
+            11
+          ]
+        }
+      },
+      {
+        "id": "build-path-strings",
+        "text": "Mach-O files whose only changed bytes are embedded build paths of the same length",
+        "evidence": [
+          "Contents/Frameworks/Battery.framework/Versions/A/Battery",
+          "Contents/Frameworks/Bluetooth.framework/Versions/A/Bluetooth",
+          "Contents/Frameworks/CPU.framework/Versions/A/CPU",
+          "Contents/Frameworks/Disk.framework/Versions/A/Disk",
+          "Contents/Frameworks/GPU.framework/Versions/A/GPU",
+          "Contents/Frameworks/Kit.framework/Versions/A/Kit",
+          "Contents/Frameworks/Net.framework/Versions/A/Net",
+          "Contents/Frameworks/RAM.framework/Versions/A/RAM",
+          "Contents/Frameworks/Sensors.framework/Versions/A/Sensors",
+          "Contents/MacOS/Stats",
+          "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/Net"
+        ]
+      },
+      {
+        "id": "generated",
+        "text": "Files that are the same once values generated at build time are masked (storyboard UUIDs, nib table order, asset rendition names)",
+        "evidence": [
+          "Contents/Resources/Assets.car"
+        ]
+      }
+    ],
+    "signed_pages": {
+      "release": {
+        "slices": 34,
+        "header_pages": 49,
+        "header_pages_matching": 0,
+        "other_pages": 2146,
+        "other_pages_matching": 2118,
+        "files": 17,
+        "per_slice": [
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 14,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 13,
+            "other_pages_matching": 12,
+            "first_mismatch": 6,
+            "path": "Contents/Frameworks/Battery.framework/Versions/A/Battery",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 52,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 50,
+            "other_pages_matching": 49,
+            "first_mismatch": 28,
+            "path": "Contents/Frameworks/Battery.framework/Versions/A/Battery",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 15,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 14,
+            "other_pages_matching": 13,
+            "first_mismatch": 7,
+            "path": "Contents/Frameworks/Bluetooth.framework/Versions/A/Bluetooth",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 54,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 52,
+            "other_pages_matching": 51,
+            "first_mismatch": 33,
+            "path": "Contents/Frameworks/Bluetooth.framework/Versions/A/Bluetooth",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 24,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 23,
+            "other_pages_matching": 22,
+            "first_mismatch": 13,
+            "path": "Contents/Frameworks/CPU.framework/Versions/A/CPU",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 95,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 93,
+            "other_pages_matching": 92,
+            "first_mismatch": 56,
+            "path": "Contents/Frameworks/CPU.framework/Versions/A/CPU",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 18,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 17,
+            "other_pages_matching": 17,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Clock.framework/Versions/A/Clock",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 65,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 63,
+            "other_pages_matching": 63,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Clock.framework/Versions/A/Clock",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 33,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 32,
+            "other_pages_matching": 31,
+            "first_mismatch": 19,
+            "path": "Contents/Frameworks/Disk.framework/Versions/A/Disk",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 132,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 130,
+            "other_pages_matching": 128,
+            "first_mismatch": 83,
+            "path": "Contents/Frameworks/Disk.framework/Versions/A/Disk",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 22,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 21,
+            "other_pages_matching": 20,
+            "first_mismatch": 12,
+            "path": "Contents/Frameworks/GPU.framework/Versions/A/GPU",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 80,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 78,
+            "other_pages_matching": 77,
+            "first_mismatch": 46,
+            "path": "Contents/Frameworks/GPU.framework/Versions/A/GPU",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 132,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 131,
+            "other_pages_matching": 129,
+            "first_mismatch": 86,
+            "path": "Contents/Frameworks/Kit.framework/Versions/A/Kit",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 555,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 553,
+            "other_pages_matching": 549,
+            "first_mismatch": 387,
+            "path": "Contents/Frameworks/Kit.framework/Versions/A/Kit",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 35,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 34,
+            "other_pages_matching": 33,
+            "first_mismatch": 19,
+            "path": "Contents/Frameworks/Net.framework/Versions/A/Net",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 137,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 135,
+            "other_pages_matching": 134,
+            "first_mismatch": 85,
+            "path": "Contents/Frameworks/Net.framework/Versions/A/Net",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 21,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 20,
+            "other_pages_matching": 19,
+            "first_mismatch": 10,
+            "path": "Contents/Frameworks/RAM.framework/Versions/A/RAM",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 77,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 75,
+            "other_pages_matching": 74,
+            "first_mismatch": 43,
+            "path": "Contents/Frameworks/RAM.framework/Versions/A/RAM",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 25,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 24,
+            "other_pages_matching": 24,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Remote.framework/Versions/A/Remote",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 98,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 96,
+            "other_pages_matching": 96,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Remote.framework/Versions/A/Remote",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 29,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 28,
+            "other_pages_matching": 27,
+            "first_mismatch": 17,
+            "path": "Contents/Frameworks/Sensors.framework/Versions/A/Sensors",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 109,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 107,
+            "other_pages_matching": 106,
+            "first_mismatch": 75,
+            "path": "Contents/Frameworks/Sensors.framework/Versions/A/Sensors",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 7,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 6,
+            "other_pages_matching": 6,
+            "first_mismatch": null,
+            "path": "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 19,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 17,
+            "other_pages_matching": 17,
+            "first_mismatch": null,
+            "path": "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 4,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 3,
+            "other_pages_matching": 3,
+            "first_mismatch": null,
+            "path": "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/MacOS/LaunchAtLogin",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 7,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 6,
+            "other_pages_matching": 6,
+            "first_mismatch": null,
+            "path": "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/MacOS/LaunchAtLogin",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 23,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 22,
+            "other_pages_matching": 21,
+            "first_mismatch": 16,
+            "path": "Contents/MacOS/Stats",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 97,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 95,
+            "other_pages_matching": 93,
+            "first_mismatch": 71,
+            "path": "Contents/MacOS/Stats",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 35,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 34,
+            "other_pages_matching": 33,
+            "first_mismatch": 19,
+            "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/Net",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 137,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 135,
+            "other_pages_matching": 134,
+            "first_mismatch": 85,
+            "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/Net",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 5,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 4,
+            "other_pages_matching": 4,
+            "first_mismatch": null,
+            "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/MacOS/WidgetsExtension",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 14,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 12,
+            "other_pages_matching": 12,
+            "first_mismatch": null,
+            "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/MacOS/WidgetsExtension",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 6,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 5,
+            "other_pages_matching": 5,
+            "first_mismatch": null,
+            "path": "Contents/Resources/smc",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 19,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 18,
+            "other_pages_matching": 18,
+            "first_mismatch": null,
+            "path": "Contents/Resources/smc",
+            "arch": "x86_64"
+          }
+        ]
+      },
+      "rebuild": {
+        "slices": 34,
+        "header_pages": 49,
+        "header_pages_matching": 0,
+        "other_pages": 2146,
+        "other_pages_matching": 2118,
+        "files": 17,
+        "per_slice": [
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 14,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 13,
+            "other_pages_matching": 12,
+            "first_mismatch": 6,
+            "path": "Contents/Frameworks/Battery.framework/Versions/A/Battery",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 52,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 50,
+            "other_pages_matching": 49,
+            "first_mismatch": 28,
+            "path": "Contents/Frameworks/Battery.framework/Versions/A/Battery",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 15,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 14,
+            "other_pages_matching": 13,
+            "first_mismatch": 7,
+            "path": "Contents/Frameworks/Bluetooth.framework/Versions/A/Bluetooth",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 54,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 52,
+            "other_pages_matching": 51,
+            "first_mismatch": 33,
+            "path": "Contents/Frameworks/Bluetooth.framework/Versions/A/Bluetooth",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 24,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 23,
+            "other_pages_matching": 22,
+            "first_mismatch": 13,
+            "path": "Contents/Frameworks/CPU.framework/Versions/A/CPU",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 95,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 93,
+            "other_pages_matching": 92,
+            "first_mismatch": 56,
+            "path": "Contents/Frameworks/CPU.framework/Versions/A/CPU",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 18,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 17,
+            "other_pages_matching": 17,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Clock.framework/Versions/A/Clock",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 65,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 63,
+            "other_pages_matching": 63,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Clock.framework/Versions/A/Clock",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 33,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 32,
+            "other_pages_matching": 31,
+            "first_mismatch": 19,
+            "path": "Contents/Frameworks/Disk.framework/Versions/A/Disk",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 132,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 130,
+            "other_pages_matching": 128,
+            "first_mismatch": 83,
+            "path": "Contents/Frameworks/Disk.framework/Versions/A/Disk",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 22,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 21,
+            "other_pages_matching": 20,
+            "first_mismatch": 12,
+            "path": "Contents/Frameworks/GPU.framework/Versions/A/GPU",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 80,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 78,
+            "other_pages_matching": 77,
+            "first_mismatch": 46,
+            "path": "Contents/Frameworks/GPU.framework/Versions/A/GPU",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 132,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 131,
+            "other_pages_matching": 129,
+            "first_mismatch": 86,
+            "path": "Contents/Frameworks/Kit.framework/Versions/A/Kit",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 555,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 553,
+            "other_pages_matching": 549,
+            "first_mismatch": 387,
+            "path": "Contents/Frameworks/Kit.framework/Versions/A/Kit",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 35,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 34,
+            "other_pages_matching": 33,
+            "first_mismatch": 19,
+            "path": "Contents/Frameworks/Net.framework/Versions/A/Net",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 137,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 135,
+            "other_pages_matching": 134,
+            "first_mismatch": 85,
+            "path": "Contents/Frameworks/Net.framework/Versions/A/Net",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 21,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 20,
+            "other_pages_matching": 19,
+            "first_mismatch": 10,
+            "path": "Contents/Frameworks/RAM.framework/Versions/A/RAM",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 77,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 75,
+            "other_pages_matching": 74,
+            "first_mismatch": 43,
+            "path": "Contents/Frameworks/RAM.framework/Versions/A/RAM",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 25,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 24,
+            "other_pages_matching": 24,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Remote.framework/Versions/A/Remote",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 98,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 96,
+            "other_pages_matching": 96,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Remote.framework/Versions/A/Remote",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 29,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 28,
+            "other_pages_matching": 27,
+            "first_mismatch": 17,
+            "path": "Contents/Frameworks/Sensors.framework/Versions/A/Sensors",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 109,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 107,
+            "other_pages_matching": 106,
+            "first_mismatch": 75,
+            "path": "Contents/Frameworks/Sensors.framework/Versions/A/Sensors",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 7,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 6,
+            "other_pages_matching": 6,
+            "first_mismatch": null,
+            "path": "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 19,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 17,
+            "other_pages_matching": 17,
+            "first_mismatch": null,
+            "path": "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 4,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 3,
+            "other_pages_matching": 3,
+            "first_mismatch": null,
+            "path": "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/MacOS/LaunchAtLogin",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 7,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 6,
+            "other_pages_matching": 6,
+            "first_mismatch": null,
+            "path": "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/MacOS/LaunchAtLogin",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 23,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 22,
+            "other_pages_matching": 21,
+            "first_mismatch": 16,
+            "path": "Contents/MacOS/Stats",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 97,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 95,
+            "other_pages_matching": 93,
+            "first_mismatch": 71,
+            "path": "Contents/MacOS/Stats",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 35,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 34,
+            "other_pages_matching": 33,
+            "first_mismatch": 19,
+            "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/Net",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 137,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 135,
+            "other_pages_matching": 134,
+            "first_mismatch": 85,
+            "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/Net",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 5,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 4,
+            "other_pages_matching": 4,
+            "first_mismatch": null,
+            "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/MacOS/WidgetsExtension",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 14,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 12,
+            "other_pages_matching": 12,
+            "first_mismatch": null,
+            "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/MacOS/WidgetsExtension",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 6,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 5,
+            "other_pages_matching": 5,
+            "first_mismatch": null,
+            "path": "Contents/Resources/smc",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 19,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 18,
+            "other_pages_matching": 18,
+            "first_mismatch": null,
+            "path": "Contents/Resources/smc",
+            "arch": "x86_64"
+          }
+        ]
+      }
+    },
+    "summary": {
+      "files": 175,
+      "identical": 163,
+      "different": 12,
+      "only_a": 0,
+      "only_b": 0,
+      "macho_files": 17,
+      "macho_different": 11,
+      "by_category": {
+        "build-path": 11,
+        "generated": 1
+      },
+      "macho_bytes": {
+        "slices_compared": 22,
+        "slices_of_another_size": 0,
+        "total": 1363,
+        "uuid": 351,
+        "build-version": 0,
+        "build-path": 1012,
+        "other": 0
+      },
+      "other_files_by_category": {
+        "generated": 1
+      }
+    },
+    "components": [
+      {
+        "component": "(app)",
+        "files": 53,
+        "different": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Frameworks/Battery.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Frameworks/Bluetooth.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Frameworks/CPU.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Frameworks/Clock.framework",
+        "files": 6,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Disk.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Frameworks/GPU.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Frameworks/Kit.framework",
+        "files": 10,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Frameworks/Net.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Frameworks/RAM.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Frameworks/Remote.framework",
+        "files": 6,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sensors.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Library/LoginItems/LaunchAtLogin.app",
+        "files": 3,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/PlugIns/WidgetsExtension.appex",
+        "files": 43,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      }
+    ],
+    "files": [
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                212872,
+                212872
+              ],
+              "uuid": [
+                "B833E50A-882D-3270-B1E7-D43F86CE318C",
+                "50EE759C-D03B-39C4-82C0-8769623620BE"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    5010,
+                    5010
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                220536,
+                220536
+              ],
+              "uuid": [
+                "08C82100-0BE2-3146-897D-0A528B60F222",
+                "05730548-B9C0-3164-96DA-FB947CCD039C"
+              ],
+              "bytes": {
+                "total": 38,
+                "uuid": 15,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    5010,
+                    5010
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/Frameworks/Battery.framework/Versions/A/Battery"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                221104,
+                221104
+              ],
+              "uuid": [
+                "B1372468-2CD8-3FF7-ADA0-E2300DB5EC4E",
+                "C29B12B3-1DB3-37E9-A113-96B10902CE95"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    2099,
+                    2099
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                235952,
+                235952
+              ],
+              "uuid": [
+                "E64CB262-51EC-3410-A0E5-E08F233246A1",
+                "8B18475F-457B-3C25-9968-5A1774002B52"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    2099,
+                    2099
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/Frameworks/Bluetooth.framework/Versions/A/Bluetooth"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                388464,
+                388464
+              ],
+              "uuid": [
+                "E0D960D1-9706-3F12-AB21-E7B897C3BD55",
+                "86CC579C-1471-36FE-A3E8-425AA7D15BAC"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    2548,
+                    2548
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                391888,
+                391888
+              ],
+              "uuid": [
+                "E8EFCCC1-E055-3104-99EE-19EE214C7915",
+                "20247295-8161-3032-80CE-04FD7A2277C0"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    2580,
+                    2580
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/Frameworks/CPU.framework/Versions/A/CPU"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                536848,
+                536848
+              ],
+              "uuid": [
+                "E8A0C1F6-DC55-3B81-8865-D33F48AA3045",
+                "AF4C694A-29FC-35B8-9B15-8B02012CD5E8"
+              ],
+              "bytes": {
+                "total": 62,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 46,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    3038,
+                    3038
+                  ],
+                  "moved": false,
+                  "differing_bytes": 46,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                2,
+                2
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                526280,
+                526280
+              ],
+              "uuid": [
+                "9C451E79-71CC-3AEA-8470-071347416391",
+                "5F911274-B4F5-30B8-8CE5-7B64806D9C86"
+              ],
+              "bytes": {
+                "total": 62,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 46,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    3038,
+                    3038
+                  ],
+                  "moved": false,
+                  "differing_bytes": 46,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                2,
+                2
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/Frameworks/Disk.framework/Versions/A/Disk"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                327248,
+                327248
+              ],
+              "uuid": [
+                "A4285A2F-C30E-3BA8-BB90-1F6A595A40A2",
+                "91613ECC-09F5-3F36-B6F6-773B0489BE0E"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    2367,
+                    2367
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                353144,
+                353144
+              ],
+              "uuid": [
+                "42D2F6F2-355F-3A65-9C78-357829AE0020",
+                "1DA1C816-7FFD-3CED-8CF9-298AD6A7B6C1"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    2479,
+                    2479
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/Frameworks/GPU.framework/Versions/A/GPU"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                2270328,
+                2270328
+              ],
+              "uuid": [
+                "EF92FF1B-B0A8-372C-A101-A031A9DCFF80",
+                "F6698AB8-20A6-3912-9755-894A40032DEF"
+              ],
+              "bytes": {
+                "total": 177,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 161,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    19709,
+                    19709
+                  ],
+                  "moved": false,
+                  "differing_bytes": 161,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                7,
+                7
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                2149632,
+                2149632
+              ],
+              "uuid": [
+                "605EFA1C-0AB5-3A4B-A1B2-601288501943",
+                "C2336ACC-8DDE-31F4-BFC2-5A3B050610DC"
+              ],
+              "bytes": {
+                "total": 177,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 161,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    19784,
+                    19784
+                  ],
+                  "moved": false,
+                  "differing_bytes": 161,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                7,
+                7
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/Frameworks/Kit.framework/Versions/A/Kit"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                560832,
+                560832
+              ],
+              "uuid": [
+                "C6950168-E145-33EC-82A2-B5E92F572382",
+                "6F6EECA1-38B9-394D-9BB4-1E7E7591409D"
+              ],
+              "bytes": {
+                "total": 62,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 46,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    6802,
+                    6802
+                  ],
+                  "moved": false,
+                  "differing_bytes": 46,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                2,
+                2
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                559088,
+                559088
+              ],
+              "uuid": [
+                "8AF31AEA-3265-3F4B-BB6E-210C1F7A5654",
+                "3A7AC6EB-AB56-36FA-B06F-EEAA0A141582"
+              ],
+              "bytes": {
+                "total": 62,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 46,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    6802,
+                    6802
+                  ],
+                  "moved": false,
+                  "differing_bytes": 46,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                2,
+                2
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/Frameworks/Net.framework/Versions/A/Net"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                312248,
+                312248
+              ],
+              "uuid": [
+                "32D7AA52-F2FE-3442-96AA-739444FA7D75",
+                "09A8B480-F7DA-30FE-9C52-CA161D376B4B"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    3970,
+                    3970
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                331696,
+                331696
+              ],
+              "uuid": [
+                "7E6CA58D-33B9-3805-9191-6EC273913B34",
+                "06602E27-3F8E-36C5-B5A5-25698D94DA43"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    3970,
+                    3970
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/Frameworks/RAM.framework/Versions/A/RAM"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                444304,
+                444304
+              ],
+              "uuid": [
+                "33A79C07-298D-3FAB-804F-7FC01E0E00E9",
+                "E15ED7B0-15F3-3EA2-A741-EC48263BB361"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    4847,
+                    4847
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                462312,
+                462312
+              ],
+              "uuid": [
+                "426FE57A-A70C-3D2C-A89E-1AB556FF1779",
+                "EC56887D-F5B2-3226-8662-B8B17881D069"
+              ],
+              "bytes": {
+                "total": 39,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 23,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    4863,
+                    4863
+                  ],
+                  "moved": false,
+                  "differing_bytes": 23,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                1,
+                1
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/Frameworks/Sensors.framework/Versions/A/Sensors"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                396656,
+                396656
+              ],
+              "uuid": [
+                "E8F5E11E-AE65-3270-8C93-7D82DE35F648",
+                "458765D5-8237-3E9F-A201-7075973A07A4"
+              ],
+              "bytes": {
+                "total": 85,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 69,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    5870,
+                    5870
+                  ],
+                  "moved": false,
+                  "differing_bytes": 69,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                3,
+                3
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                372800,
+                372800
+              ],
+              "uuid": [
+                "0198C47C-C17C-37A3-916E-90C9FB9102E2",
+                "D4E5309D-6FA3-31DC-A5E3-9C56F3ABAF67"
+              ],
+              "bytes": {
+                "total": 85,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 69,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    5870,
+                    5870
+                  ],
+                  "moved": false,
+                  "differing_bytes": 69,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                3,
+                3
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/MacOS/Stats"
+      },
+      {
+        "kind": "mach-o",
+        "category": "build-path",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                560832,
+                560832
+              ],
+              "uuid": [
+                "C6950168-E145-33EC-82A2-B5E92F572382",
+                "6F6EECA1-38B9-394D-9BB4-1E7E7591409D"
+              ],
+              "bytes": {
+                "total": 62,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 46,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    6802,
+                    6802
+                  ],
+                  "moved": false,
+                  "differing_bytes": 46,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                2,
+                2
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                559088,
+                559088
+              ],
+              "uuid": [
+                "8AF31AEA-3265-3F4B-BB6E-210C1F7A5654",
+                "3A7AC6EB-AB56-36FA-B06F-EEAA0A141582"
+              ],
+              "bytes": {
+                "total": 62,
+                "uuid": 16,
+                "build-version": 0,
+                "build-path": 46,
+                "other": 0
+              },
+              "load_commands": [
+                {
+                  "command": "LC_UUID"
+                }
+              ],
+              "regions_changed": 1,
+              "regions": [
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    6802,
+                    6802
+                  ],
+                  "moved": false,
+                  "differing_bytes": 46,
+                  "paths_only": true
+                }
+              ],
+              "paths": [
+                2,
+                2
+              ],
+              "paths_differ": true,
+              "metadata_only": false,
+              "paths_only": true
+            }
+          ],
+          "paths_differ": true
+        },
+        "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework/Versions/A/Net"
+      },
+      {
+        "kind": "asset-catalog",
+        "category": "generated",
+        "details": {
+          "header": {
+            "Timestamp": [
+              1795948207,
+              1796200395
+            ]
+          },
+          "assets": [
+            47,
+            47
+          ],
+          "renditions": "same after masking 7 generated rendition names (pixel data not compared)"
+        },
+        "path": "Contents/Resources/Assets.car"
+      }
+    ],
+    "only_a": [],
+    "only_b": []
+  },
+  "verdict": "equivalent",
+  "verifiable_here": true
+}

@@ -1,0 +1,128 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/stats",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "Stats"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 27B52"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes and .github/workflows/release.yaml. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "signing",
+      "text": "6 signing or notarization secrets are used; rebild does not need them, it removes signatures",
+      "where": ""
+    },
+    {
+      "kind": "toolchain",
+      "text": "CI does not pin an Xcode version: read the one that built a release from its Info.plist (rebild inspect)",
+      "where": ""
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abSet widgets extension version\u00bb writes values into a plist",
+      "where": "Stats.xcodeproj"
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abShellScript\u00bb needs a tool that the repository may not pin",
+      "where": "Stats.xcodeproj"
+    },
+    {
+      "kind": "schemes",
+      "text": "several schemes archive an app: Stats, WidgetsExtension; proposed Stats",
+      "where": ""
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "SMC",
+        "container": "Stats.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "smc"
+        ],
+        "archives_app": false
+      },
+      {
+        "scheme": "Stats",
+        "container": "Stats.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "Stats.app",
+          "eu.exelban.Stats.SMC.Helper"
+        ],
+        "archives_app": true
+      },
+      {
+        "scheme": "WidgetsExtension",
+        "container": "Stats.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "WidgetsExtension.appex",
+          "Stats.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [
+      {
+        "line": "xcodebuild -scheme Stats -destination 'platform=macOS' -configuration Release archive -archivePath build/Stats.xcarchive",
+        "settings": [],
+        "scheme": "Stats",
+        "destination": "platform=macOS",
+        "configuration": "Release",
+        "file": ".github/workflows/release.yaml"
+      },
+      {
+        "line": "xcodebuild -scheme Stats -destination 'platform=macOS' -configuration Release archive CODE_SIGNING_ALLOWED=NO",
+        "settings": [],
+        "scheme": "Stats",
+        "destination": "platform=macOS",
+        "configuration": "Release",
+        "file": ".github/workflows/build.yaml"
+      },
+      {
+        "line": "xcodebuild  -scheme $(APP)  -destination 'platform=OS X,arch=x86_64'  -configuration Release archive  -archivePath $(BUILD_PATH)/$(APP).xcarchive",
+        "settings": [],
+        "scheme": "$(APP)",
+        "destination": "platform=OS X,arch=x86_64",
+        "configuration": "Release",
+        "file": "Makefile"
+      },
+      {
+        "line": "xcodebuild  -scheme $(APP)  -destination 'platform=OS X,arch=x86_64'  -configuration Release archive  -archivePath $(BUILD_PATH)/$(APP).xcarchive",
+        "settings": [],
+        "scheme": "$(APP)",
+        "destination": "platform=OS X,arch=x86_64",
+        "configuration": "Release",
+        "file": "makefile"
+      }
+    ],
+    "xcode_versions_in_ci": [],
+    "runners": [
+      "macos-latest",
+      "ubuntu-latest"
+    ],
+    "files_read": [
+      ".github/workflows/build.yaml",
+      ".github/workflows/i18n.yaml",
+      ".github/workflows/issue-template.yaml",
+      ".github/workflows/linter.yaml",
+      ".github/workflows/release.yaml",
+      ".github/workflows/smc-tests.yaml",
+      "Makefile",
+      "makefile"
+    ]
+  },
+  "model": null
+}

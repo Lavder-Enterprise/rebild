@@ -1,0 +1,64 @@
+# rebild compare: release vs rebuild
+
+**Verdict: equivalent, not identical: no code differs, but some bytes do; only toolchain metadata (Info.plist DT* keys, LC_UUID, LC_BUILD_VERSION, asset catalog header), embedded build path strings of the same length, or identifiers generated at build time**
+
+|  | release | rebuild |
+|---|---|---|
+| Input | hidden/Hidden-Bar-v1.13.4-macos.zip | rebuild/Hidden Bar.app |
+| Version | 1.13.4 (25) | 1.13.4 (25) |
+| Xcode (DTXcode / DTXcodeBuild) | 2720 / 27B52 | 2720 / 27B52 |
+| SDK (DTSDKBuild) | 26B118 | 26B118 |
+| Build machine (BuildMachineOSBuild) | 26B131 | 26B131 |
+| Architectures | x86_64 arm64 | x86_64 arm64 |
+| Signature | Developer ID Application: Dwarves Foundation Company Limited (W777S7V8TN) | adhoc (team not set) |
+| Notarization ticket | yes | no |
+| Gatekeeper (codesign / spctl / stapler) | valid / accepted, source=Notarized Developer ID / ticket valid | valid / rejected / no valid stapled ticket |
+| Nested bundles | 4 | 4 |
+| Mach-O files | 6 | 6 |
+| Build path roots in the main binary | none | none |
+
+## Summary
+
+87 files in release. 85 identical, 2 different, 0 only in release, 0 only in rebuild. Mach-O: 1 of 6 differ. Categories: generated 1, metadata 1.
+
+Mach-O files, byte for byte after removing signatures: 5 of 6 identical. In the other 1, 32 bytes differ: 32 in LC_UUID, 0 in other load commands that record the build, 0 inside build path strings, 0 anywhere else. Other files that differ: 1 generated.
+
+Removed before comparing: 6 signatures in release, 6 in rebuild; files Contents/CodeResources, Contents/_CodeSignature/, Contents/Frameworks/Sparkle.framework/Versions/B/_CodeSignature/, Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/_CodeSignature/, Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/_CodeSignature/, Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/_CodeSignature/ (release) and Contents/_CodeSignature/, Contents/Frameworks/Sparkle.framework/Versions/B/_CodeSignature/, Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/_CodeSignature/, Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/_CodeSignature/, Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/_CodeSignature/ (rebuild).
+
+Signed pages: the code signatures in release hash 677 pages of 12 binary slices. Recomputed over rebuild: 663 of the 663 pages after the load commands match, and 0 of the 14 pages that hold the header and load commands (signing changes those).
+
+Signed pages: the code signatures in rebuild hash 677 pages of 12 binary slices. Recomputed over release: 663 of the 663 pages after the load commands match, and 0 of the 14 pages that hold the header and load commands (signing changes those).
+
+## Causes
+
+1. **macho-metadata**: Mach-O files that differ only in UUID or build version load commands
+
+   ```
+   [
+     "Contents/MacOS/Hidden Bar"
+   ]
+   ```
+2. **generated**: Files that are the same once values generated at build time are masked (storyboard UUIDs, nib table order, asset rendition names)
+
+   ```
+   [
+     "Contents/Resources/Base.lproj/Main.storyboardc/MainMenu.nib"
+   ]
+   ```
+
+## Components
+
+| Component | Files | Different | Only release | Only rebuild | Verdict |
+|---|---|---|---|---|---|
+| (app) | 32 | 2 | 0 | 0 | equivalent |
+| Contents/Frameworks/Sparkle.framework | 48 | 0 | 0 | 0 | identical |
+| Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app | 3 | 0 | 0 | 0 | identical |
+| Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc | 2 | 0 | 0 | 0 | identical |
+| Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc | 2 | 0 | 0 | 0 | identical |
+
+## Differing files
+
+| File | Kind | Category | Detail |
+|---|---|---|---|
+| Contents/MacOS/Hidden Bar | mach-o | metadata | x86_64: 1173560 vs 1173560 bytes; load commands LC_UUID / arm64: 1086704 vs 1086704 bytes; load commands LC_UUID |
+| Contents/Resources/Base.lproj/Main.storyboardc/MainMenu.nib | nib | generated | same objects, values and references once UUIDs are masked; ibtool wrote the connection and object tables in a different order |

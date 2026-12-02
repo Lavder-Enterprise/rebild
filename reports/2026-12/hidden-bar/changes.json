@@ -1,0 +1,428 @@
+{
+  "tool": "rebild",
+  "command": "changes",
+  "old": {
+    "name": "Hidden Bar.app",
+    "bundle_id": "com.dwarvesv.minimalbar",
+    "version": "1.13.3",
+    "build": "24",
+    "minimum_os": "13.0",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "toolchain": {
+      "BuildMachineOSBuild": "26B131",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "26B118",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "27.2",
+      "DTSDKBuild": "26B118",
+      "DTSDKName": "macosx27.2",
+      "DTXcode": "2720",
+      "DTXcodeBuild": "27B52"
+    },
+    "signature": {
+      "signed": true,
+      "team": "W777S7V8TN",
+      "authority": "Developer ID Application: Dwarves Foundation Company Limited (W777S7V8TN)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate": {
+        "com.apple.application-identifier": "org.sparkle-project.Sparkle.Autoupdate"
+      }
+    },
+    "usage_descriptions": {},
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": "https://github.com/consolelabs/hidden/releases/latest/download/appcast.xml",
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc"
+      ],
+      "background_only": true
+    },
+    "components": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework",
+        "identifier": "org.sparkle-project.Sparkle",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "kind": "app",
+        "identifier": "org.sparkle-project.Sparkle.Updater",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "kind": "xpc",
+        "identifier": "org.sparkle-project.DownloaderService",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "kind": "xpc",
+        "identifier": "org.sparkle-project.InstallerLauncher",
+        "version": "2.10.1"
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "Carbon",
+        "Cocoa",
+        "CoreAudio",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreMediaIO",
+        "CoreServices",
+        "Foundation",
+        "IOKit",
+        "Security",
+        "ServiceManagement",
+        "SystemConfiguration",
+        "WebKit"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libbz2.1.0.dylib",
+        "libc++.1.dylib",
+        "libcompression.dylib",
+        "libobjc.A.dylib",
+        "libxar.1.dylib",
+        "libz.1.dylib",
+        "swift/libswiftAppKit.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreGraphics.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreMediaIO.dylib",
+        "swift/libswiftDarwin.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftOSLog.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftSpatial.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "Sparkle"
+      ]
+    },
+    "hosts": {
+      "cairographics.org": 1,
+      "console.so": 1,
+      "github.com": 2,
+      "sparkle-project.org": 3,
+      "www.andymatuschak.org": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 93,
+      "bytes": 6539826,
+      "not_scanned_for_strings": 0
+    },
+    "input": {
+      "path": "hidden-1.13.3/Hidden-Bar-v1.13.3-macos.zip",
+      "container": "zip",
+      "sha256": "e6168b27091fd002b4d7d47db02e40a02eb07431e4ed8037c260393434d0a73f"
+    }
+  },
+  "new": {
+    "name": "Hidden Bar.app",
+    "bundle_id": "com.dwarvesv.minimalbar",
+    "version": "1.13.4",
+    "build": "25",
+    "minimum_os": "13.0",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "toolchain": {
+      "BuildMachineOSBuild": "26B131",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "26B118",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "27.2",
+      "DTSDKBuild": "26B118",
+      "DTSDKName": "macosx27.2",
+      "DTXcode": "2720",
+      "DTXcodeBuild": "27B52"
+    },
+    "signature": {
+      "signed": true,
+      "team": "W777S7V8TN",
+      "authority": "Developer ID Application: Dwarves Foundation Company Limited (W777S7V8TN)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate": {
+        "com.apple.application-identifier": "org.sparkle-project.Sparkle.Autoupdate"
+      }
+    },
+    "usage_descriptions": {},
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": "https://github.com/consolelabs/hidden/releases/latest/download/appcast.xml",
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc"
+      ],
+      "background_only": true
+    },
+    "components": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework",
+        "identifier": "org.sparkle-project.Sparkle",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "kind": "app",
+        "identifier": "org.sparkle-project.Sparkle.Updater",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "kind": "xpc",
+        "identifier": "org.sparkle-project.DownloaderService",
+        "version": "2.10.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "kind": "xpc",
+        "identifier": "org.sparkle-project.InstallerLauncher",
+        "version": "2.10.1"
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "Carbon",
+        "Cocoa",
+        "CoreAudio",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreMediaIO",
+        "CoreServices",
+        "Foundation",
+        "IOKit",
+        "Security",
+        "ServiceManagement",
+        "SystemConfiguration",
+        "WebKit"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libbz2.1.0.dylib",
+        "libc++.1.dylib",
+        "libcompression.dylib",
+        "libobjc.A.dylib",
+        "libxar.1.dylib",
+        "libz.1.dylib",
+        "swift/libswiftAppKit.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreGraphics.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreMediaIO.dylib",
+        "swift/libswiftDarwin.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftOSLog.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftSpatial.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "Sparkle"
+      ]
+    },
+    "hosts": {
+      "cairographics.org": 1,
+      "console.so": 1,
+      "github.com": 2,
+      "sparkle-project.org": 3,
+      "www.andymatuschak.org": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 93,
+      "bytes": 6616344,
+      "not_scanned_for_strings": 0
+    },
+    "input": {
+      "path": "hidden/Hidden-Bar-v1.13.4-macos.zip",
+      "container": "zip",
+      "sha256": "3aeacbeacdcc52b6095da6084d1c7f7c4df2e0c6d09421ff3ebbc0b4717c7d09"
+    }
+  },
+  "notable": 0,
+  "unchanged_sections": [
+    "Who signs it",
+    "What it is allowed to do",
+    "What it installs to run in the background",
+    "Hosts it names",
+    "AI components"
+  ],
+  "file_comparison": {
+    "summary": {
+      "files": 87,
+      "identical": 71,
+      "different": 16,
+      "only_a": 0,
+      "only_b": 0,
+      "macho_files": 6,
+      "macho_different": 1,
+      "by_category": {
+        "code": 1,
+        "generated": 1,
+        "info": 1,
+        "resource": 13
+      }
+    },
+    "components": [
+      {
+        "component": "(app)",
+        "files": 32,
+        "different": 16,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework",
+        "files": 48,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "files": 3,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "files": 2,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "files": 2,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      }
+    ]
+  },
+  "items": [
+    {
+      "section": "build",
+      "kind": "changed",
+      "what": "version",
+      "detail": "1.13.3 -> 1.13.4",
+      "notable": false
+    },
+    {
+      "section": "build",
+      "kind": "changed",
+      "what": "build number",
+      "detail": "24 -> 25",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "0 files added, 0 removed, 16 changed, 71 the same once signatures are removed",
+      "detail": "size 6539826 -> 6616344 bytes",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "(app)",
+      "detail": "16 of 32 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "same",
+      "what": "unchanged components",
+      "detail": "Contents/Frameworks/Sparkle.framework, Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app, Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc, Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+      "notable": false
+    }
+  ]
+}

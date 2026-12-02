@@ -1,0 +1,10 @@
+linker flags: (default)
+  aaaa      2C575A0B-3F1A-36B8-9C3A-4466266FE507
+  bbbb      7EF8C182-FF0F-3BDD-B287-D520041BC6E1  same length, other name: 16 bytes differ from aaaa
+  cccccccc  47096C82-1451-3972-B253-51CAE175E9BD  four characters longer:  16 bytes differ from aaaa
+  string table before strip: 128, 128 and 136 bytes
+linker flags: -Wl,-reproducible
+  aaaa      1F55E3DA-7483-3554-9869-18E2A31EF9A7
+  bbbb      1F55E3DA-7483-3554-9869-18E2A31EF9A7  same length, other name: 0 bytes differ from aaaa
+  cccccccc  4498EAC8-578B-3A03-87A9-33CC783447D8  four characters longer:  16 bytes differ from aaaa
+  string table before strip: 128, 128 and 136 bytes

@@ -1,0 +1,360 @@
+{
+  "name": "Pareto Security.app",
+  "bundle_id": "niteo.co.Pareto",
+  "version": "1.51.0",
+  "build": "16009",
+  "minimum_os": "13.0",
+  "toolchain": {
+    "BuildMachineOSBuild": "26A434",
+    "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+    "DTPlatformBuild": "26B118",
+    "DTPlatformName": "macosx",
+    "DTPlatformVersion": "27.2",
+    "DTSDKBuild": "26B118",
+    "DTSDKName": "macosx27.2",
+    "DTXcode": "2720",
+    "DTXcodeBuild": "27B52"
+  },
+  "notarization_ticket": false,
+  "signature": {
+    "signed": true,
+    "authority": [
+      "Developer ID Application: Niteo GmbH (PM784W7B8X)",
+      "Developer ID Certification Authority",
+      "Apple Root CA"
+    ],
+    "team": "PM784W7B8X",
+    "identifier": "niteo.co.Pareto",
+    "timestamp": "29 Nov 2026 at 15:59:53",
+    "flags": "runtime"
+  },
+  "built": "2026-11-29T15:00:22Z",
+  "gatekeeper": {
+    "codesign_verify": "valid",
+    "spctl": "accepted, source=Notarized Developer ID",
+    "stapler": "no valid stapled ticket"
+  },
+  "executable": "Contents/MacOS/Pareto Security",
+  "archs": [
+    "x86_64",
+    "arm64"
+  ],
+  "cdhash": {
+    "x86_64": "d192bbb25597f4e76e2c98cdf2e6f4150774a27b",
+    "arm64": "ecd1622d5d2956b7816633454322faf202aadd99"
+  },
+  "slices": [
+    {
+      "arch": "x86_64",
+      "uuid": "E2E3B689-7A41-31E6-8E0E-5D5F80460C0D",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "13.0",
+        "sdk": "27.2",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "27106.1"
+          }
+        ]
+      },
+      "signed": true
+    },
+    {
+      "arch": "arm64",
+      "uuid": "FAFB6599-91AB-3DC6-A0DD-A60E5580D633",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "13.0",
+        "sdk": "27.2",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "27106.1"
+          }
+        ]
+      },
+      "signed": true
+    }
+  ],
+  "leaked_paths": {
+    "count": 0,
+    "roots": [],
+    "examples": []
+  },
+  "all_build_paths": [],
+  "nested_bundles": [
+    {
+      "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app",
+      "kind": "app"
+    },
+    {
+      "path": "Contents/Resources/Alamofire_Alamofire.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/Cache_Cache.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/Defaults_Defaults.bundle",
+      "kind": "bundle"
+    }
+  ],
+  "macho_files": [
+    {
+      "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/MacOS/Pareto Security",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/MacOS/ParetoSecurityHelper",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    }
+  ],
+  "input": {
+    "path": "pareto-mac/ParetoSecurity.dmg",
+    "container": "dmg",
+    "sha256": "f78dc9710d03fc6b5d665bead0724d8599e4e84b05acaaad39345225c87c34a2",
+    "size": 4140868,
+    "dmg_signature": {
+      "signed": true,
+      "authority": [
+        "Developer ID Application: Niteo GmbH (PM784W7B8X)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "team": "PM784W7B8X",
+      "identifier": "Pareto Security 1",
+      "timestamp": "29 Nov 2026 at 16:00:26",
+      "flags": "none"
+    },
+    "dmg_items": [
+      ".DS_Store",
+      ".VolumeIcon.icns",
+      ".background/",
+      "Applications@ -> /Applications",
+      "Pareto Security.app/"
+    ]
+  },
+  "profile": {
+    "name": "Pareto Security.app",
+    "bundle_id": "niteo.co.Pareto",
+    "version": "1.51.0",
+    "build": "16009",
+    "minimum_os": "13.0",
+    "signature": {
+      "signed": true,
+      "team": "PM784W7B8X",
+      "authority": "Developer ID Application: Niteo GmbH (PM784W7B8X)",
+      "flags": "runtime",
+      "notarization_ticket": false,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "no valid stapled ticket"
+      }
+    },
+    "entitlements": {
+      "Contents/Library/LoginItems/LaunchAtLoginHelper.app/Contents/MacOS/LaunchAtLoginHelper": {
+        "com.apple.security.app-sandbox": true
+      },
+      "Contents/MacOS/Pareto Security": {
+        "com.apple.security.app-sandbox": false,
+        "com.apple.security.automation.apple-events": true,
+        "com.apple.security.network.client": true,
+        "com.apple.security.temporary-exception.apple-events": [
+          "com.apple.systemevents"
+        ],
+        "com.apple.security.temporary-exception.files.absolute-path.read-only": [
+          "/Library/Preferences/com.apple.alf.plist"
+        ]
+      },
+      "Contents/MacOS/ParetoSecurityHelper": {
+        "com.apple.application-identifier": "PM784W7B8X.co.niteo.ParetoSecurityHelper"
+      }
+    },
+    "usage_descriptions": {
+      "NSAppleEventsUsageDescription": "Pareto needs access to your System Events to run some checks",
+      "NSSystemAdministrationUsageDescription": "The requested operation in Pareto Security requires elevation to be executed"
+    },
+    "url_schemes": [
+      "paretosecurity"
+    ],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [
+        {
+          "file": "co.niteo.ParetoSecurityHelper.plist",
+          "label": "co.niteo.ParetoSecurityHelper",
+          "program": "Contents/MacOS/ParetoSecurityHelper",
+          "run_at_load": false,
+          "keep_alive": false
+        }
+      ],
+      "login_items": [
+        "LaunchAtLoginHelper.app"
+      ],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [],
+      "background_only": true
+    },
+    "components": [
+      {
+        "path": "Contents/Library/LoginItems/LaunchAtLoginHelper.app",
+        "kind": "app",
+        "identifier": "niteo.co.Pareto-LaunchAtLoginHelper",
+        "version": "1.0.1"
+      },
+      {
+        "path": "Contents/Resources/Alamofire_Alamofire.bundle",
+        "kind": "bundle",
+        "identifier": "alamofire.Alamofire.resources",
+        "version": "1.51.0"
+      },
+      {
+        "path": "Contents/Resources/Cache_Cache.bundle",
+        "kind": "bundle",
+        "identifier": "cache.Cache.resources",
+        "version": "1.51.0"
+      },
+      {
+        "path": "Contents/Resources/Defaults_Defaults.bundle",
+        "kind": "bundle",
+        "identifier": "defaults.Defaults.resources",
+        "version": "1.51.0"
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "CFNetwork",
+        "Combine",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreWLAN",
+        "CryptoKit",
+        "Foundation",
+        "IOKit",
+        "OSLog",
+        "Security",
+        "ServiceManagement",
+        "SwiftUI",
+        "SystemConfiguration"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libc++.1.dylib",
+        "libobjc.A.dylib",
+        "libz.1.dylib",
+        "swift/libswiftAppKit.dylib",
+        "swift/libswiftCloudKit.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreData.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreGraphics.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreLocation.dylib",
+        "swift/libswiftDarwin.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftFoundation.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftNetwork.dylib",
+        "swift/libswiftOSLog.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftSpatial.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswift_Concurrency.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "libswiftAppKit.dylib",
+        "libswiftCloudKit.dylib",
+        "libswiftCore.dylib",
+        "libswiftCoreData.dylib",
+        "libswiftCoreFoundation.dylib",
+        "libswiftCoreGraphics.dylib",
+        "libswiftCoreImage.dylib",
+        "libswiftCoreLocation.dylib",
+        "libswiftDarwin.dylib",
+        "libswiftDispatch.dylib",
+        "libswiftFoundation.dylib",
+        "libswiftIOKit.dylib",
+        "libswiftMetal.dylib",
+        "libswiftObjectiveC.dylib",
+        "libswiftQuartzCore.dylib",
+        "libswiftXPC.dylib"
+      ]
+    },
+    "hosts": {
+      "api.example.com": 1,
+      "armmf.adobe.com": 1,
+      "certs.apple.com": 3,
+      "cloud.paretosecurity.com": 1,
+      "config.teams.microsoft.com": 1,
+      "desktop.docker.com": 1,
+      "download-mac.grammarly.com": 1,
+      "download.anydesk.com": 1,
+      "endoflife.date": 1,
+      "gdmf.apple.com": 1,
+      "iterm2.com": 1,
+      "itunes.apple.com": 1,
+      "objective-see.com": 1,
+      "pareto-cache.team-niteo.workers.dev": 1,
+      "paretosecurity.com": 1,
+      "pkgs.tailscale.com": 1,
+      "product-details.mozilla.org": 1,
+      "proton.me": 1,
+      "protonvpn.com": 1,
+      "releases.1password.com": 1,
+      "support.apple.com": 1,
+      "support.zoom.com": 1,
+      "update.code.visualstudio.com": 1,
+      "updates.bravesoftware.com": 1,
+      "updates.signal.org": 1,
+      "version.cyberduck.io": 1,
+      "versionhistory.googleapis.com": 1,
+      "www.sublimetext.com": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 18,
+      "bytes": 9535471,
+      "not_scanned_for_strings": 0
+    }
+  }
+}

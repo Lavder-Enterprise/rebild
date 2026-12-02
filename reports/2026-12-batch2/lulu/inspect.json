@@ -1,0 +1,285 @@
+{
+  "name": "LuLu.app",
+  "bundle_id": "com.objective-see.lulu.app",
+  "version": "4.6.0",
+  "build": "4.6.0",
+  "minimum_os": "10.15",
+  "toolchain": {
+    "BuildMachineOSBuild": "26B131",
+    "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+    "DTPlatformBuild": "25F70",
+    "DTPlatformName": "macosx",
+    "DTPlatformVersion": "26.5",
+    "DTSDKBuild": "25F70",
+    "DTSDKName": "macosx26.5",
+    "DTXcode": "2660",
+    "DTXcodeBuild": "17F113"
+  },
+  "notarization_ticket": true,
+  "signature": {
+    "signed": true,
+    "authority": [
+      "Developer ID Application: Objective-See, LLC (VBG97UB4TA)",
+      "Developer ID Certification Authority",
+      "Apple Root CA"
+    ],
+    "team": "VBG97UB4TA",
+    "identifier": "com.objective-see.lulu.app",
+    "timestamp": "27 Nov 2026 at 03:59:42",
+    "flags": "runtime"
+  },
+  "built": "2026-11-25T06:16:17Z",
+  "gatekeeper": {
+    "codesign_verify": "valid",
+    "spctl": "accepted, source=Notarized Developer ID",
+    "stapler": "ticket valid"
+  },
+  "executable": "Contents/MacOS/LuLu",
+  "archs": [
+    "x86_64",
+    "arm64"
+  ],
+  "cdhash": {
+    "x86_64": "90547ebba01609017922c2d59ae30be8f909532e",
+    "arm64": "fbdb2c2978729c566708295aeac7f5c8cd171c30"
+  },
+  "slices": [
+    {
+      "arch": "x86_64",
+      "uuid": "E0C02325-9AD2-3CC2-97EE-94C4BE6CF8C6",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "10.15",
+        "sdk": "26.5",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "1267.0"
+          }
+        ]
+      },
+      "signed": true
+    },
+    {
+      "arch": "arm64",
+      "uuid": "685F3D64-682F-3A12-B954-19766A18E0B1",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "11.0",
+        "sdk": "26.5",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "1267.0"
+          }
+        ]
+      },
+      "signed": true
+    }
+  ],
+  "leaked_paths": {
+    "count": 56,
+    "roots": [
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/"
+    ],
+    "examples": [
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/AboutWindowController.o",
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/AddRuleWindowController.o",
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/AlertWindowController.o",
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/AppDelegate.o",
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/Configure.o",
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/Extension.o",
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/ItemPathsWindowController.o",
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/NSApplicationKeyEvents.o",
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/OrderedDictionary.o",
+      "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/ParentsWindowController.o"
+    ]
+  },
+  "all_build_paths": [],
+  "nested_bundles": [
+    {
+      "path": "Contents/Library/SystemExtensions/com.objective-see.lulu.extension.systemextension",
+      "kind": "systemextension"
+    },
+    {
+      "path": "Contents/Resources/Netiquette.app",
+      "kind": "app"
+    }
+  ],
+  "macho_files": [
+    {
+      "path": "Contents/Library/SystemExtensions/com.objective-see.lulu.extension.systemextension/Contents/MacOS/com.objective-see.lulu.extension",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/MacOS/LuLu",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Resources/Netiquette.app/Contents/MacOS/Netiquette",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    }
+  ],
+  "input": {
+    "path": "LuLu/LuLu_4.6.0.dmg",
+    "container": "dmg",
+    "sha256": "dae17df4829c0974376cba7d4340a6d69f0d54ab02e7f763cac81ba3f735c6f9",
+    "size": 6737625,
+    "dmg_signature": {
+      "signed": true,
+      "authority": [
+        "Developer ID Application: Objective-See, LLC (VBG97UB4TA)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "team": "VBG97UB4TA",
+      "identifier": "LuLu_4",
+      "timestamp": "27 Nov 2026 at 04:00:30",
+      "flags": "none"
+    },
+    "dmg_items": [
+      ".DS_Store",
+      ".VolumeIcon.icns",
+      ".background/",
+      "Applications@ -> /Applications",
+      "LuLu.app/"
+    ]
+  },
+  "profile": {
+    "name": "LuLu.app",
+    "bundle_id": "com.objective-see.lulu.app",
+    "version": "4.6.0",
+    "build": "4.6.0",
+    "minimum_os": "10.15",
+    "signature": {
+      "signed": true,
+      "team": "VBG97UB4TA",
+      "authority": "Developer ID Application: Objective-See, LLC (VBG97UB4TA)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/Library/SystemExtensions/com.objective-see.lulu.extension.systemextension/Contents/MacOS/com.objective-see.lulu.extension": {
+        "com.apple.application-identifier": "VBG97UB4TA.com.objective-see.lulu.extension",
+        "com.apple.developer.endpoint-security.client": true,
+        "com.apple.developer.networking.networkextension": [
+          "content-filter-provider-systemextension"
+        ],
+        "com.apple.developer.team-identifier": "VBG97UB4TA",
+        "com.apple.security.application-groups": [
+          "VBG97UB4TA.com.objective-see.lulu"
+        ],
+        "com.apple.security.temporary-exception.files.absolute-path.read-write": [
+          "/private/var/db/mds/"
+        ]
+      },
+      "Contents/MacOS/LuLu": {
+        "com.apple.application-identifier": "VBG97UB4TA.com.objective-see.lulu.app",
+        "com.apple.developer.networking.networkextension": [
+          "content-filter-provider-systemextension"
+        ],
+        "com.apple.developer.system-extension.install": true,
+        "com.apple.developer.team-identifier": "VBG97UB4TA",
+        "com.apple.security.application-groups": [
+          "VBG97UB4TA.com.objective-see.lulu"
+        ]
+      }
+    },
+    "usage_descriptions": {},
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [],
+      "privileged_helpers": [],
+      "system_extensions": [
+        "com.objective-see.lulu.extension.systemextension"
+      ],
+      "app_extensions": [],
+      "xpc_services": [],
+      "background_only": true
+    },
+    "components": [
+      {
+        "path": "Contents/Library/SystemExtensions/com.objective-see.lulu.extension.systemextension",
+        "kind": "systemextension",
+        "identifier": "com.objective-see.lulu.extension",
+        "version": "4.6.0"
+      },
+      {
+        "path": "Contents/Resources/Netiquette.app",
+        "kind": "app",
+        "identifier": "com.objective-see.Netiquette",
+        "version": "2.3.0"
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "CFNetwork",
+        "CoreFoundation",
+        "CoreServices",
+        "Foundation",
+        "Network",
+        "NetworkExtension",
+        "Security",
+        "SystemConfiguration",
+        "SystemExtensions"
+      ],
+      "private_frameworks": [
+        "NetworkStatistics"
+      ],
+      "system_libraries": [
+        "libEndpointSecurity.dylib",
+        "libSystem.B.dylib",
+        "libbsm.0.dylib",
+        "libobjc.A.dylib"
+      ],
+      "embedded": []
+    },
+    "hosts": {
+      "api.github.com": 1,
+      "certs.apple.com": 2,
+      "github.com": 1,
+      "objective-see.org": 2,
+      "www.iec.ch": 6,
+      "www.patreon.com": 2,
+      "www.virustotal.com": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 227,
+      "bytes": 9082522,
+      "not_scanned_for_strings": 0
+    }
+  }
+}

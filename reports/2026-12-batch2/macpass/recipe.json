@@ -1,0 +1,102 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/MacPass",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "MacPass",
+      "action": "build"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 13C100"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes and Scripts/prepare_release.sh. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "release-process",
+      "text": "the release is made with `xcodebuild build`, not `archive`: the app is taken from the build products",
+      "where": "scripts/prepare_release.sh"
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abVersioning\u00bb reads git: a shallow clone or another history gives other values",
+      "where": "MacPass.xcodeproj"
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abVersioning\u00bb reads the clock: the output changes at every build",
+      "where": "MacPass.xcodeproj"
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abVersioning\u00bb writes values into a plist",
+      "where": "MacPass.xcodeproj"
+    },
+    {
+      "kind": "toolchain",
+      "text": "the project targets macOS 10.13; the installed Xcode builds for 12.0 or later and refuses it: this project needs the older Xcode that built the release",
+      "where": ""
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "MacPass",
+        "container": "MacPass.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "MacPass.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [
+      {
+        "line": "xcodebuild build -configuration Release -project MacPass.xcodeproj -scheme MacPass CODE_SIGNING_REQUIRED=NO -derivedDataPath \"${DERIVED_DATA_FOLDER}\"",
+        "settings": [],
+        "args": [],
+        "variables": [],
+        "action": "build",
+        "configuration": "Release",
+        "project": "MacPass.xcodeproj",
+        "scheme": "MacPass",
+        "file": "Scripts/prepare_release.sh"
+      },
+      {
+        "line": "xcodebuild build -configuration Release -project MacPass.xcodeproj -scheme MacPass CODE_SIGNING_REQUIRED=NO -derivedDataPath \"${DERIVED_DATA_FOLDER}\"",
+        "settings": [],
+        "args": [],
+        "variables": [],
+        "action": "build",
+        "configuration": "Release",
+        "project": "MacPass.xcodeproj",
+        "scheme": "MacPass",
+        "file": "scripts/prepare_release.sh"
+      }
+    ],
+    "make_targets_run_by_release_workflows": [],
+    "xcode_versions_in_ci": [],
+    "runners": [
+      "macos-10.15"
+    ],
+    "files_read": [
+      ".github/workflows/nightly.yml",
+      "scripts/extract_localizeables.sh",
+      "scripts/list_of_contributors.sh",
+      "scripts/prepare_release.sh",
+      "scripts/update_continous_release.sh",
+      "scripts/update_plugin_repository.sh",
+      "Scripts/extract_localizeables.sh",
+      "Scripts/list_of_contributors.sh",
+      "Scripts/prepare_release.sh",
+      "Scripts/update_continous_release.sh",
+      "Scripts/update_plugin_repository.sh"
+    ]
+  },
+  "model": null
+}

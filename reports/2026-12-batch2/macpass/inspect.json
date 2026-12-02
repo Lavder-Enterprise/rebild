@@ -1,0 +1,672 @@
+{
+  "name": "MacPass.app",
+  "bundle_id": "com.hicknhacksoftware.MacPass",
+  "version": "0.8.2",
+  "build": "26031",
+  "minimum_os": "10.13",
+  "toolchain": {
+    "BuildMachineOSBuild": "20G415",
+    "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+    "DTPlatformBuild": "13C100",
+    "DTPlatformName": "macosx",
+    "DTPlatformVersion": "12.1",
+    "DTSDKBuild": "21C46",
+    "DTSDKName": "macosx12.1",
+    "DTXcode": "1321",
+    "DTXcodeBuild": "13C100"
+  },
+  "notarization_ticket": true,
+  "signature": {
+    "signed": true,
+    "authority": [
+      "Developer ID Application: Michael Starke (55SM4L4Z97)",
+      "Developer ID Certification Authority",
+      "Apple Root CA"
+    ],
+    "team": "55SM4L4Z97",
+    "identifier": "com.hicknhacksoftware.MacPass",
+    "timestamp": "2 Sep 2026 at 15:40:55",
+    "flags": "runtime"
+  },
+  "built": "2022-02-10T15:07:20Z",
+  "gatekeeper": {
+    "codesign_verify": "valid",
+    "spctl": "accepted, source=Notarized Developer ID",
+    "stapler": "ticket valid"
+  },
+  "executable": "Contents/MacOS/MacPass",
+  "archs": [
+    "x86_64",
+    "arm64"
+  ],
+  "cdhash": {
+    "x86_64": "ee9111e3673a61613529a63283a184235dcacad0",
+    "arm64": "d0c70faf4681abda0db8ab6e48235c85772854ef"
+  },
+  "slices": [
+    {
+      "arch": "x86_64",
+      "uuid": "ABE009FA-0579-3E2C-AB8A-77962653E865",
+      "build_version": null,
+      "signed": true
+    },
+    {
+      "arch": "arm64",
+      "uuid": "0087F7AD-B09B-35C0-A0C1-CE658ECBD54A",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "11.0",
+        "sdk": "12.1",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "711.0"
+          }
+        ]
+      },
+      "signed": true
+    }
+  ],
+  "leaked_paths": {
+    "count": 323,
+    "roots": [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/",
+      "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/"
+    ],
+    "examples": [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfiling.c.o)",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingBuffer.c.o)",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingFile.c.o)",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingInternal.c.o)",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingMerge.c.o)",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingMergeFile.c.o)",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingPlatformDarwin.c.o)",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingRuntime.cpp.o)",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingUtil.c.o)",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingValue.c.o)"
+    ]
+  },
+  "all_build_paths": [
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfiling.c.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingBuffer.c.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingFile.c.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingInternal.c.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingMerge.c.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingMergeFile.c.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingPlatformDarwin.c.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingRuntime.cpp.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingUtil.c.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingValue.c.o)",
+    "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/13.0.0/lib/darwin/libclang_rt.profile_osx.a(InstrProfilingWriter.c.o)",
+    "/Users/[user]/Projekte/GitHub/MacPass/Carthage/Checkouts/KissXML/KissXML/DDXMLElement.m",
+    "/Users/[user]/Projekte/GitHub/MacPass/Carthage/Checkouts/KissXML/KissXML/DDXMLNode.m",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/DDHotKey+MacPassAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/DDHotKeyCenter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/DDHotKeyTextField.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/DDHotKeyUtilities.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/KPKBinary+MacPassAddtions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/KPKEntry+MPCustomAttributeProperties.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/KPKEntry+MPTags.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/KPKFormat+MPUTIDetection.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/KPKNode+IconImage.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/KPKNode+MPIsHistory.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPActionHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAddCustomFieldContextMenuDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAddEntryContextMenuDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAdvancedDatabaseSettingsViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAppDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPArrayController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAttachmentTableDataSource.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAttachmentTableViewDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeBuilderViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeCandidateSelectionViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeClear.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeCommand.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeContext.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeDaemon.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeDelay.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeDoctor.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeDoctorReportViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeEnvironment.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeKeyPress.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypeParser.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPAutotypePaste.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPCollectionView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPCollectionViewItem.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPConstants.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPContextBarViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPContextButton.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPContextMenuHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPCustomFieldTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPCustomFieldTableViewDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDatabaseSettingsWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDatePickingViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDayCountFormatter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDockTileHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDocument+Attachments.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDocument+Autotype.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDocument+History.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDocument+Search.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDocument.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDocumentController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDocumentSplitViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDocumentWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDocumentWindowDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPDuplicateEntryOptionsWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPEntryAttributeViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPEntryContextMenuDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPEntryInspectorViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPEntryPasswordAttributeViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPEntrySearchContext.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPEntryTableDataSource.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPEntryViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPErrorRecoveryAttempter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPExtendedTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPFixAutotypeWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPFlagsHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPGeneralDatabaseSettingsViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPGeneralPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPGroupInspectorViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPIconHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPIconImageView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPIconSelectViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPInspectorViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPIntegrationPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPKeyMapper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPKeyTyper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPLockDaemon.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPModifiedKey.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPNodeExpirationViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPNotificationPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPNotifications.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPNumberFormatter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPNumericalInputFormatter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPOpenURLHandler.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPOutlineContextMenuDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPOutlineDataSource.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPOutlineTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPOutlineView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPOutlineViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPOverlayView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPOverlayWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPasswordCreatorViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPasswordEditWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPasswordInputController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPasteBoardController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPathCell.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPathControl.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPickcharsParser.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPickcharsViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPickfieldTableModel.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPickfieldViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPlugin.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginConstants.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginDataViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginEntryActionContext.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginHost.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginRepository.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginRepositoryBrowserViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginRepositoryItem.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginRepositoryItemVersionInfo.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginStatusTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPluginVersionComparator.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPreferencesWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPPrettyPasswordTransformer.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPReferenceBuilderViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPSavePanelAccessoryViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPSecurityDatabaseSettingsViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPSegmentedContextCell.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPSelectedAttachmentTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPSettingsHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPShadowBox.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPStringLengthValueTransformer.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTOTPSetupViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTOTPViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTabViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTableView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTagsTokenFieldDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTemporaryFileStorage.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTemporaryFileStorageCenter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTitlebarColorAccessoryViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPToolbarButton.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPToolbarDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPToolbarItem.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTouchBarButtonCreator.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPTreeDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPUniqueCharactersFormatter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPUpdatePreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPUserNotificationCenterDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPValueTransformerHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPWelcomeViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPWindowAssociationsTableViewDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPWindowTitleComboBoxDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/MPWorkflowPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSApplication+MPAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSDate+Humanized.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSError+Messages.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSImage+MPQRCode.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSIndexPath+MPAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSRunningApplication+MPAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSString+MPComposedCharacterAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSString+MPHash.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSString+MPPasswordCreation.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSString+MPPrettyPasswordDisplay.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSTextView+MPTouchBarExtension.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/NSUserNotification+MPAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/arm64/main.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/DDHotKey+MacPassAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/DDHotKeyCenter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/DDHotKeyTextField.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/DDHotKeyUtilities.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/KPKBinary+MacPassAddtions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/KPKEntry+MPCustomAttributeProperties.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/KPKEntry+MPTags.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/KPKFormat+MPUTIDetection.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/KPKNode+IconImage.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/KPKNode+MPIsHistory.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPActionHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAddCustomFieldContextMenuDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAddEntryContextMenuDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAdvancedDatabaseSettingsViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAppDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPArrayController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAttachmentTableDataSource.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAttachmentTableViewDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeBuilderViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeCandidateSelectionViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeClear.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeCommand.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeContext.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeDaemon.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeDelay.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeDoctor.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeDoctorReportViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeEnvironment.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeKeyPress.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypeParser.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPAutotypePaste.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPCollectionView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPCollectionViewItem.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPConstants.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPContextBarViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPContextButton.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPContextMenuHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPCustomFieldTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPCustomFieldTableViewDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDatabaseSettingsWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDatePickingViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDayCountFormatter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDockTileHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDocument+Attachments.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDocument+Autotype.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDocument+History.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDocument+Search.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDocument.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDocumentController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDocumentSplitViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDocumentWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDocumentWindowDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPDuplicateEntryOptionsWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPEntryAttributeViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPEntryContextMenuDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPEntryInspectorViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPEntryPasswordAttributeViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPEntrySearchContext.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPEntryTableDataSource.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPEntryViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPErrorRecoveryAttempter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPExtendedTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPFixAutotypeWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPFlagsHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPGeneralDatabaseSettingsViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPGeneralPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPGroupInspectorViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPIconHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPIconImageView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPIconSelectViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPInspectorViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPIntegrationPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPKeyMapper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPKeyTyper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPLockDaemon.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPModifiedKey.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPNodeExpirationViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPNotificationPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPNotifications.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPNumberFormatter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPNumericalInputFormatter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPOpenURLHandler.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPOutlineContextMenuDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPOutlineDataSource.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPOutlineTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPOutlineView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPOutlineViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPOverlayView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPOverlayWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPasswordCreatorViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPasswordEditWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPasswordInputController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPasteBoardController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPathCell.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPathControl.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPickcharsParser.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPickcharsViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPickfieldTableModel.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPickfieldViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPlugin.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginConstants.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginDataViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginEntryActionContext.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginHost.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginRepository.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginRepositoryBrowserViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginRepositoryItem.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginRepositoryItemVersionInfo.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginStatusTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPluginVersionComparator.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPreferencesWindowController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPPrettyPasswordTransformer.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPReferenceBuilderViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPSavePanelAccessoryViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPSecurityDatabaseSettingsViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPSegmentedContextCell.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPSelectedAttachmentTableCellView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPSettingsHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPShadowBox.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPStringLengthValueTransformer.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTOTPSetupViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTOTPViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTabViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTableView.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTagsTokenFieldDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTemporaryFileStorage.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTemporaryFileStorageCenter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTitlebarColorAccessoryViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPToolbarButton.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPToolbarDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPToolbarItem.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTouchBarButtonCreator.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPTreeDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPUniqueCharactersFormatter.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPUpdatePreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPUserNotificationCenterDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPValueTransformerHelper.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPWelcomeViewController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPWindowAssociationsTableViewDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPWindowTitleComboBoxDelegate.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/MPWorkflowPreferencesController.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSApplication+MPAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSDate+Humanized.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSError+Messages.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSImage+MPQRCode.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSIndexPath+MPAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSRunningApplication+MPAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSString+MPComposedCharacterAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSString+MPHash.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSString+MPPasswordCreation.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSString+MPPrettyPasswordDisplay.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSTextView+MPTouchBarExtension.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/NSUserNotification+MPAdditions.o",
+    "/var/folders/d7/xywnx2jx0cbdnwng56q2lsmr0000gp/T/Build/Intermediates.noindex/MacPass.build/Release/MacPass.build/Objects-normal/x86_64/main.o"
+  ],
+  "nested_bundles": [
+    {
+      "path": "Contents/Frameworks/HNHUi.framework",
+      "kind": "framework"
+    },
+    {
+      "path": "Contents/Frameworks/KeePassKit.framework",
+      "kind": "framework"
+    },
+    {
+      "path": "Contents/Frameworks/KissXML.framework",
+      "kind": "framework"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework",
+      "kind": "framework"
+    },
+    {
+      "path": "Contents/Frameworks/TransformerKit.framework",
+      "kind": "framework"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app",
+      "kind": "app"
+    }
+  ],
+  "macho_files": [
+    {
+      "path": "Contents/Frameworks/HNHUi.framework/Versions/A/HNHUi",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/KeePassKit.framework/Versions/A/KeePassKit",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/KissXML.framework/Versions/A/KissXML",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS/Autoupdate",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS/fileop",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/TransformerKit.framework/Versions/A/TransformerKit",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/MacOS/MacPass",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    }
+  ],
+  "input": {
+    "path": "MacPass/MacPass-0.8.2.zip",
+    "container": "zip",
+    "sha256": "1e130f5322329ee75ed39c921ed4ea366101cd4bfb5c495d15735db90b961a73",
+    "size": 5652921
+  },
+  "profile": {
+    "name": "MacPass.app",
+    "bundle_id": "com.hicknhacksoftware.MacPass",
+    "version": "0.8.2",
+    "build": "26031",
+    "minimum_os": "10.13",
+    "signature": {
+      "signed": true,
+      "team": "55SM4L4Z97",
+      "authority": "Developer ID Application: Michael Starke (55SM4L4Z97)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS/Autoupdate": {
+        "com.apple.security.automation.apple-events": true,
+        "com.apple.security.cs.disable-library-validation": true
+      },
+      "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app/Contents/MacOS/fileop": {
+        "com.apple.security.automation.apple-events": true,
+        "com.apple.security.cs.disable-library-validation": true
+      },
+      "Contents/MacOS/MacPass": {
+        "com.apple.security.automation.apple-events": true,
+        "com.apple.security.cs.disable-library-validation": true
+      }
+    },
+    "usage_descriptions": {
+      "NSAppleEventsUsageDescription": "MacPass might use AppleEvents to perform Autotype functionality",
+      "NSDesktopFolderUsageDescription": "MacPass accesses the Desktop to load and save your databases and/or key files there",
+      "NSDocumentsFolderUsageDescription": "MacPass accesses the Documents folder to load and save your databases and/or key files there",
+      "NSDownloadsFolderUsageDescription": "MacPass accesses the Downloads folder to load and save your databases and/or key files there",
+      "NSNetworkVolumesUsageDescription": "MacPass needs access to Network Volumes to load and save your databases and/or key files there",
+      "NSRemovableVolumesUsageDescription": "MacPass needs access to Removable Volumes to load and save your databases and/or key files there"
+    },
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": "https://raw.githubusercontent.com/MacPass/MacPassUpdates/master/appcast_macpass.xml",
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [],
+      "background_only": false
+    },
+    "components": [
+      {
+        "path": "Contents/Frameworks/HNHUi.framework",
+        "kind": "framework",
+        "identifier": "com.hicknhacksoftware.HNHUi",
+        "version": "6"
+      },
+      {
+        "path": "Contents/Frameworks/KeePassKit.framework",
+        "kind": "framework",
+        "identifier": "com.hicknhacksoftware.KeePassKit",
+        "version": "3.3.1"
+      },
+      {
+        "path": "Contents/Frameworks/KissXML.framework",
+        "kind": "framework",
+        "identifier": "org.robbiehanson.KissXML",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework",
+        "identifier": "org.sparkle-project.Sparkle",
+        "version": "1.27.1"
+      },
+      {
+        "path": "Contents/Frameworks/TransformerKit.framework",
+        "kind": "framework",
+        "identifier": "com.mattt.TransformerKit-OSX",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/Autoupdate.app",
+        "kind": "app",
+        "identifier": "org.sparkle-project.Sparkle.Autoupdate",
+        "version": "1.27.1"
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "Carbon",
+        "Cocoa",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreImage",
+        "CoreServices",
+        "Foundation",
+        "IOKit",
+        "ImageIO",
+        "Quartz",
+        "QuartzCore",
+        "Security",
+        "SystemConfiguration",
+        "WebKit"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libbz2.1.0.dylib",
+        "libobjc.A.dylib",
+        "libxar.1.dylib",
+        "libxml2.2.dylib",
+        "libz.1.dylib"
+      ],
+      "embedded": [
+        "HNHUi",
+        "KeePassKit",
+        "KissXML",
+        "Sparkle",
+        "TransformerKit"
+      ]
+    },
+    "hosts": {
+      "github.com": 3,
+      "icons.duckduckgo.com": 1,
+      "iiro.jappinen.me": 1,
+      "macpass.app": 2,
+      "raw.githubusercontent.com": 1,
+      "sparkle-project.org": 1,
+      "sparkle.andymatuschak.org": 1,
+      "stackoverflow.com": 1,
+      "www.andymatuschak.org": 1,
+      "www.cocoadev.com": 1,
+      "www.google.com": 1,
+      "www.iec.ch": 3,
+      "www.webii.pl": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 722,
+      "bytes": 14509736,
+      "not_scanned_for_strings": 0
+    }
+  }
+}

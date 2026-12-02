@@ -1,0 +1,65 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/LuLu",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "LuLu",
+      "workspace": "lulu.xcworkspace"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 17F113"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "release-process",
+      "text": "no workflow or script in the repository builds the release: how it is built is not written down here",
+      "where": ""
+    },
+    {
+      "kind": "toolchain",
+      "text": "the project targets macOS 10.15; the installed Xcode builds for 12.0 or later and refuses it: this project needs the older Xcode that built the release",
+      "where": ""
+    },
+    {
+      "kind": "schemes",
+      "text": "several schemes archive an app: Extension, LuLu; proposed LuLu",
+      "where": ""
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "Extension",
+        "container": "LuLu/LuLu.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "LuLu Uninstaller.app",
+          "LuLu.app"
+        ],
+        "archives_app": true
+      },
+      {
+        "scheme": "LuLu",
+        "container": "LuLu/LuLu.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "LuLu.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [],
+    "make_targets_run_by_release_workflows": [],
+    "xcode_versions_in_ci": [],
+    "runners": [],
+    "files_read": []
+  },
+  "model": null
+}

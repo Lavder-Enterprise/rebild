@@ -1,0 +1,18 @@
+{
+  "apps": [
+    {"name": "rectangle", "repo": "rxhanson/Rectangle", "asset": "Rectangle*.zip", "scheme": "Rectangle"},
+    {"name": "hidden-bar", "repo": "consolelabs/hidden", "asset": "Hidden-Bar-v*-macos.zip", "scheme": "Hidden Bar"},
+    {"name": "stats", "repo": "exelban/stats", "asset": "Stats.dmg", "scheme": "Stats"},
+    {"name": "thaw", "repo": "thaw-app/Thaw", "asset": "Thaw.dmg", "scheme": "Thaw"},
+    {"name": "maccy", "repo": "p0deje/Maccy", "asset": "Maccy.app.zip", "scheme": "Maccy"},
+    {"name": "pareto", "repo": "ParetoSecurity/pareto-mac", "asset": "ParetoSecurity.dmg", "recipe": "recipes/pareto.json"},
+    {"name": "coteditor", "repo": "coteditor/CotEditor", "asset": "CotEditor_*.dmg", "recipe": "recipes/coteditor.json"},
+    {"name": "lulu", "repo": "objective-see/LuLu", "asset": "LuLu_*.dmg", "recipe": "recipes/lulu.json"},
+    {"name": "secretive", "repo": "maxgoedjen/secretive", "asset": "Secretive.zip", "recipe": "recipes/secretive.json"},
+    {"name": "macpass", "repo": "MacPass/MacPass", "asset": "MacPass-*.zip", "notes": "Not rebuilt: needs Carthage."},
+    {"name": "alt-tab", "repo": "lwouis/alt-tab-macos", "asset": "AltTab-*.zip", "recipe": "recipes/alt-tab.json"},
+    {"name": "monitorcontrol", "repo": "MonitorControl/MonitorControl", "asset": "MonitorControl.*.dmg", "recipe": "recipes/monitorcontrol.json"},
+    {"name": "cinny", "repo": "cinnyapp/cinny-desktop", "asset": "Cinny_desktop-universal.dmg", "notes": "Tauri app; the recipe is in recipes/cinny.json. Not rebuilt by watch yet: it needs the source with submodules and the Rust toolchain of the release."},
+    {"name": "jan", "repo": "janhq/jan", "asset": "Jan_*_universal.dmg", "notes": "Changes only: no rebuild."}
+  ]
+}

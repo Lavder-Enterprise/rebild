@@ -1,0 +1,19 @@
+{
+  "commands": [
+    "cd cinny && npm ci",
+    "npm ci",
+    "npm run tauri -- build --target universal-apple-darwin --bundles app || test -d src-tauri/target/universal-apple-darwin/release/bundle/macos/Cinny.app"
+  ],
+  "app": "src-tauri/target/universal-apple-darwin/release/bundle/macos/Cinny.app",
+  "env": {
+    "RUSTUP_TOOLCHAIN": "1.99.1",
+    "CARGO_HOME": "/private/tmp/rbcargo",
+    "NODE_OPTIONS": "--max_old_space_size=4096"
+  },
+  "toolchain": [
+    {"command": "node --version", "expect": "v24.13.1"},
+    {"command": "rustc --version", "expect": "rustc 1.99.1 (58cf8f9c3"},
+    {"command": "rustup target list --installed", "expect": "x86_64-apple-darwin"}
+  ],
+  "notes": "Cinny Desktop 4.12.8 (Tauri 2), as the macos-universal job of .github/workflows/tauri.yml builds it: npm ci in cinny/ and at the root, then tauri build --target universal-apple-darwin. Node comes from .node-version; the workflow takes the stable Rust of the day, which the release binary names as 1.99.1 (commit 58cf8f9c). --bundles app skips the disk image. The last step of tauri build signs the updater archive with the maintainers' private key and fails without it: the app bundle is complete before that step, hence the `|| test -d`. CARGO_HOME has the length of the release's /Users/runner/.cargo, because the binary embeds the paths of the crates. npm ci runs the install scripts of the packages in the two lockfiles."
+}

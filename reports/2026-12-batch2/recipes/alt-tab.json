@@ -1,0 +1,5 @@
+{
+  "xcodebuild": {"scheme": "Release", "action": "build"},
+  "toolchain": [{"command": "xcodebuild -version", "expect": "Build version 27A9275"}],
+  "notes": "AltTab 11.10.2. scripts/build_app.sh makes the release with `xcodebuild -scheme Release -derivedDataPath DerivedData`: a plain build, not an archive. CI first runs scripts/replace_environment_variables_in_app.sh, which writes the version and secrets into the sources; that step is not reproduced here."
+}

@@ -1,0 +1,180 @@
+{
+  "name": "Cinny.app",
+  "bundle_id": "in.cinny.app",
+  "version": "4.12.8",
+  "build": "4.12.8",
+  "minimum_os": "10.13",
+  "toolchain": {},
+  "notarization_ticket": false,
+  "signature": {
+    "signed": true,
+    "team": "not set",
+    "identifier": "cinny-e544328afcb28259",
+    "signature": "adhoc",
+    "flags": "adhoc,linker-signed"
+  },
+  "gatekeeper": {
+    "codesign_verify": "code object is not signed at all",
+    "spctl": "rejected, source=no usable signature",
+    "stapler": "no valid stapled ticket"
+  },
+  "executable": "Contents/MacOS/cinny",
+  "archs": [
+    "x86_64",
+    "arm64"
+  ],
+  "cdhash": {
+    "arm64": "95a08e10c60934a0c64918db95caca0500029a1d"
+  },
+  "slices": [
+    {
+      "arch": "x86_64",
+      "uuid": "ABE456ED-E8D8-31A9-9380-3CBD6EF38676",
+      "build_version": null,
+      "signed": false
+    },
+    {
+      "arch": "arm64",
+      "uuid": "DDCEF655-3293-3242-9055-9AFC3FF6EFF7",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "11.0",
+        "sdk": "26.5",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "1267.0"
+          }
+        ]
+      },
+      "signed": true
+    }
+  ],
+  "rustc_commits": [
+    "58cf8f9c35b355199727627d07ae34a4e2846d67"
+  ],
+  "leaked_paths": {
+    "count": 0,
+    "roots": [],
+    "examples": []
+  },
+  "all_build_paths": [],
+  "nested_bundles": [],
+  "macho_files": [
+    {
+      "path": "Contents/MacOS/cinny",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    }
+  ],
+  "input": {
+    "path": "cinny-desktop/Cinny_desktop-universal.dmg",
+    "container": "dmg",
+    "sha256": "b869835b68555eedfb3ee1eed02283f3a456d24eecf1847f70814e72027e73b4",
+    "size": 44895079,
+    "dmg_signature": {
+      "signed": false
+    },
+    "dmg_items": [
+      ".DS_Store",
+      ".VolumeIcon.icns",
+      "Applications@ -> /Applications",
+      "Cinny.app/"
+    ]
+  },
+  "profile": {
+    "name": "Cinny.app",
+    "bundle_id": "in.cinny.app",
+    "version": "4.12.8",
+    "build": "4.12.8",
+    "minimum_os": "10.13",
+    "signature": {
+      "signed": true,
+      "team": "not set",
+      "authority": null,
+      "flags": "adhoc,linker-signed",
+      "notarization_ticket": false,
+      "gatekeeper": {
+        "codesign_verify": "code object is not signed at all",
+        "spctl": "rejected, source=no usable signature",
+        "stapler": "no valid stapled ticket"
+      }
+    },
+    "entitlements": {},
+    "usage_descriptions": {},
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": [
+        ""
+      ]
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [],
+      "background_only": false
+    },
+    "components": [],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "Carbon",
+        "ColorSync",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreServices",
+        "CoreVideo",
+        "Foundation",
+        "OSAKit",
+        "Security",
+        "SystemConfiguration",
+        "WebKit"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libiconv.2.dylib",
+        "libobjc.A.dylib"
+      ],
+      "embedded": []
+    },
+    "hosts": {
+      "docs.rs": 1,
+      "dummy.testdummy": 1,
+      "github.com": 1,
+      "ipc.localhosthttp": 1,
+      "www.css": 1,
+      "www.hortcut": 1,
+      "www.icon": 1,
+      "www.interpretation": 1,
+      "www.language": 1,
+      "www.recent": 1,
+      "www.style": 1,
+      "www.wencodeuricomponent": 1,
+      "www.world": 1,
+      "www.years": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 3,
+      "bytes": 70479055,
+      "not_scanned_for_strings": 0
+    }
+  }
+}

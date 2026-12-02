@@ -1,0 +1,109 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/hidden",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "Hidden Bar"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 27B52"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes and Scripts/release.sh. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "toolchain",
+      "text": "CI does not pin an Xcode version: read the one that built a release from its Info.plist (rebild inspect)",
+      "where": ""
+    },
+    {
+      "kind": "schemes",
+      "text": "several schemes archive an app: Hidden Bar App Store, Hidden Bar; proposed Hidden Bar",
+      "where": ""
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "Hidden Bar App Store",
+        "container": "Hidden Bar.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "Hidden Bar.app"
+        ],
+        "archives_app": true
+      },
+      {
+        "scheme": "Hidden Bar",
+        "container": "Hidden Bar.xcodeproj",
+        "archive_configuration": "Release-Direct",
+        "products": [
+          "Hidden Bar.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [
+      {
+        "line": "xcodebuild archive -project \"$PROJECT\" -scheme \"$SCHEME\" -configuration Release  -archivePath \"$out/HiddenBar.xcarchive\" -derivedDataPath \"$out/dd\"  DEVELOPMENT_TEAM=\"$TEAM_ID\" CODE_SIGN_STYLE=Automatic \"${AUTH[@]}\"",
+        "settings": [],
+        "project": "$PROJECT",
+        "scheme": "$SCHEME",
+        "configuration": "Release",
+        "file": "Scripts/release-mas.sh"
+      },
+      {
+        "line": "xcodebuild archive -project \"$PROJECT\" -scheme 'Hidden Bar' -configuration Release-Direct -archivePath \"$archive\"  -onlyUsePackageVersionsFromResolvedFile CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY='Developer ID Application'  DEVELOPMENT_TEAM=\"$TEAM_ID\" OTHER_CODE_SIGN_FLAGS=--timestamp",
+        "settings": [],
+        "project": "$PROJECT",
+        "scheme": "Hidden Bar",
+        "configuration": "Release-Direct",
+        "file": "Scripts/release.sh"
+      },
+      {
+        "line": "xcodebuild archive -project \"$PROJECT\" -scheme \"$SCHEME\" -configuration Release  -archivePath \"$out/HiddenBar.xcarchive\" -derivedDataPath \"$out/dd\"  DEVELOPMENT_TEAM=\"$TEAM_ID\" CODE_SIGN_STYLE=Automatic \"${AUTH[@]}\"",
+        "settings": [],
+        "project": "$PROJECT",
+        "scheme": "$SCHEME",
+        "configuration": "Release",
+        "file": "scripts/release-mas.sh"
+      },
+      {
+        "line": "xcodebuild archive -project \"$PROJECT\" -scheme 'Hidden Bar' -configuration Release-Direct -archivePath \"$archive\"  -onlyUsePackageVersionsFromResolvedFile CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY='Developer ID Application'  DEVELOPMENT_TEAM=\"$TEAM_ID\" OTHER_CODE_SIGN_FLAGS=--timestamp",
+        "settings": [],
+        "project": "$PROJECT",
+        "scheme": "Hidden Bar",
+        "configuration": "Release-Direct",
+        "file": "scripts/release.sh"
+      }
+    ],
+    "xcode_versions_in_ci": [],
+    "runners": [
+      "ubuntu-24.04",
+      "xcode-27"
+    ],
+    "files_read": [
+      ".github/workflows/ci.yml",
+      "scripts/install-local.sh",
+      "scripts/release-mas.sh",
+      "scripts/release.sh",
+      "scripts/test-install-local.sh",
+      "scripts/test-release-mas.sh",
+      "scripts/test-release.sh",
+      "scripts/test.sh",
+      "Scripts/install-local.sh",
+      "Scripts/release-mas.sh",
+      "Scripts/release.sh",
+      "Scripts/test-install-local.sh",
+      "Scripts/test-release-mas.sh",
+      "Scripts/test-release.sh",
+      "Scripts/test.sh"
+    ]
+  },
+  "model": null
+}

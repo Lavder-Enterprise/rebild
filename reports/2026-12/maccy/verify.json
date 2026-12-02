@@ -1,0 +1,2593 @@
+{
+  "tool": "rebild",
+  "command": "verify",
+  "release": {
+    "name": "Maccy.app",
+    "bundle_id": "org.p0deje.Maccy",
+    "version": "2.8.0",
+    "build": "63",
+    "minimum_os": "14.0",
+    "toolchain": {
+      "BuildMachineOSBuild": "26A434",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "26A425",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "27.0",
+      "DTSDKBuild": "26A425",
+      "DTSDKName": "macosx27.0",
+      "DTXcode": "2710",
+      "DTXcodeBuild": "27A9275"
+    },
+    "notarization_ticket": true,
+    "signature": {
+      "signed": true,
+      "authority": [
+        "Developer ID Application: Alexey Rodionov (MN3X4648SC)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "team": "MN3X4648SC",
+      "identifier": "org.p0deje.Maccy",
+      "timestamp": "26 Oct 2026 at 16:18:17",
+      "flags": "runtime"
+    },
+    "gatekeeper": {
+      "codesign_verify": "valid",
+      "spctl": "accepted, source=Notarized Developer ID",
+      "stapler": "ticket valid"
+    },
+    "executable": "Contents/MacOS/Maccy",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "cdhash": {
+      "x86_64": "144236de63691e3025eb770fe838fce974858ac8",
+      "arm64": "6ec62b8ca4e0ab73ff88e4112086c98b69380c83"
+    },
+    "slices": [
+      {
+        "arch": "x86_64",
+        "uuid": "7391E876-A696-31A7-8AE5-B075294E22E1",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "14.0",
+          "sdk": "27.0",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27037.1"
+            }
+          ]
+        },
+        "signed": true
+      },
+      {
+        "arch": "arm64",
+        "uuid": "4762FAA7-540C-3493-B846-60073A5179B9",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "14.0",
+          "sdk": "27.0",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27037.1"
+            }
+          ]
+        },
+        "signed": true
+      }
+    ],
+    "leaked_paths": {
+      "count": 0,
+      "roots": [],
+      "examples": []
+    },
+    "all_build_paths": [],
+    "nested_bundles": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "kind": "app"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "kind": "xpc"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "kind": "xpc"
+      },
+      {
+        "path": "Contents/Resources/Defaults_Defaults.bundle",
+        "kind": "bundle"
+      },
+      {
+        "path": "Contents/Resources/KeyboardShortcuts_KeyboardShortcuts.bundle",
+        "kind": "bundle"
+      },
+      {
+        "path": "Contents/Resources/Settings_Settings.bundle",
+        "kind": "bundle"
+      }
+    ],
+    "macho_files": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/MacOS/Maccy",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ],
+    "input": {
+      "path": "Maccy/Maccy.app.zip",
+      "container": "zip"
+    }
+  },
+  "local_toolchain": {
+    "Xcode": "27.2",
+    "DTXcodeBuild": "27B52",
+    "DTSDKBuild": "26B118",
+    "SDKVersion": "27.2",
+    "BuildMachineOSBuild": "26B131",
+    "macOS": "27.2.1",
+    "machine": "arm64"
+  },
+  "warnings": [
+    "DTXcodeBuild: release 27A9275, this machine 27B52",
+    "DTSDKBuild: release 26A425, this machine 26B118",
+    "BuildMachineOSBuild: release 26A434, this machine 26B131"
+  ],
+  "attestation": null,
+  "build": {
+    "tool": "rebild",
+    "command": "build",
+    "source": "src/Maccy",
+    "source_commit": "7c1644bfbed1dd0d703ecdbaf4a1b9a3a1d0b295",
+    "scheme": "Maccy",
+    "configuration": null,
+    "workdir": "/private/tmp/rebild",
+    "source_root": "/tmp/rebild/src/",
+    "sign": "adhoc",
+    "xcodebuild": [
+      "xcodebuild",
+      "archive",
+      "-project",
+      "/private/tmp/rebild/src/Maccy.xcodeproj",
+      "-scheme",
+      "Maccy",
+      "-destination",
+      "generic/platform=macOS",
+      "-archivePath",
+      "/private/tmp/rebild/archive/Maccy.xcarchive",
+      "-derivedDataPath",
+      "/private/tmp/rebild/DerivedData",
+      "-onlyUsePackageVersionsFromResolvedFile",
+      "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+      "REBILD_HAS_=NO",
+      "REBILD_ID_NO=",
+      "REBILD_ID_YES=-",
+      "CODE_SIGN_STYLE=Manual",
+      "PROVISIONING_PROFILE_SPECIFIER=",
+      "PROVISIONING_PROFILE=",
+      "ARCHS=x86_64 arm64",
+      "ONLY_ACTIVE_ARCH=NO"
+    ],
+    "exit_code": 0,
+    "seconds": 65.8,
+    "log": "rebuild/xcodebuild.log",
+    "toolchain": {
+      "Xcode": "27.2",
+      "DTXcodeBuild": "27B52",
+      "DTSDKBuild": "26B118",
+      "SDKVersion": "27.2",
+      "BuildMachineOSBuild": "26B131",
+      "macOS": "27.2.1",
+      "machine": "arm64"
+    },
+    "packages": [
+      {
+        "identity": "defaults",
+        "location": "https://github.com/sindresorhus/Defaults",
+        "version": "9.0.9",
+        "revision": "00a7465a0668a87fa159e779b9d80f1f9652357e"
+      },
+      {
+        "identity": "fuse-swift",
+        "location": "https://github.com/krisk/fuse-swift",
+        "version": "1.4.0",
+        "revision": "26ba868691b2d8b7bf2b1322951eb591be70ccca"
+      },
+      {
+        "identity": "keyboardshortcuts",
+        "location": "https://github.com/sindresorhus/KeyboardShortcuts",
+        "version": "3.1.0",
+        "revision": "772133d9dbe800fdac0473226822994c5c162c58"
+      },
+      {
+        "identity": "launchatlogin-modern",
+        "location": "https://github.com/sindresorhus/LaunchAtLogin-Modern",
+        "version": "1.1.0",
+        "revision": "a04ec1c363be3627734f6dad757d82f5d4fa8fcc"
+      },
+      {
+        "identity": "sauce",
+        "location": "https://github.com/Clipy/Sauce",
+        "version": "2.5.2",
+        "revision": "1fce89ccc9cbb091022c17ef8f9939901d4e951a"
+      },
+      {
+        "identity": "settings",
+        "location": "https://github.com/sindresorhus/Settings.git",
+        "version": "3.1.2",
+        "revision": "f41475771f65379ca10852c95119a7f53f0de5a5"
+      },
+      {
+        "identity": "sparkle",
+        "location": "https://github.com/sparkle-project/Sparkle",
+        "version": "2.10.0",
+        "revision": "eef1a539a373c1f1a320624b1130fc5de7b2e100"
+      },
+      {
+        "identity": "swift-log",
+        "location": "https://github.com/apple/swift-log",
+        "version": "1.15.1",
+        "revision": "9c6fb14227f55d8f711ce3847dc2f419fb0ecacb"
+      },
+      {
+        "identity": "swift-syntax",
+        "location": "https://github.com/swiftlang/swift-syntax",
+        "version": "604.0.0",
+        "revision": "050f1a346fbbac0ca2cfb15a95274f7bd1cf0ccf"
+      },
+      {
+        "identity": "swifthexcolors",
+        "location": "https://github.com/thii/SwiftHEXColors",
+        "version": "1.4.1",
+        "revision": "1f886cb20fedda14a5ac75efd09bc99c95b43a18"
+      }
+    ],
+    "started": "2026-12-01T18:54:59+0100",
+    "app": "rebuild/Maccy.app"
+  },
+  "compare": {
+    "tool": "rebild",
+    "command": "compare",
+    "labels": [
+      "release",
+      "rebuild"
+    ],
+    "a": {
+      "name": "Maccy.app",
+      "bundle_id": "org.p0deje.Maccy",
+      "version": "2.8.0",
+      "build": "63",
+      "minimum_os": "14.0",
+      "toolchain": {
+        "BuildMachineOSBuild": "26A434",
+        "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+        "DTPlatformBuild": "26A425",
+        "DTPlatformName": "macosx",
+        "DTPlatformVersion": "27.0",
+        "DTSDKBuild": "26A425",
+        "DTSDKName": "macosx27.0",
+        "DTXcode": "2710",
+        "DTXcodeBuild": "27A9275"
+      },
+      "notarization_ticket": true,
+      "signature": {
+        "signed": true,
+        "authority": [
+          "Developer ID Application: Alexey Rodionov (MN3X4648SC)",
+          "Developer ID Certification Authority",
+          "Apple Root CA"
+        ],
+        "team": "MN3X4648SC",
+        "identifier": "org.p0deje.Maccy",
+        "timestamp": "26 Oct 2026 at 16:18:17",
+        "flags": "runtime"
+      },
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      },
+      "executable": "Contents/MacOS/Maccy",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ],
+      "cdhash": {
+        "x86_64": "144236de63691e3025eb770fe838fce974858ac8",
+        "arm64": "6ec62b8ca4e0ab73ff88e4112086c98b69380c83"
+      },
+      "slices": [
+        {
+          "arch": "x86_64",
+          "uuid": "7391E876-A696-31A7-8AE5-B075294E22E1",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "14.0",
+            "sdk": "27.0",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27037.1"
+              }
+            ]
+          },
+          "signed": true
+        },
+        {
+          "arch": "arm64",
+          "uuid": "4762FAA7-540C-3493-B846-60073A5179B9",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "14.0",
+            "sdk": "27.0",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27037.1"
+              }
+            ]
+          },
+          "signed": true
+        }
+      ],
+      "leaked_paths": {
+        "count": 0,
+        "roots": [],
+        "examples": []
+      },
+      "all_build_paths": [],
+      "nested_bundles": [
+        {
+          "path": "Contents/Frameworks/Sparkle.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+          "kind": "app"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/Resources/Defaults_Defaults.bundle",
+          "kind": "bundle"
+        },
+        {
+          "path": "Contents/Resources/KeyboardShortcuts_KeyboardShortcuts.bundle",
+          "kind": "bundle"
+        },
+        {
+          "path": "Contents/Resources/Settings_Settings.bundle",
+          "kind": "bundle"
+        }
+      ],
+      "macho_files": [
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/MacOS/Maccy",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "input": {
+        "path": "Maccy/Maccy.app.zip",
+        "container": "zip"
+      }
+    },
+    "b": {
+      "name": "Maccy.app",
+      "bundle_id": "org.p0deje.Maccy",
+      "version": "2.8.0",
+      "build": "63",
+      "minimum_os": "14.0",
+      "toolchain": {
+        "BuildMachineOSBuild": "26B131",
+        "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+        "DTPlatformBuild": "26B118",
+        "DTPlatformName": "macosx",
+        "DTPlatformVersion": "27.2",
+        "DTSDKBuild": "26B118",
+        "DTSDKName": "macosx27.2",
+        "DTXcode": "2720",
+        "DTXcodeBuild": "27B52"
+      },
+      "notarization_ticket": false,
+      "signature": {
+        "signed": true,
+        "team": "not set",
+        "identifier": "org.p0deje.Maccy",
+        "signature": "adhoc",
+        "flags": "adhoc,runtime"
+      },
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "rejected",
+        "stapler": "no valid stapled ticket"
+      },
+      "executable": "Contents/MacOS/Maccy",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ],
+      "cdhash": {
+        "x86_64": "e6d9a7f4b7ea8f29074c893f15b92dad68f03910",
+        "arm64": "3a0716c552cde92a369a6eb8f12be3ce53e93fef"
+      },
+      "slices": [
+        {
+          "arch": "x86_64",
+          "uuid": "6366EC2B-4E18-3614-8E38-902173DEC03E",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "14.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27106.1"
+              }
+            ]
+          },
+          "signed": true
+        },
+        {
+          "arch": "arm64",
+          "uuid": "A350E3FD-421A-3EFC-BC62-A5FF8D5DC116",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "14.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27106.1"
+              }
+            ]
+          },
+          "signed": true
+        }
+      ],
+      "leaked_paths": {
+        "count": 0,
+        "roots": [],
+        "examples": []
+      },
+      "all_build_paths": [],
+      "nested_bundles": [
+        {
+          "path": "Contents/Frameworks/Sparkle.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+          "kind": "app"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/Resources/Defaults_Defaults.bundle",
+          "kind": "bundle"
+        },
+        {
+          "path": "Contents/Resources/KeyboardShortcuts_KeyboardShortcuts.bundle",
+          "kind": "bundle"
+        },
+        {
+          "path": "Contents/Resources/Settings_Settings.bundle",
+          "kind": "bundle"
+        }
+      ],
+      "macho_files": [
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/MacOS/Maccy",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "input": {
+        "path": "rebuild/Maccy.app",
+        "container": "app"
+      }
+    },
+    "normalization": {
+      "release": {
+        "signatures_removed": 6,
+        "files_removed": [
+          "Contents/CodeResources",
+          "Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/_CodeSignature/"
+        ],
+        "linkedit_vmsize_normalized": 12,
+        "universal_headers_normalized": 0,
+        "failures": []
+      },
+      "rebuild": {
+        "signatures_removed": 6,
+        "files_removed": [
+          "Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/_CodeSignature/"
+        ],
+        "linkedit_vmsize_normalized": 9,
+        "universal_headers_normalized": 0,
+        "failures": []
+      }
+    },
+    "verdict": "different",
+    "causes": [
+      {
+        "id": "toolchain",
+        "text": "Different toolchain or build machine",
+        "evidence": {
+          "BuildMachineOSBuild": [
+            "26A434",
+            "26B131"
+          ],
+          "DTPlatformBuild": [
+            "26A425",
+            "26B118"
+          ],
+          "DTPlatformVersion": [
+            "27.0",
+            "27.2"
+          ],
+          "DTSDKBuild": [
+            "26A425",
+            "26B118"
+          ],
+          "DTSDKName": [
+            "macosx27.0",
+            "macosx27.2"
+          ],
+          "DTXcode": [
+            "2710",
+            "2720"
+          ],
+          "DTXcodeBuild": [
+            "27A9275",
+            "27B52"
+          ]
+        }
+      },
+      {
+        "id": "code",
+        "text": "1 Mach-O files differ in content (0 of them also embed different paths)",
+        "evidence": {
+          "Contents/MacOS/Maccy": [
+            "__DATA,__data",
+            "__DATA,__objc_classrefs",
+            "__DATA,__objc_const",
+            "__DATA,__objc_data",
+            "__DATA,__objc_protorefs",
+            "__DATA,__objc_selrefs",
+            "__DATA,__s_async_hook",
+            "__DATA_CONST,__const",
+            "__DATA_CONST,__got",
+            "__DATA_CONST,__objc_classlist",
+            "__DATA_CONST,__objc_protolist",
+            "__LINKEDIT:data_in_code"
+          ]
+        }
+      },
+      {
+        "id": "assets",
+        "text": "Asset catalogs differ in their renditions",
+        "evidence": {
+          "Contents/Resources/Assets.car": {
+            "header": {
+              "AssetStorageVersion": [
+                "Xcode 27.1 (27A9275) via AssetCatalogAgent-AssetRuntime",
+                "Xcode 27.2 (27B52) via AssetCatalogAgent-AssetRuntime"
+              ],
+              "Authoring Tool": [
+                "@(#)PROGRAM:CoreThemeDefinition  PROJECT:CoreThemeDefinition-664 [LAR] [IIO-2851][LAR] AppleJPEG[1][32]  CMPhoto[1][218]...",
+                "@(#)PROGRAM:CoreThemeDefinition  PROJECT:CoreThemeDefinition-664 [LAR] [IIO-2851.1.8][LAR] AppleJPEG[1][32]  CMPhoto[1][..."
+              ],
+              "CoreUIVersion": [
+                1010,
+                1011
+              ],
+              "MainVersion": [
+                "@(#)PROGRAM:CoreUI  PROJECT:CoreUI-1010 [LAR]",
+                "@(#)PROGRAM:CoreUI  PROJECT:CoreUI-1011.4 [LAR]"
+              ],
+              "Timestamp": [
+                1793027859,
+                1796147748
+              ]
+            },
+            "assets": [
+              55,
+              55
+            ],
+            "renditions": "5 renditions differ after masking generated names",
+            "changed": [
+              {
+                "name": "AppIcon128x128_NSAppearanceNameSystem_<generated>.png",
+                "fields": [
+                  "SizeOnDisk"
+                ]
+              },
+              {
+                "name": "AppIcon256x256_NSAppearanceNameSystem_<generated>.png",
+                "fields": [
+                  "SizeOnDisk"
+                ]
+              },
+              {
+                "name": "AppIcon512x512_NSAppearanceNameSystem_<generated>.png",
+                "fields": [
+                  "SizeOnDisk"
+                ]
+              },
+              {
+                "name": "AppIcon1024x1024_NSAppearanceNameSystem_<generated>.png",
+                "fields": [
+                  "SizeOnDisk"
+                ]
+              },
+              {
+                "name": "ZZZZPackedAsset-2.0.0-gamut0",
+                "fields": [
+                  "SHA1Digest",
+                  "SizeOnDisk"
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "icons",
+        "text": "Icon images differ in their pixels (rendered at build time)",
+        "evidence": {
+          "Contents/Resources/AppIcon.icns": [
+            "ic07: 1116 of 16384 pixels, largest difference 21 of 255",
+            "ic11: 40 of 1024 pixels, largest difference 2 of 255",
+            "ic13: 7491 of 65536 pixels, largest difference 13 of 255"
+          ]
+        }
+      },
+      {
+        "id": "resources",
+        "text": "1 other files differ",
+        "evidence": [
+          "Contents/Resources/Metadata.appintents/extract.actionsdata"
+        ]
+      }
+    ],
+    "signed_pages": {
+      "release": {
+        "slices": 12,
+        "header_pages": 14,
+        "header_pages_matching": 0,
+        "other_pages": 1069,
+        "other_pages_matching": 312,
+        "files": 6,
+        "per_slice": [
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 20,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 19,
+            "other_pages_matching": 19,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 82,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 81,
+            "other_pages_matching": 81,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 28,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 27,
+            "other_pages_matching": 27,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 112,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 110,
+            "other_pages_matching": 110,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 9,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 8,
+            "other_pages_matching": 8,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 33,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 32,
+            "other_pages_matching": 32,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 5,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 4,
+            "other_pages_matching": 4,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 12,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 11,
+            "other_pages_matching": 11,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 6,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 5,
+            "other_pages_matching": 5,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 16,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 15,
+            "other_pages_matching": 15,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 150,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 149,
+            "other_pages_matching": 0,
+            "first_mismatch": 1,
+            "path": "Contents/MacOS/Maccy",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 610,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 608,
+            "other_pages_matching": 0,
+            "first_mismatch": 2,
+            "path": "Contents/MacOS/Maccy",
+            "arch": "x86_64"
+          }
+        ]
+      },
+      "rebuild": {
+        "slices": 12,
+        "header_pages": 14,
+        "header_pages_matching": 0,
+        "other_pages": 1071,
+        "other_pages_matching": 312,
+        "files": 6,
+        "per_slice": [
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 20,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 19,
+            "other_pages_matching": 19,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 82,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 81,
+            "other_pages_matching": 81,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 28,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 27,
+            "other_pages_matching": 27,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 112,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 110,
+            "other_pages_matching": 110,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 9,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 8,
+            "other_pages_matching": 8,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 33,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 32,
+            "other_pages_matching": 32,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 5,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 4,
+            "other_pages_matching": 4,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 12,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 11,
+            "other_pages_matching": 11,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 6,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 5,
+            "other_pages_matching": 5,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 16,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 15,
+            "other_pages_matching": 15,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 151,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 150,
+            "other_pages_matching": 0,
+            "first_mismatch": 1,
+            "path": "Contents/MacOS/Maccy",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 611,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 609,
+            "other_pages_matching": 0,
+            "first_mismatch": 2,
+            "path": "Contents/MacOS/Maccy",
+            "arch": "x86_64"
+          }
+        ]
+      }
+    },
+    "summary": {
+      "files": 391,
+      "identical": 382,
+      "different": 9,
+      "only_a": 0,
+      "only_b": 0,
+      "macho_files": 6,
+      "macho_different": 1,
+      "by_category": {
+        "code": 1,
+        "metadata": 5,
+        "resource": 3
+      }
+    },
+    "components": [
+      {
+        "component": "(app)",
+        "files": 276,
+        "different": 6,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework",
+        "files": 48,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "files": 3,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "files": 2,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "files": 2,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Resources/Defaults_Defaults.bundle",
+        "files": 2,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Resources/KeyboardShortcuts_KeyboardShortcuts.bundle",
+        "files": 18,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      },
+      {
+        "component": "Contents/Resources/Settings_Settings.bundle",
+        "files": 40,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "equivalent"
+      }
+    ],
+    "files": [
+      {
+        "kind": "info-plist",
+        "category": "metadata",
+        "details": {
+          "toolchain_keys": {
+            "BuildMachineOSBuild": [
+              "26A434",
+              "26B131"
+            ],
+            "DTPlatformBuild": [
+              "26A425",
+              "26B118"
+            ],
+            "DTPlatformVersion": [
+              "27.0",
+              "27.2"
+            ],
+            "DTSDKBuild": [
+              "26A425",
+              "26B118"
+            ],
+            "DTSDKName": [
+              "macosx27.0",
+              "macosx27.2"
+            ],
+            "DTXcode": [
+              "2710",
+              "2720"
+            ],
+            "DTXcodeBuild": [
+              "27A9275",
+              "27B52"
+            ]
+          },
+          "other_keys": {}
+        },
+        "path": "Contents/Info.plist"
+      },
+      {
+        "kind": "mach-o",
+        "category": "code",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                2496664,
+                2501080
+              ],
+              "uuid": [
+                "7391E876-A696-31A7-8AE5-B075294E22E1",
+                "6366EC2B-4E18-3614-8E38-902173DEC03E"
+              ],
+              "build_version": [
+                {
+                  "platform": "macOS",
+                  "minos": "14.0",
+                  "sdk": "27.0",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27037.1"
+                    }
+                  ]
+                },
+                {
+                  "platform": "macOS",
+                  "minos": "14.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27106.1"
+                    }
+                  ]
+                }
+              ],
+              "load_commands": [
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__TEXT"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__DATA_CONST"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__DATA"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__LINKEDIT"
+                },
+                {
+                  "command": "LC_DYLD_CHAINED_FIXUPS"
+                },
+                {
+                  "command": "LC_DYLD_EXPORTS_TRIE"
+                },
+                {
+                  "command": "LC_SYMTAB"
+                },
+                {
+                  "command": "LC_DYSYMTAB"
+                },
+                {
+                  "command": "LC_UUID"
+                },
+                {
+                  "command": "LC_BUILD_VERSION"
+                },
+                {
+                  "command": "LC_MAIN"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_FUNCTION_STARTS"
+                },
+                {
+                  "command": "LC_DATA_IN_CODE"
+                }
+              ],
+              "regions_changed": 38,
+              "regions": [
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    59953,
+                    60217
+                  ],
+                  "moved": true,
+                  "differing_bytes": 13987
+                },
+                {
+                  "name": "__DATA,__objc_classrefs",
+                  "kind": "section",
+                  "size": [
+                    592,
+                    592
+                  ],
+                  "moved": true,
+                  "differing_bytes": 76
+                },
+                {
+                  "name": "__DATA,__objc_const",
+                  "kind": "section",
+                  "size": [
+                    27064,
+                    27064
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3680
+                },
+                {
+                  "name": "__DATA,__objc_data",
+                  "kind": "section",
+                  "size": [
+                    8976,
+                    8976
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1219
+                },
+                {
+                  "name": "__DATA,__objc_protorefs",
+                  "kind": "section",
+                  "size": [
+                    136,
+                    136
+                  ],
+                  "moved": true,
+                  "differing_bytes": 27
+                },
+                {
+                  "name": "__DATA,__objc_selrefs",
+                  "kind": "section",
+                  "size": [
+                    3000,
+                    3000
+                  ],
+                  "moved": true,
+                  "differing_bytes": 750
+                },
+                {
+                  "name": "__DATA,__s_async_hook",
+                  "kind": "section",
+                  "size": [
+                    416,
+                    416
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6
+                },
+                {
+                  "name": "__DATA_CONST,__const",
+                  "kind": "section",
+                  "size": [
+                    44440,
+                    44520
+                  ],
+                  "moved": true,
+                  "differing_bytes": 11053
+                },
+                {
+                  "name": "__DATA_CONST,__got",
+                  "kind": "section",
+                  "size": [
+                    19928,
+                    19944
+                  ],
+                  "moved": true,
+                  "differing_bytes": 601
+                },
+                {
+                  "name": "__DATA_CONST,__objc_classlist",
+                  "kind": "section",
+                  "size": [
+                    592,
+                    592
+                  ],
+                  "moved": true,
+                  "differing_bytes": 142
+                },
+                {
+                  "name": "__DATA_CONST,__objc_protolist",
+                  "kind": "section",
+                  "size": [
+                    224,
+                    224
+                  ],
+                  "moved": true,
+                  "differing_bytes": 49
+                },
+                {
+                  "name": "__LINKEDIT:data_in_code",
+                  "kind": "linkedit",
+                  "size": [
+                    840,
+                    840
+                  ],
+                  "moved": true,
+                  "differing_bytes": 210
+                },
+                {
+                  "name": "__LINKEDIT:dyld_chained_fixups",
+                  "kind": "linkedit",
+                  "size": [
+                    114464,
+                    114584
+                  ],
+                  "moved": true,
+                  "differing_bytes": 104308
+                },
+                {
+                  "name": "__LINKEDIT:dyld_exports_trie",
+                  "kind": "linkedit",
+                  "size": [
+                    53056,
+                    53056
+                  ],
+                  "moved": true,
+                  "differing_bytes": 11078
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    11608,
+                    11648
+                  ],
+                  "moved": true,
+                  "differing_bytes": 10130
+                },
+                {
+                  "name": "__LINKEDIT:indirect_symbols",
+                  "kind": "linkedit",
+                  "size": [
+                    14836,
+                    14852
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2907
+                },
+                {
+                  "name": "__LINKEDIT:string_table",
+                  "kind": "linkedit",
+                  "size": [
+                    105808,
+                    105920
+                  ],
+                  "moved": true,
+                  "differing_bytes": 87415
+                },
+                {
+                  "name": "__LINKEDIT:symbol_table",
+                  "kind": "linkedit",
+                  "size": [
+                    37456,
+                    37488
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2776
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    72266,
+                    72282
+                  ],
+                  "moved": true,
+                  "differing_bytes": 33146
+                },
+                {
+                  "name": "__TEXT,__constg_swiftt",
+                  "kind": "section",
+                  "size": [
+                    27904,
+                    27904
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2596
+                },
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    13676,
+                    13772
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6880
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    23280,
+                    23240
+                  ],
+                  "moved": true,
+                  "differing_bytes": 7455
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    7308,
+                    7320
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1578
+                },
+                {
+                  "name": "__TEXT,__swift5_assocty",
+                  "kind": "section",
+                  "size": [
+                    6328,
+                    6328
+                  ],
+                  "moved": true,
+                  "differing_bytes": 392
+                },
+                {
+                  "name": "__TEXT,__swift5_builtin",
+                  "kind": "section",
+                  "size": [
+                    660,
+                    660
+                  ],
+                  "moved": true,
+                  "differing_bytes": 16
+                },
+                {
+                  "name": "__TEXT,__swift5_capture",
+                  "kind": "section",
+                  "size": [
+                    11268,
+                    11296
+                  ],
+                  "moved": true,
+                  "differing_bytes": 5474
+                },
+                {
+                  "name": "__TEXT,__swift5_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2
+                },
+                {
+                  "name": "__TEXT,__swift5_fieldmd",
+                  "kind": "section",
+                  "size": [
+                    16896,
+                    16896
+                  ],
+                  "moved": true,
+                  "differing_bytes": 618
+                },
+                {
+                  "name": "__TEXT,__swift5_mpenum",
+                  "kind": "section",
+                  "size": [
+                    32,
+                    32
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4
+                },
+                {
+                  "name": "__TEXT,__swift5_proto",
+                  "kind": "section",
+                  "size": [
+                    1992,
+                    1992
+                  ],
+                  "moved": true,
+                  "differing_bytes": 762
+                },
+                {
+                  "name": "__TEXT,__swift5_protos",
+                  "kind": "section",
+                  "size": [
+                    92,
+                    92
+                  ],
+                  "moved": true,
+                  "differing_bytes": 33
+                },
+                {
+                  "name": "__TEXT,__swift5_typeref",
+                  "kind": "section",
+                  "size": [
+                    66521,
+                    66553
+                  ],
+                  "moved": true,
+                  "differing_bytes": 28551
+                },
+                {
+                  "name": "__TEXT,__swift5_types",
+                  "kind": "section",
+                  "size": [
+                    1156,
+                    1156
+                  ],
+                  "moved": true,
+                  "differing_bytes": 430
+                },
+                {
+                  "name": "__TEXT,__swift_as_cont",
+                  "kind": "section",
+                  "size": [
+                    592,
+                    592
+                  ],
+                  "moved": true,
+                  "differing_bytes": 300
+                },
+                {
+                  "name": "__TEXT,__swift_as_entry",
+                  "kind": "section",
+                  "size": [
+                    412,
+                    408
+                  ],
+                  "moved": true,
+                  "differing_bytes": 226
+                },
+                {
+                  "name": "__TEXT,__swift_as_ret",
+                  "kind": "section",
+                  "size": [
+                    264,
+                    264
+                  ],
+                  "moved": true,
+                  "differing_bytes": 132
+                },
+                {
+                  "name": "__TEXT,__text",
+                  "kind": "section",
+                  "size": [
+                    1660905,
+                    1665119
+                  ],
+                  "moved": false,
+                  "differing_bytes": 1582490
+                },
+                {
+                  "name": "__TEXT,__unwind_info",
+                  "kind": "section",
+                  "size": [
+                    21680,
+                    21640
+                  ],
+                  "moved": true,
+                  "differing_bytes": 12848
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                2449160,
+                2465904
+              ],
+              "uuid": [
+                "4762FAA7-540C-3493-B846-60073A5179B9",
+                "A350E3FD-421A-3EFC-BC62-A5FF8D5DC116"
+              ],
+              "build_version": [
+                {
+                  "platform": "macOS",
+                  "minos": "14.0",
+                  "sdk": "27.0",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27037.1"
+                    }
+                  ]
+                },
+                {
+                  "platform": "macOS",
+                  "minos": "14.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27106.1"
+                    }
+                  ]
+                }
+              ],
+              "load_commands": [
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__TEXT"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__DATA_CONST"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__DATA"
+                },
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__LINKEDIT"
+                },
+                {
+                  "command": "LC_DYLD_CHAINED_FIXUPS"
+                },
+                {
+                  "command": "LC_DYLD_EXPORTS_TRIE"
+                },
+                {
+                  "command": "LC_SYMTAB"
+                },
+                {
+                  "command": "LC_DYSYMTAB"
+                },
+                {
+                  "command": "LC_UUID"
+                },
+                {
+                  "command": "LC_BUILD_VERSION"
+                },
+                {
+                  "command": "LC_MAIN"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_FUNCTION_STARTS"
+                },
+                {
+                  "command": "LC_DATA_IN_CODE"
+                }
+              ],
+              "regions_changed": 39,
+              "regions": [
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    59953,
+                    60217
+                  ],
+                  "moved": true,
+                  "differing_bytes": 14683
+                },
+                {
+                  "name": "__DATA,__objc_classrefs",
+                  "kind": "section",
+                  "size": [
+                    592,
+                    592
+                  ],
+                  "moved": true,
+                  "differing_bytes": 76
+                },
+                {
+                  "name": "__DATA,__objc_const",
+                  "kind": "section",
+                  "size": [
+                    22504,
+                    22504
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2879
+                },
+                {
+                  "name": "__DATA,__objc_data",
+                  "kind": "section",
+                  "size": [
+                    4528,
+                    4528
+                  ],
+                  "moved": true,
+                  "differing_bytes": 330
+                },
+                {
+                  "name": "__DATA,__objc_protorefs",
+                  "kind": "section",
+                  "size": [
+                    144,
+                    144
+                  ],
+                  "moved": true,
+                  "differing_bytes": 31
+                },
+                {
+                  "name": "__DATA,__objc_selrefs",
+                  "kind": "section",
+                  "size": [
+                    4768,
+                    4768
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1192
+                },
+                {
+                  "name": "__DATA,__s_async_hook",
+                  "kind": "section",
+                  "size": [
+                    416,
+                    416
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6
+                },
+                {
+                  "name": "__DATA_CONST,__const",
+                  "kind": "section",
+                  "size": [
+                    57840,
+                    57920
+                  ],
+                  "moved": true,
+                  "differing_bytes": 14436
+                },
+                {
+                  "name": "__DATA_CONST,__got",
+                  "kind": "section",
+                  "size": [
+                    17120,
+                    17136
+                  ],
+                  "moved": true,
+                  "differing_bytes": 661
+                },
+                {
+                  "name": "__DATA_CONST,__objc_classlist",
+                  "kind": "section",
+                  "size": [
+                    592,
+                    592
+                  ],
+                  "moved": true,
+                  "differing_bytes": 160
+                },
+                {
+                  "name": "__DATA_CONST,__objc_protolist",
+                  "kind": "section",
+                  "size": [
+                    224,
+                    224
+                  ],
+                  "moved": true,
+                  "differing_bytes": 48
+                },
+                {
+                  "name": "__LINKEDIT:dyld_chained_fixups",
+                  "kind": "linkedit",
+                  "size": [
+                    114384,
+                    114504
+                  ],
+                  "moved": true,
+                  "differing_bytes": 103919
+                },
+                {
+                  "name": "__LINKEDIT:dyld_exports_trie",
+                  "kind": "linkedit",
+                  "size": [
+                    53008,
+                    53048
+                  ],
+                  "moved": true,
+                  "differing_bytes": 50551
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    11568,
+                    11608
+                  ],
+                  "moved": true,
+                  "differing_bytes": 10555
+                },
+                {
+                  "name": "__LINKEDIT:indirect_symbols",
+                  "kind": "linkedit",
+                  "size": [
+                    13436,
+                    13452
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2578
+                },
+                {
+                  "name": "__LINKEDIT:string_table",
+                  "kind": "linkedit",
+                  "size": [
+                    105784,
+                    105896
+                  ],
+                  "moved": true,
+                  "differing_bytes": 87385
+                },
+                {
+                  "name": "__LINKEDIT:symbol_table",
+                  "kind": "linkedit",
+                  "size": [
+                    37440,
+                    37472
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2778
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    72802,
+                    72818
+                  ],
+                  "moved": true,
+                  "differing_bytes": 35247
+                },
+                {
+                  "name": "__TEXT,__constg_swiftt",
+                  "kind": "section",
+                  "size": [
+                    27904,
+                    27904
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3110
+                },
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    13676,
+                    13772
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6880
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    24844,
+                    24916
+                  ],
+                  "moved": true,
+                  "differing_bytes": 17217
+                },
+                {
+                  "name": "__TEXT,__objc_methlist",
+                  "kind": "section",
+                  "size": [
+                    4748,
+                    4748
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1457
+                },
+                {
+                  "name": "__TEXT,__objc_stubs",
+                  "kind": "section",
+                  "size": [
+                    11328,
+                    11328
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1747
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    14628,
+                    14652
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3516
+                },
+                {
+                  "name": "__TEXT,__swift5_assocty",
+                  "kind": "section",
+                  "size": [
+                    6328,
+                    6328
+                  ],
+                  "moved": true,
+                  "differing_bytes": 392
+                },
+                {
+                  "name": "__TEXT,__swift5_builtin",
+                  "kind": "section",
+                  "size": [
+                    660,
+                    660
+                  ],
+                  "moved": true,
+                  "differing_bytes": 16
+                },
+                {
+                  "name": "__TEXT,__swift5_capture",
+                  "kind": "section",
+                  "size": [
+                    11268,
+                    11296
+                  ],
+                  "moved": true,
+                  "differing_bytes": 5507
+                },
+                {
+                  "name": "__TEXT,__swift5_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1
+                },
+                {
+                  "name": "__TEXT,__swift5_fieldmd",
+                  "kind": "section",
+                  "size": [
+                    16896,
+                    16896
+                  ],
+                  "moved": true,
+                  "differing_bytes": 618
+                },
+                {
+                  "name": "__TEXT,__swift5_mpenum",
+                  "kind": "section",
+                  "size": [
+                    32,
+                    32
+                  ],
+                  "moved": true,
+                  "differing_bytes": 5
+                },
+                {
+                  "name": "__TEXT,__swift5_proto",
+                  "kind": "section",
+                  "size": [
+                    1992,
+                    1992
+                  ],
+                  "moved": true,
+                  "differing_bytes": 750
+                },
+                {
+                  "name": "__TEXT,__swift5_protos",
+                  "kind": "section",
+                  "size": [
+                    92,
+                    92
+                  ],
+                  "moved": true,
+                  "differing_bytes": 33
+                },
+                {
+                  "name": "__TEXT,__swift5_typeref",
+                  "kind": "section",
+                  "size": [
+                    66521,
+                    66553
+                  ],
+                  "moved": true,
+                  "differing_bytes": 33094
+                },
+                {
+                  "name": "__TEXT,__swift5_types",
+                  "kind": "section",
+                  "size": [
+                    1156,
+                    1156
+                  ],
+                  "moved": true,
+                  "differing_bytes": 434
+                },
+                {
+                  "name": "__TEXT,__swift_as_cont",
+                  "kind": "section",
+                  "size": [
+                    592,
+                    592
+                  ],
+                  "moved": true,
+                  "differing_bytes": 297
+                },
+                {
+                  "name": "__TEXT,__swift_as_entry",
+                  "kind": "section",
+                  "size": [
+                    412,
+                    408
+                  ],
+                  "moved": true,
+                  "differing_bytes": 221
+                },
+                {
+                  "name": "__TEXT,__swift_as_ret",
+                  "kind": "section",
+                  "size": [
+                    264,
+                    264
+                  ],
+                  "moved": true,
+                  "differing_bytes": 132
+                },
+                {
+                  "name": "__TEXT,__text",
+                  "kind": "section",
+                  "size": [
+                    1575520,
+                    1579712
+                  ],
+                  "moved": false,
+                  "differing_bytes": 1445386
+                },
+                {
+                  "name": "__TEXT,__unwind_info",
+                  "kind": "section",
+                  "size": [
+                    24152,
+                    24256
+                  ],
+                  "moved": true,
+                  "differing_bytes": 16238
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            }
+          ],
+          "paths_differ": false
+        },
+        "path": "Contents/MacOS/Maccy"
+      },
+      {
+        "kind": "icon",
+        "category": "resource",
+        "details": {
+          "elements": [
+            [
+              "ic04",
+              "ic07",
+              "ic11",
+              "ic13"
+            ],
+            [
+              "ic04",
+              "ic07",
+              "ic11",
+              "ic13"
+            ]
+          ],
+          "same_pixels": false,
+          "images": [
+            {
+              "same_pixels": false,
+              "note": "not PNG data",
+              "element": "ic04"
+            },
+            {
+              "same_pixels": false,
+              "size": [
+                128,
+                128
+              ],
+              "pixels_different": 1116,
+              "pixels": 16384,
+              "largest_difference": 21,
+              "mean_difference": 1.05,
+              "element": "ic07"
+            },
+            {
+              "same_pixels": false,
+              "size": [
+                32,
+                32
+              ],
+              "pixels_different": 40,
+              "pixels": 1024,
+              "largest_difference": 2,
+              "mean_difference": 1.1,
+              "element": "ic11"
+            },
+            {
+              "same_pixels": false,
+              "size": [
+                256,
+                256
+              ],
+              "pixels_different": 7491,
+              "pixels": 65536,
+              "largest_difference": 13,
+              "mean_difference": 1.02,
+              "element": "ic13"
+            }
+          ],
+          "largest_difference": 21
+        },
+        "path": "Contents/Resources/AppIcon.icns"
+      },
+      {
+        "kind": "asset-catalog",
+        "category": "resource",
+        "details": {
+          "header": {
+            "AssetStorageVersion": [
+              "Xcode 27.1 (27A9275) via AssetCatalogAgent-AssetRuntime",
+              "Xcode 27.2 (27B52) via AssetCatalogAgent-AssetRuntime"
+            ],
+            "Authoring Tool": [
+              "@(#)PROGRAM:CoreThemeDefinition  PROJECT:CoreThemeDefinition-664 [LAR] [IIO-2851][LAR] AppleJPEG[1][32]  CMPhoto[1][218]...",
+              "@(#)PROGRAM:CoreThemeDefinition  PROJECT:CoreThemeDefinition-664 [LAR] [IIO-2851.1.8][LAR] AppleJPEG[1][32]  CMPhoto[1][..."
+            ],
+            "CoreUIVersion": [
+              1010,
+              1011
+            ],
+            "MainVersion": [
+              "@(#)PROGRAM:CoreUI  PROJECT:CoreUI-1010 [LAR]",
+              "@(#)PROGRAM:CoreUI  PROJECT:CoreUI-1011.4 [LAR]"
+            ],
+            "Timestamp": [
+              1793027859,
+              1796147748
+            ]
+          },
+          "assets": [
+            55,
+            55
+          ],
+          "renditions": "5 renditions differ after masking generated names",
+          "changed": [
+            {
+              "name": "AppIcon128x128_NSAppearanceNameSystem_<generated>.png",
+              "fields": [
+                "SizeOnDisk"
+              ]
+            },
+            {
+              "name": "AppIcon256x256_NSAppearanceNameSystem_<generated>.png",
+              "fields": [
+                "SizeOnDisk"
+              ]
+            },
+            {
+              "name": "AppIcon512x512_NSAppearanceNameSystem_<generated>.png",
+              "fields": [
+                "SizeOnDisk"
+              ]
+            },
+            {
+              "name": "AppIcon1024x1024_NSAppearanceNameSystem_<generated>.png",
+              "fields": [
+                "SizeOnDisk"
+              ]
+            },
+            {
+              "name": "ZZZZPackedAsset-2.0.0-gamut0",
+              "fields": [
+                "SHA1Digest",
+                "SizeOnDisk"
+              ]
+            }
+          ]
+        },
+        "path": "Contents/Resources/Assets.car"
+      },
+      {
+        "kind": "info-plist",
+        "category": "metadata",
+        "details": {
+          "toolchain_keys": {
+            "BuildMachineOSBuild": [
+              "26A434",
+              "26B131"
+            ],
+            "DTPlatformBuild": [
+              "26A425",
+              "26B118"
+            ],
+            "DTPlatformVersion": [
+              "27.0",
+              "27.2"
+            ],
+            "DTSDKBuild": [
+              "26A425",
+              "26B118"
+            ],
+            "DTSDKName": [
+              "macosx27.0",
+              "macosx27.2"
+            ],
+            "DTXcode": [
+              "2710",
+              "2720"
+            ],
+            "DTXcodeBuild": [
+              "27A9275",
+              "27B52"
+            ]
+          },
+          "other_keys": {}
+        },
+        "path": "Contents/Resources/Defaults_Defaults.bundle/Contents/Info.plist"
+      },
+      {
+        "kind": "info-plist",
+        "category": "metadata",
+        "details": {
+          "toolchain_keys": {
+            "BuildMachineOSBuild": [
+              "26A434",
+              "26B131"
+            ],
+            "DTPlatformBuild": [
+              "26A425",
+              "26B118"
+            ],
+            "DTPlatformVersion": [
+              "27.0",
+              "27.2"
+            ],
+            "DTSDKBuild": [
+              "26A425",
+              "26B118"
+            ],
+            "DTSDKName": [
+              "macosx27.0",
+              "macosx27.2"
+            ],
+            "DTXcode": [
+              "2710",
+              "2720"
+            ],
+            "DTXcodeBuild": [
+              "27A9275",
+              "27B52"
+            ]
+          },
+          "other_keys": {}
+        },
+        "path": "Contents/Resources/KeyboardShortcuts_KeyboardShortcuts.bundle/Contents/Info.plist"
+      },
+      {
+        "kind": "file",
+        "category": "resource",
+        "details": {
+          "size": [
+            9173,
+            9171
+          ],
+          "differing_bytes": 77,
+          "note": "same JSON once the order of list elements and toolchain strings is ignored"
+        },
+        "path": "Contents/Resources/Metadata.appintents/extract.actionsdata"
+      },
+      {
+        "kind": "file",
+        "category": "metadata",
+        "details": {
+          "note": "differs only in toolchain version strings"
+        },
+        "path": "Contents/Resources/Metadata.appintents/version.json"
+      },
+      {
+        "kind": "info-plist",
+        "category": "metadata",
+        "details": {
+          "toolchain_keys": {
+            "BuildMachineOSBuild": [
+              "26A434",
+              "26B131"
+            ],
+            "DTPlatformBuild": [
+              "26A425",
+              "26B118"
+            ],
+            "DTPlatformVersion": [
+              "27.0",
+              "27.2"
+            ],
+            "DTSDKBuild": [
+              "26A425",
+              "26B118"
+            ],
+            "DTSDKName": [
+              "macosx27.0",
+              "macosx27.2"
+            ],
+            "DTXcode": [
+              "2710",
+              "2720"
+            ],
+            "DTXcodeBuild": [
+              "27A9275",
+              "27B52"
+            ]
+          },
+          "other_keys": {}
+        },
+        "path": "Contents/Resources/Settings_Settings.bundle/Contents/Info.plist"
+      }
+    ],
+    "only_a": [],
+    "only_b": []
+  },
+  "verdict": "different"
+}

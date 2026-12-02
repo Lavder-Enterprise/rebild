@@ -1,0 +1,1295 @@
+{
+  "tool": "rebild",
+  "command": "changes",
+  "old": {
+    "name": "Jan.app",
+    "bundle_id": "jan.ai.app",
+    "version": "0.8.7",
+    "build": "0.8.7",
+    "minimum_os": "10.13",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "toolchain": {},
+    "signature": {
+      "signed": true,
+      "team": "F8AH6NHVY5",
+      "authority": "Developer ID Application: JAN AI PTE. LTD. (F8AH6NHVY5)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/MacOS/Jan-Desktop": {
+        "com.apple.security.cs.allow-jit": true
+      },
+      "Contents/MacOS/bun": {
+        "com.apple.security.cs.allow-jit": true
+      },
+      "Contents/MacOS/uv": {
+        "com.apple.security.cs.allow-jit": true
+      }
+    },
+    "usage_descriptions": {
+      "NSLocalNetworkUsageDescription": "Jan connects to model servers on your local network."
+    },
+    "url_schemes": [
+      "jan"
+    ],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [],
+      "background_only": false
+    },
+    "components": [
+      {
+        "path": "Contents/Resources/resources/bin/mlx-swift_Cmlx.bundle",
+        "kind": "bundle",
+        "identifier": "mlx-swift.Cmlx.resources",
+        "version": null
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AVFAudio",
+        "AVFoundation",
+        "Accelerate",
+        "AppKit",
+        "ApplicationServices",
+        "Carbon",
+        "CloudKit",
+        "ColorSync",
+        "CoreData",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreImage",
+        "CoreMedia",
+        "CoreServices",
+        "CoreText",
+        "CoreVideo",
+        "CryptoKit",
+        "Foundation",
+        "IOKit",
+        "JavaScriptCore",
+        "Metal",
+        "MetalKit",
+        "Network",
+        "OSAKit",
+        "QuartzCore",
+        "Security",
+        "SystemConfiguration",
+        "WebKit"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libbz2.1.0.dylib",
+        "libc++.1.dylib",
+        "libiconv.2.dylib",
+        "libicucore.A.dylib",
+        "libobjc.A.dylib",
+        "libresolv.9.dylib",
+        "swift/libswiftAVFoundation.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreMIDI.dylib",
+        "swift/libswiftCoreMedia.dylib",
+        "swift/libswiftDarwin.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftRegexBuilder.dylib",
+        "swift/libswiftSynchronization.dylib",
+        "swift/libswiftSystem.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswift_Concurrency.dylib",
+        "swift/libswift_StringProcessing.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "libggml-base.0.dylib",
+        "libggml.0.dylib",
+        "libswiftCompatibilitySpan.dylib"
+      ]
+    },
+    "hosts": {
+      "ai-gateway.vercel.sh": 1,
+      "ai-sdk.dev": 1,
+      "ai.google.dev": 1,
+      "aihubmix.com": 1,
+      "aiplatform.googleapis.com": 1,
+      "aistudio.google.com": 1,
+      "aka.ms": 1,
+      "api.anthropic.com": 1,
+      "api.atlascloud.ai": 1,
+      "api.cohere.ai": 1,
+      "api.cohere.com": 1,
+      "api.deepseek.com": 1,
+      "api.exa.ai": 1,
+      "api.fireworks.ai": 1,
+      "api.github.com": 2,
+      "api.groq.com": 1,
+      "api.mimo.com": 1,
+      "api.minimax.io": 1,
+      "api.mistral.ai": 1,
+      "api.moonshot.ai": 1,
+      "api.moonshot.cn": 1,
+      "api.openai.com": 1,
+      "api.osv.dev": 1,
+      "api.studio.nebius.ai": 1,
+      "api.tavily.com": 1,
+      "api.together.xyz": 1,
+      "api.x.ai": 1,
+      "api.you.com": 1,
+      "api.z.ai": 1,
+      "app.posthog.com": 1,
+      "apps-nightly.jan.ai": 1,
+      "apps.jan.ai": 1,
+      "arxiv.org": 1,
+      "asset.localhost": 1,
+      "auth.docker.io": 1,
+      "build.nvidia.com": 1,
+      "bun.com": 1,
+      "bun.report": 1,
+      "bun.sh": 1,
+      "cdn.jsdelivr.net": 1,
+      "certs.apple.com": 17,
+      "chevrotain.io": 1,
+      "chromewebstore.google.com": 1,
+      "console.anthropic.com": 1,
+      "console.groq.com": 1,
+      "console.mistral.ai": 1,
+      "console.x.ai": 1,
+      "crl.certigna.fr": 2,
+      "crl.d-trust.net": 2,
+      "crl.dhimyotis.com": 2,
+      "dashscope-intl.aliyuncs.com": 1,
+      "dashscope.aliyuncs.com": 1,
+      "debug.bun.sh": 1,
+      "developer.android.com": 1,
+      "developer.apple.com": 2,
+      "developer.mozilla.org": 1,
+      "developer.nvidia.com": 1,
+      "discord.com": 1,
+      "discord.gg": 1,
+      "docs.anthropic.com": 1,
+      "docs.cloud.google.com": 1,
+      "docs.mistral.ai": 1,
+      "docs.oasis-open.org": 1,
+      "docs.oracle.com": 1,
+      "docs.python.org": 1,
+      "docs.rs": 2,
+      "docs.x.ai": 1,
+      "docs.z.ai": 1,
+      "download.pytorch.org": 1,
+      "downloads.python.org": 1,
+      "en.wikipedia.org": 2,
+      "engelschall.com": 1,
+      "eu-assets.i.posthog.com": 1,
+      "eu.i.posthog.com": 1,
+      "example.com": 1,
+      "fb.me": 1,
+      "feross.org": 1,
+      "fishshell.com": 1,
+      "fonts.gstatic.com": 1,
+      "generativelanguage.googleapis.com": 1,
+      "ggml.ai": 1,
+      "gist.github.com": 1,
+      "github.com": 9,
+      "google.aip.dev": 1,
+      "html.spec.whatwg.org": 1,
+      "huggingface.co": 3,
+      "iamcredentials.googleapis.com": 1,
+      "instagram.com": 1,
+      "integrate.api.nvidia.com": 1,
+      "ipc.localhost": 1,
+      "jan.ai": 1,
+      "jquery.org": 1,
+      "langium.org": 1,
+      "login.microsoftonline.com": 1,
+      "mcp.exa.ai": 1,
+      "mcp.so": 1,
+      "menlo.ai": 1,
+      "ml-explore.github.io": 1,
+      "models.github.ai": 1,
+      "no.url.provided.localfileuritransport": 1,
+      "nodejs.org": 1,
+      "npm.pkg.github.com": 1,
+      "npmjs.org": 1,
+      "oai.azure.com": 1,
+      "oauth2.googleapis.com": 1,
+      "ollama.com": 1,
+      "open.bigmodel.cn": 1,
+      "opencode.ai": 1,
+      "openrouter.ai": 1,
+      "org.ngc.nvidia.com": 1,
+      "osv.dev": 1,
+      "packaging.python.org": 1,
+      "peps.python.org": 1,
+      "platform.minimax.io": 1,
+      "platform.openai.com": 1,
+      "portal.sso": 1,
+      "posthog.com": 1,
+      "proxy.example.com": 1,
+      "proxy.exemple.com": 1,
+      "pyodide.org": 1,
+      "pypi.org": 1,
+      "qianfan.baidubce.com": 1,
+      "radix-ui.com": 1,
+      "raw.githubusercontent.com": 2,
+      "react.dev": 2,
+      "reactjs.org": 1,
+      "redux.js.org": 1,
+      "refspecs.linuxfoundation.org": 1,
+      "registry-1.docker.io": 1,
+      "registry.npmjs.org": 1,
+      "releases.astral.shuv": 1,
+      "router.huggingface.co": 2,
+      "s3.amazonaws.com": 1,
+      "searx.example.com": 1,
+      "sentry.io": 1,
+      "soundcloud.com": 1,
+      "sourceware.org": 1,
+      "spdx.org": 1,
+      "spec.openapis.org": 1,
+      "stackoverflow.com": 1,
+      "static.docs.arm.com": 1,
+      "storage.azure.com": 1,
+      "swagger.io": 1,
+      "tailwindcss.com": 1,
+      "tanstack.com": 1,
+      "tldrlegal.com": 1,
+      "twitter.com": 1,
+      "ui.shadcn.com": 1,
+      "upload.pypi.org": 1,
+      "us.i.posthog.com": 1,
+      "us.posthog.com": 1,
+      "validator.swagger.io": 1,
+      "vercel.com": 1,
+      "vladimirgorej.com": 1,
+      "vulkan.lunarg.com": 1,
+      "www.accv.es": 2,
+      "www.bealto.com": 1,
+      "www.cert.fnmt.es": 2,
+      "www.css": 1,
+      "www.d-trust.net": 2,
+      "www.facebook.com": 1,
+      "www.firmaprofesional.com": 2,
+      "www.google.com": 1,
+      "www.googleapis.com": 1,
+      "www.hortcut": 1,
+      "www.ibm.com": 1,
+      "www.icon": 1,
+      "www.interpretation": 1,
+      "www.jan.ai": 1,
+      "www.johndcook.com": 1,
+      "www.language": 1,
+      "www.menlo.ai": 1,
+      "www.opencompute.org": 1,
+      "www.python.org": 1,
+      "www.recent": 1,
+      "www.rfc-editor.org": 2,
+      "www.studiofeixen.ch": 1,
+      "www.style": 1,
+      "www.tiktok.com": 1,
+      "www.wencodeuricomponent": 1,
+      "www.world": 1,
+      "www.years": 1,
+      "wwww.certigna.fr": 2,
+      "yandex.com": 1,
+      "ydc-index.io": 1,
+      "your-resource-name.openai.azure.com": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [
+        "MLX",
+        "ggml"
+      ],
+      "services": {
+        "ai-gateway.vercel.sh": {
+          "provider": "Vercel AI Gateway",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "aihubmix.com": {
+          "provider": "AIHubMix",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "aiplatform.googleapis.com": {
+          "provider": "Google Vertex AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.anthropic.com": {
+          "provider": "Anthropic",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.atlascloud.ai": {
+          "provider": "Atlas Cloud",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.cohere.ai": {
+          "provider": "Cohere",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.cohere.com": {
+          "provider": "Cohere",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.deepseek.com": {
+          "provider": "DeepSeek",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.fireworks.ai": {
+          "provider": "Fireworks AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.groq.com": {
+          "provider": "Groq",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.minimax.io": {
+          "provider": "MiniMax",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.mistral.ai": {
+          "provider": "Mistral",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.moonshot.ai": {
+          "provider": "Moonshot AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.moonshot.cn": {
+          "provider": "Moonshot AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.openai.com": {
+          "provider": "OpenAI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.studio.nebius.ai": {
+          "provider": "Nebius AI Studio",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.together.xyz": {
+          "provider": "Together",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.x.ai": {
+          "provider": "xAI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.z.ai": {
+          "provider": "Z.ai",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "bedrock-runtime": {
+          "provider": "Amazon Bedrock",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "dashscope-intl.aliyuncs.com": {
+          "provider": "Alibaba Cloud Model Studio",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "dashscope.aliyuncs.com": {
+          "provider": "Alibaba Cloud Model Studio",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "generativelanguage.googleapis.com": {
+          "provider": "Google Gemini",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "huggingface.co": {
+          "provider": "Hugging Face (models are downloaded from here)",
+          "files": [
+            "Contents/MacOS/Jan-Desktop",
+            "Contents/MacOS/uv",
+            "Contents/Resources/resources/bin/jan-llama-worker",
+            "Contents/Resources/resources/bin/mlx-server"
+          ]
+        },
+        "integrate.api.nvidia.com": {
+          "provider": "NVIDIA NIM",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "localhost:11434": {
+          "provider": "Ollama on this computer",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "models.github.ai": {
+          "provider": "GitHub Models",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "open.bigmodel.cn": {
+          "provider": "Zhipu AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "openai.azure.com": {
+          "provider": "Azure OpenAI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "openrouter.ai": {
+          "provider": "OpenRouter",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "qianfan.baidubce.com": {
+          "provider": "Baidu Qianfan",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "router.huggingface.co": {
+          "provider": "Hugging Face Inference",
+          "files": [
+            "Contents/MacOS/Jan-Desktop",
+            "Contents/Resources/resources/bin/mlx-server"
+          ]
+        }
+      }
+    },
+    "files": {
+      "count": 27,
+      "bytes": 274708676,
+      "not_scanned_for_strings": 0
+    },
+    "input": {
+      "path": "jan-0.8.7/Jan_0.8.7_universal.dmg",
+      "container": "dmg",
+      "dmg_signature": {
+        "signed": true,
+        "authority": [
+          "Developer ID Application: JAN AI PTE. LTD. (F8AH6NHVY5)",
+          "Developer ID Certification Authority",
+          "Apple Root CA"
+        ],
+        "team": "F8AH6NHVY5",
+        "identifier": "Jan_0.8.7_universal",
+        "timestamp": "19 Oct 2026 at 16:55:47",
+        "flags": "none"
+      },
+      "dmg_items": [
+        ".VolumeIcon.icns",
+        "Applications@ -> /Applications",
+        "Jan.app/"
+      ],
+      "sha256": "bda3da88f0c799e4bbe08b95d039937e6f0d504d62b1bb79423b34aaae3aa1da"
+    }
+  },
+  "new": {
+    "name": "Jan.app",
+    "bundle_id": "jan.ai.app",
+    "version": "0.8.8",
+    "build": "0.8.8",
+    "minimum_os": "10.13",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "toolchain": {},
+    "signature": {
+      "signed": true,
+      "team": "F8AH6NHVY5",
+      "authority": "Developer ID Application: JAN AI PTE. LTD. (F8AH6NHVY5)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/MacOS/Jan-Desktop": {
+        "com.apple.security.cs.allow-jit": true
+      },
+      "Contents/MacOS/bun": {
+        "com.apple.security.cs.allow-jit": true
+      },
+      "Contents/MacOS/uv": {
+        "com.apple.security.cs.allow-jit": true
+      }
+    },
+    "usage_descriptions": {
+      "NSLocalNetworkUsageDescription": "Jan connects to model servers on your local network."
+    },
+    "url_schemes": [
+      "jan"
+    ],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [],
+      "background_only": false
+    },
+    "components": [
+      {
+        "path": "Contents/Resources/resources/bin/mlx-swift_Cmlx.bundle",
+        "kind": "bundle",
+        "identifier": "mlx-swift.Cmlx.resources",
+        "version": null
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AVFAudio",
+        "AVFoundation",
+        "Accelerate",
+        "AppKit",
+        "ApplicationServices",
+        "Carbon",
+        "CloudKit",
+        "ColorSync",
+        "CoreData",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreImage",
+        "CoreMedia",
+        "CoreServices",
+        "CoreText",
+        "CoreVideo",
+        "CryptoKit",
+        "Foundation",
+        "IOKit",
+        "JavaScriptCore",
+        "Metal",
+        "MetalKit",
+        "Network",
+        "OSAKit",
+        "QuartzCore",
+        "Security",
+        "SystemConfiguration",
+        "WebKit"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libbz2.1.0.dylib",
+        "libc++.1.dylib",
+        "libiconv.2.dylib",
+        "libicucore.A.dylib",
+        "libobjc.A.dylib",
+        "libresolv.9.dylib",
+        "swift/libswiftAVFoundation.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreMIDI.dylib",
+        "swift/libswiftCoreMedia.dylib",
+        "swift/libswiftDarwin.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftRegexBuilder.dylib",
+        "swift/libswiftSynchronization.dylib",
+        "swift/libswiftSystem.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswift_Concurrency.dylib",
+        "swift/libswift_StringProcessing.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "libggml-base.0.dylib",
+        "libggml.0.dylib",
+        "libswiftCompatibilitySpan.dylib"
+      ]
+    },
+    "hosts": {
+      "ai-gateway.vercel.sh": 1,
+      "ai-sdk.dev": 1,
+      "ai.google.dev": 1,
+      "aihubmix.com": 1,
+      "aiplatform.googleapis.com": 1,
+      "aistudio.google.com": 1,
+      "api.anthropic.com": 1,
+      "api.atlascloud.ai": 1,
+      "api.cohere.ai": 1,
+      "api.cohere.com": 1,
+      "api.deepseek.com": 1,
+      "api.exa.ai": 1,
+      "api.fireworks.ai": 1,
+      "api.github.com": 2,
+      "api.groq.com": 1,
+      "api.mimo.com": 1,
+      "api.minimax.io": 1,
+      "api.mistral.ai": 1,
+      "api.moonshot.ai": 1,
+      "api.moonshot.cn": 1,
+      "api.openai.com": 1,
+      "api.osv.dev": 1,
+      "api.studio.nebius.ai": 1,
+      "api.tavily.com": 1,
+      "api.together.xyz": 1,
+      "api.x.ai": 1,
+      "api.you.com": 1,
+      "api.z.ai": 1,
+      "app.posthog.com": 1,
+      "apps-nightly.jan.ai": 1,
+      "apps.jan.ai": 1,
+      "arxiv.org": 1,
+      "asset.localhost": 1,
+      "auth.docker.io": 1,
+      "build.nvidia.com": 1,
+      "bun.com": 1,
+      "bun.report": 1,
+      "bun.sh": 1,
+      "cdn.jsdelivr.net": 1,
+      "certs.apple.com": 17,
+      "chevrotain.io": 1,
+      "chromewebstore.google.com": 1,
+      "console.anthropic.com": 1,
+      "console.groq.com": 1,
+      "console.mistral.ai": 1,
+      "console.x.ai": 1,
+      "crl.certigna.fr": 2,
+      "crl.d-trust.net": 2,
+      "crl.dhimyotis.com": 2,
+      "dashscope-intl.aliyuncs.com": 1,
+      "dashscope.aliyuncs.com": 1,
+      "debug.bun.sh": 1,
+      "developer.android.com": 1,
+      "developer.apple.com": 2,
+      "developer.nvidia.com": 1,
+      "discord.com": 1,
+      "discord.gg": 1,
+      "docs.anthropic.com": 1,
+      "docs.cloud.google.com": 1,
+      "docs.mistral.ai": 1,
+      "docs.oasis-open.org": 2,
+      "docs.oracle.com": 1,
+      "docs.python.org": 1,
+      "docs.rs": 2,
+      "docs.x.ai": 1,
+      "docs.z.ai": 1,
+      "download.pytorch.org": 1,
+      "downloads.python.org": 1,
+      "en.wikipedia.org": 2,
+      "engelschall.com": 1,
+      "eslint.org": 1,
+      "eu-assets.i.posthog.com": 1,
+      "eu.i.posthog.com": 1,
+      "example.com": 1,
+      "fb.me": 1,
+      "feross.org": 1,
+      "fishshell.com": 1,
+      "fonts.gstatic.com": 1,
+      "generativelanguage.googleapis.com": 1,
+      "ggml.ai": 1,
+      "gist.github.com": 1,
+      "github.com": 9,
+      "google.aip.dev": 1,
+      "html.spec.whatwg.org": 1,
+      "huggingface.co": 3,
+      "iamcredentials.googleapis.com": 1,
+      "instagram.com": 1,
+      "integrate.api.nvidia.com": 1,
+      "ipc.localhost": 1,
+      "jan.ai": 1,
+      "jquery.org": 1,
+      "langium.org": 1,
+      "login.microsoftonline.com": 1,
+      "mathiasbynens.github.io": 1,
+      "mcp.exa.ai": 1,
+      "mcp.so": 1,
+      "menlo.ai": 1,
+      "ml-explore.github.io": 1,
+      "models.github.ai": 1,
+      "nextjs.org": 1,
+      "no.url.provided.localfileuritransport": 1,
+      "nodejs.org": 1,
+      "npm.jsr.io": 1,
+      "npm.pkg.github.com": 1,
+      "npmjs.org": 1,
+      "oai.azure.com": 1,
+      "oauth2.googleapis.com": 1,
+      "ollama.com": 1,
+      "open.bigmodel.cn": 1,
+      "opencode.ai": 1,
+      "openrouter.ai": 1,
+      "org.ngc.nvidia.com": 1,
+      "osv.dev": 1,
+      "oxc.rs": 1,
+      "packaging.python.org": 1,
+      "peps.python.org": 1,
+      "platform.minimax.io": 1,
+      "platform.openai.com": 1,
+      "portal.sso": 1,
+      "posthog.com": 1,
+      "proxy.example.com": 1,
+      "proxy.exemple.com": 1,
+      "pyodide.org": 1,
+      "pypi.org": 1,
+      "qianfan.baidubce.com": 1,
+      "radix-ui.com": 1,
+      "raw.githubusercontent.com": 2,
+      "react.dev": 2,
+      "reactjs.org": 2,
+      "redux.js.org": 1,
+      "refspecs.linuxfoundation.org": 1,
+      "registry-1.docker.io": 1,
+      "registry.npmjs.org": 1,
+      "registry.yarnpkg.com": 1,
+      "releases.astral.shuv": 1,
+      "router.huggingface.co": 2,
+      "s3.amazonaws.com": 1,
+      "searx.example.com": 1,
+      "sentry.io": 1,
+      "soundcloud.com": 1,
+      "sourceware.org": 1,
+      "spdx.org": 1,
+      "spec.openapis.org": 1,
+      "stackoverflow.com": 1,
+      "static.docs.arm.com": 1,
+      "storage.azure.com": 1,
+      "swagger.io": 1,
+      "tailwindcss.com": 1,
+      "tanstack.com": 1,
+      "tldrlegal.com": 1,
+      "twitter.com": 1,
+      "ui.shadcn.com": 1,
+      "upload.pypi.org": 1,
+      "us.i.posthog.com": 1,
+      "us.posthog.com": 1,
+      "validator.swagger.io": 1,
+      "variants-schema.wheelnext.dev": 1,
+      "vercel.com": 1,
+      "vladimirgorej.com": 1,
+      "vulkan.lunarg.com": 1,
+      "www.accv.es": 2,
+      "www.bealto.com": 1,
+      "www.cert.fnmt.es": 2,
+      "www.css": 1,
+      "www.d-trust.net": 2,
+      "www.facebook.com": 1,
+      "www.firmaprofesional.com": 2,
+      "www.google.com": 1,
+      "www.googleapis.com": 1,
+      "www.hortcut": 1,
+      "www.ibm.com": 1,
+      "www.icon": 1,
+      "www.interpretation": 1,
+      "www.jan.ai": 1,
+      "www.johndcook.com": 1,
+      "www.language": 1,
+      "www.menlo.ai": 1,
+      "www.opencompute.org": 1,
+      "www.python.org": 1,
+      "www.recent": 1,
+      "www.rfc-editor.org": 2,
+      "www.studiofeixen.ch": 1,
+      "www.style": 1,
+      "www.tiktok.com": 1,
+      "www.wencodeuricomponent": 1,
+      "www.world": 1,
+      "www.years": 1,
+      "wwww.certigna.fr": 2,
+      "yandex.com": 1,
+      "ydc-index.io": 1,
+      "your-resource-name.openai.azure.com": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [
+        "MLX",
+        "ggml"
+      ],
+      "services": {
+        "ai-gateway.vercel.sh": {
+          "provider": "Vercel AI Gateway",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "aihubmix.com": {
+          "provider": "AIHubMix",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "aiplatform.googleapis.com": {
+          "provider": "Google Vertex AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.anthropic.com": {
+          "provider": "Anthropic",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.atlascloud.ai": {
+          "provider": "Atlas Cloud",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.cohere.ai": {
+          "provider": "Cohere",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.cohere.com": {
+          "provider": "Cohere",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.deepseek.com": {
+          "provider": "DeepSeek",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.fireworks.ai": {
+          "provider": "Fireworks AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.groq.com": {
+          "provider": "Groq",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.minimax.io": {
+          "provider": "MiniMax",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.mistral.ai": {
+          "provider": "Mistral",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.moonshot.ai": {
+          "provider": "Moonshot AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.moonshot.cn": {
+          "provider": "Moonshot AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.openai.com": {
+          "provider": "OpenAI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.studio.nebius.ai": {
+          "provider": "Nebius AI Studio",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.together.xyz": {
+          "provider": "Together",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.x.ai": {
+          "provider": "xAI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "api.z.ai": {
+          "provider": "Z.ai",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "bedrock-runtime": {
+          "provider": "Amazon Bedrock",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "dashscope-intl.aliyuncs.com": {
+          "provider": "Alibaba Cloud Model Studio",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "dashscope.aliyuncs.com": {
+          "provider": "Alibaba Cloud Model Studio",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "generativelanguage.googleapis.com": {
+          "provider": "Google Gemini",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "huggingface.co": {
+          "provider": "Hugging Face (models are downloaded from here)",
+          "files": [
+            "Contents/MacOS/Jan-Desktop",
+            "Contents/MacOS/uv",
+            "Contents/Resources/resources/bin/jan-llama-worker",
+            "Contents/Resources/resources/bin/mlx-server"
+          ]
+        },
+        "integrate.api.nvidia.com": {
+          "provider": "NVIDIA NIM",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "localhost:11434": {
+          "provider": "Ollama on this computer",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "models.github.ai": {
+          "provider": "GitHub Models",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "open.bigmodel.cn": {
+          "provider": "Zhipu AI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "openai.azure.com": {
+          "provider": "Azure OpenAI",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "openrouter.ai": {
+          "provider": "OpenRouter",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "qianfan.baidubce.com": {
+          "provider": "Baidu Qianfan",
+          "files": [
+            "Contents/MacOS/Jan-Desktop"
+          ]
+        },
+        "router.huggingface.co": {
+          "provider": "Hugging Face Inference",
+          "files": [
+            "Contents/MacOS/Jan-Desktop",
+            "Contents/Resources/resources/bin/mlx-server"
+          ]
+        }
+      }
+    },
+    "files": {
+      "count": 27,
+      "bytes": 296584404,
+      "not_scanned_for_strings": 0
+    },
+    "input": {
+      "path": "jan/Jan_0.8.8_universal.dmg",
+      "container": "dmg",
+      "dmg_signature": {
+        "signed": true,
+        "authority": [
+          "Developer ID Application: JAN AI PTE. LTD. (F8AH6NHVY5)",
+          "Developer ID Certification Authority",
+          "Apple Root CA"
+        ],
+        "team": "F8AH6NHVY5",
+        "identifier": "Jan_0.8.8_universal",
+        "timestamp": "27 Oct 2026 at 02:33:58",
+        "flags": "none"
+      },
+      "dmg_items": [
+        ".VolumeIcon.icns",
+        "Applications@ -> /Applications",
+        "Jan.app/"
+      ],
+      "sha256": "7467b2c06ab1d2e0812b36ca73aebcbe8377c2d89207edaba266a2a0e39f404b"
+    }
+  },
+  "notable": 9,
+  "unchanged_sections": [
+    "Who signs it",
+    "What it is allowed to do",
+    "What it installs to run in the background",
+    "AI components"
+  ],
+  "file_comparison": {
+    "summary": {
+      "files": 21,
+      "identical": 3,
+      "different": 16,
+      "only_a": 2,
+      "only_b": 2,
+      "macho_files": 16,
+      "macho_different": 14,
+      "by_category": {
+        "code": 14,
+        "generated": 1,
+        "info": 1
+      },
+      "macho_bytes": {
+        "slices_compared": 1,
+        "slices_of_another_size": 14,
+        "total": 20,
+        "uuid": 16,
+        "build-version": 0,
+        "build-path": 0,
+        "other": 4
+      },
+      "other_files_by_category": {
+        "generated": 1,
+        "info": 1
+      }
+    },
+    "components": [
+      {
+        "component": "(app)",
+        "files": 19,
+        "different": 16,
+        "only_a": 2,
+        "only_b": 2,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Resources/resources/bin/mlx-swift_Cmlx.bundle",
+        "files": 2,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      }
+    ],
+    "added": [
+      "Contents/Resources/resources/bin/libggml-base.0.27.0.dylib",
+      "Contents/Resources/resources/bin/libggml.0.27.0.dylib"
+    ],
+    "removed": [
+      "Contents/Resources/resources/bin/libggml-base.0.25.1.dylib",
+      "Contents/Resources/resources/bin/libggml.0.25.1.dylib"
+    ]
+  },
+  "items": [
+    {
+      "section": "network",
+      "kind": "added",
+      "what": "host: eslint.org",
+      "detail": "",
+      "notable": true
+    },
+    {
+      "section": "network",
+      "kind": "added",
+      "what": "host: mathiasbynens.github.io",
+      "detail": "",
+      "notable": true
+    },
+    {
+      "section": "network",
+      "kind": "added",
+      "what": "host: nextjs.org",
+      "detail": "",
+      "notable": true
+    },
+    {
+      "section": "network",
+      "kind": "added",
+      "what": "host: npm.jsr.io",
+      "detail": "",
+      "notable": true
+    },
+    {
+      "section": "network",
+      "kind": "added",
+      "what": "host: oxc.rs",
+      "detail": "",
+      "notable": true
+    },
+    {
+      "section": "network",
+      "kind": "added",
+      "what": "host: registry.yarnpkg.com",
+      "detail": "",
+      "notable": true
+    },
+    {
+      "section": "network",
+      "kind": "added",
+      "what": "host: variants-schema.wheelnext.dev",
+      "detail": "",
+      "notable": true
+    },
+    {
+      "section": "network",
+      "kind": "removed",
+      "what": "host: aka.ms",
+      "detail": "",
+      "notable": true
+    },
+    {
+      "section": "network",
+      "kind": "removed",
+      "what": "host: developer.mozilla.org",
+      "detail": "",
+      "notable": true
+    },
+    {
+      "section": "build",
+      "kind": "changed",
+      "what": "version",
+      "detail": "0.8.7 -> 0.8.8",
+      "notable": false
+    },
+    {
+      "section": "build",
+      "kind": "changed",
+      "what": "build number",
+      "detail": "0.8.7 -> 0.8.8",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "2 files added, 2 removed, 16 changed, 3 the same once signatures are removed",
+      "detail": "size 274708676 -> 296584404 bytes",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "added",
+      "what": "files added",
+      "detail": "Contents/Resources/resources/bin/libggml-base.0.27.0.dylib, Contents/Resources/resources/bin/libggml.0.27.0.dylib",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "removed",
+      "what": "files removed",
+      "detail": "Contents/Resources/resources/bin/libggml-base.0.25.1.dylib, Contents/Resources/resources/bin/libggml.0.25.1.dylib",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "(app)",
+      "detail": "16 of 19 files changed, 2 added, 2 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "same",
+      "what": "unchanged components",
+      "detail": "Contents/Resources/resources/bin/mlx-swift_Cmlx.bundle",
+      "notable": false
+    }
+  ]
+}

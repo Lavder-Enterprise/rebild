@@ -1,0 +1,256 @@
+{
+  "tool": "rebild",
+  "command": "verify",
+  "release": {
+    "name": "LuLu.app",
+    "bundle_id": "com.objective-see.lulu.app",
+    "version": "4.6.0",
+    "build": "4.6.0",
+    "minimum_os": "10.15",
+    "toolchain": {
+      "BuildMachineOSBuild": "26B131",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "25F70",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "26.5",
+      "DTSDKBuild": "25F70",
+      "DTSDKName": "macosx26.5",
+      "DTXcode": "2660",
+      "DTXcodeBuild": "17F113"
+    },
+    "notarization_ticket": true,
+    "signature": {
+      "signed": true,
+      "authority": [
+        "Developer ID Application: Objective-See, LLC (VBG97UB4TA)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "team": "VBG97UB4TA",
+      "identifier": "com.objective-see.lulu.app",
+      "timestamp": "27 Nov 2026 at 03:59:42",
+      "flags": "runtime"
+    },
+    "built": "2026-11-25T06:16:17Z",
+    "gatekeeper": {
+      "codesign_verify": "valid",
+      "spctl": "accepted, source=Notarized Developer ID",
+      "stapler": "ticket valid"
+    },
+    "executable": "Contents/MacOS/LuLu",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "cdhash": {
+      "x86_64": "90547ebba01609017922c2d59ae30be8f909532e",
+      "arm64": "fbdb2c2978729c566708295aeac7f5c8cd171c30"
+    },
+    "slices": [
+      {
+        "arch": "x86_64",
+        "uuid": "E0C02325-9AD2-3CC2-97EE-94C4BE6CF8C6",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "10.15",
+          "sdk": "26.5",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "1267.0"
+            }
+          ]
+        },
+        "signed": true
+      },
+      {
+        "arch": "arm64",
+        "uuid": "685F3D64-682F-3A12-B954-19766A18E0B1",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "11.0",
+          "sdk": "26.5",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "1267.0"
+            }
+          ]
+        },
+        "signed": true
+      }
+    ],
+    "leaked_paths": {
+      "count": 56,
+      "roots": [
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/"
+      ],
+      "examples": [
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/AboutWindowController.o",
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/AddRuleWindowController.o",
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/AlertWindowController.o",
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/AppDelegate.o",
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/Configure.o",
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/Extension.o",
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/ItemPathsWindowController.o",
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/NSApplicationKeyEvents.o",
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/OrderedDictionary.o",
+        "/Users/[user]/Objective-See/LuLu/build/DerivedData/Build/Intermediates.noindex/LuLu.build/Release/LuLu.build/Objects-normal/arm64/ParentsWindowController.o"
+      ]
+    },
+    "all_build_paths": [],
+    "nested_bundles": [
+      {
+        "path": "Contents/Library/SystemExtensions/com.objective-see.lulu.extension.systemextension",
+        "kind": "systemextension"
+      },
+      {
+        "path": "Contents/Resources/Netiquette.app",
+        "kind": "app"
+      }
+    ],
+    "macho_files": [
+      {
+        "path": "Contents/Library/SystemExtensions/com.objective-see.lulu.extension.systemextension/Contents/MacOS/com.objective-see.lulu.extension",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/MacOS/LuLu",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Resources/Netiquette.app/Contents/MacOS/Netiquette",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ],
+    "input": {
+      "path": "LuLu/LuLu_4.6.0.dmg",
+      "container": "dmg",
+      "sha256": "dae17df4829c0974376cba7d4340a6d69f0d54ab02e7f763cac81ba3f735c6f9",
+      "size": 6737625,
+      "dmg_signature": {
+        "signed": true,
+        "authority": [
+          "Developer ID Application: Objective-See, LLC (VBG97UB4TA)",
+          "Developer ID Certification Authority",
+          "Apple Root CA"
+        ],
+        "team": "VBG97UB4TA",
+        "identifier": "LuLu_4",
+        "timestamp": "27 Nov 2026 at 04:00:30",
+        "flags": "none"
+      },
+      "dmg_items": [
+        ".DS_Store",
+        ".VolumeIcon.icns",
+        ".background/",
+        "Applications@ -> /Applications",
+        "LuLu.app/"
+      ]
+    }
+  },
+  "local_toolchain": {
+    "Xcode": "27.2",
+    "DTXcodeBuild": "27B52",
+    "DTSDKBuild": "26B118",
+    "SDKVersion": "27.2",
+    "BuildMachineOSBuild": "26B131",
+    "macOS": "27.2.1",
+    "machine": "arm64"
+  },
+  "warnings": [
+    "DTXcodeBuild: release 17F113, this machine 27B52",
+    "DTSDKBuild: release 25F70, this machine 26B118",
+    "toolchain: `xcodebuild -version` gave 'Xcode 27.2\\nBuild version 27B52', the recipe expects 'Build version 17F113'"
+  ],
+  "attestation": null,
+  "build": {
+    "tool": "rebild",
+    "command": "build",
+    "source": "src/LuLu",
+    "source_commit": "88479660fe27086ff6572f859376c852d283dd25",
+    "scheme": "LuLu",
+    "configuration": null,
+    "workdir": "/private/tmp/rebild",
+    "source_root": "/tmp/rebild/src/",
+    "derived_root": "/private/tmp/rebild/DerivedData/",
+    "sign": "adhoc",
+    "recipe": "reports/2026-12-batch2/recipes/lulu.json",
+    "action": "archive",
+    "packages_pinned": true,
+    "packages_before": null,
+    "notes": [
+      "the entitlements need a provisioning profile, which only the developer has: built without the entitlements file (entitlements are stored in the signature, which is removed before comparing)"
+    ],
+    "toolchain_checks": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 17F113",
+        "got": "Xcode 27.2\nBuild version 27B52",
+        "ok": false
+      }
+    ],
+    "xcodebuild": [
+      "xcodebuild",
+      "archive",
+      "-workspace",
+      "/private/tmp/rebild/src/lulu.xcworkspace",
+      "-scheme",
+      "LuLu",
+      "-destination",
+      "generic/platform=macOS",
+      "-archivePath",
+      "/private/tmp/rebild/archive/LuLu.xcarchive",
+      "-derivedDataPath",
+      "/private/tmp/rebild/DerivedData",
+      "-onlyUsePackageVersionsFromResolvedFile",
+      "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+      "REBILD_HAS_=NO",
+      "REBILD_ID_NO=",
+      "REBILD_ID_YES=-",
+      "CODE_SIGN_STYLE=Manual",
+      "PROVISIONING_PROFILE_SPECIFIER=",
+      "PROVISIONING_PROFILE=",
+      "ARCHS=x86_64 arm64",
+      "ONLY_ACTIVE_ARCH=NO",
+      "CODE_SIGN_ENTITLEMENTS="
+    ],
+    "exit_code": 65,
+    "seconds": 7.8,
+    "log": "rebuild/xcodebuild.log",
+    "toolchain": {
+      "Xcode": "27.2",
+      "DTXcodeBuild": "27B52",
+      "DTSDKBuild": "26B118",
+      "SDKVersion": "27.2",
+      "BuildMachineOSBuild": "26B131",
+      "macOS": "27.2.1",
+      "machine": "arm64"
+    },
+    "packages": [],
+    "started": "2026-12-02T09:34:26+0100",
+    "error": "xcodebuild failed, see the log",
+    "log_tail": [
+      "/tmp/rebild/src/LuLu/LuLu.xcodeproj: error: The macOS deployment target 'MACOSX_DEPLOYMENT_TARGET' is set to 10.15, but the range of supported deployment target versions is 12.0 to 27.2.x. (in target 'LuLu' from project 'LuLu')",
+      "/tmp/rebild/src/LuLu/LuLu.xcodeproj: error: \"LuLu\" requires a provisioning profile. Enable development signing and select a provisioning profile in the Signing & Capabilities editor. (in target 'LuLu' from project 'LuLu')",
+      "/tmp/rebild/src/LuLu/LuLu.xcodeproj: error: The macOS deployment target 'MACOSX_DEPLOYMENT_TARGET' is set to 10.15, but the range of supported deployment target versions is 12.0 to 27.2.x. (in target 'Extension' from project 'LuLu')",
+      "/tmp/rebild/src/LuLu/LuLu.xcodeproj: error: \"Extension\" requires a provisioning profile. Enable development signing and select a provisioning profile in the Signing & Capabilities editor. (in target 'Extension' from project 'LuLu')",
+      "/tmp/rebild/src/LuLu/LuLu.xcodeproj: error: The macOS deployment target 'MACOSX_DEPLOYMENT_TARGET' is set to 10.15, but the range of supported deployment target versions is 12.0 to 27.2.x. (in target 'Extension' from project 'LuLu')",
+      "/tmp/rebild/src/LuLu/LuLu.xcodeproj: error: The macOS deployment target 'MACOSX_DEPLOYMENT_TARGET' is set to 10.15, but the range of supported deployment target versions is 12.0 to 27.2.x. (in target 'LuLu' from project 'LuLu')"
+    ]
+  },
+  "compare": null,
+  "verdict": "build-failed"
+}

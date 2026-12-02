@@ -1,0 +1,218 @@
+{
+  "tool": "rebild",
+  "command": "watch",
+  "generated": "2026-12-02T08:42:03Z",
+  "fetch": false,
+  "apps": [
+    {
+      "repo": "rxhanson/Rectangle",
+      "checked": "2026-12-02T08:41:56Z",
+      "error": null,
+      "latest": {
+        "tag": "v2.0.5",
+        "published": "2026-11-20T15:33:45Z",
+        "asset": "Rectangle2.0.5.zip",
+        "size": 5065903,
+        "sha256": "783ed9edc3ab1fc3627011a8c9ebb974074fab10fee2c3748d556b688e985a50",
+        "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.5/Rectangle2.0.5.zip"
+      },
+      "status": "new",
+      "name": "rectangle"
+    },
+    {
+      "repo": "consolelabs/hidden",
+      "checked": "2026-12-02T08:41:57Z",
+      "error": null,
+      "latest": {
+        "tag": "v1.13.4",
+        "published": "2026-11-23T03:55:24Z",
+        "asset": "Hidden-Bar-v1.13.4-macos.zip",
+        "size": 2757264,
+        "sha256": "3aeacbeacdcc52b6095da6084d1c7f7c4df2e0c6d09421ff3ebbc0b4717c7d09",
+        "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.4/Hidden-Bar-v1.13.4-macos.zip"
+      },
+      "status": "new",
+      "name": "hidden-bar"
+    },
+    {
+      "repo": "exelban/stats",
+      "checked": "2026-12-02T08:41:58Z",
+      "error": null,
+      "latest": {
+        "tag": "v3.1.2",
+        "published": "2026-11-29T10:42:53Z",
+        "asset": "Stats.dmg",
+        "size": 8762918,
+        "sha256": "9fb5b95bc5dbe28767e88aff3c54e033cb25d5ca14332ac40e24f03a82f2bc44",
+        "url": "https://github.com/exelban/stats/releases/download/v3.1.2/Stats.dmg"
+      },
+      "status": "new",
+      "name": "stats"
+    },
+    {
+      "repo": "thaw-app/Thaw",
+      "checked": "2026-12-02T08:41:58Z",
+      "error": null,
+      "latest": {
+        "tag": "2.1.0",
+        "published": "2026-10-14T23:26:11Z",
+        "asset": "Thaw.dmg",
+        "size": 14010532,
+        "sha256": "46d0ce2beecab27f9cfae290a53f300e5d4af2ff777ccf9c2cbeea5541ef6456",
+        "url": "https://github.com/thaw-app/Thaw/releases/download/2.1.0/Thaw.dmg"
+      },
+      "status": "new",
+      "name": "thaw"
+    },
+    {
+      "repo": "p0deje/Maccy",
+      "checked": "2026-12-02T08:41:58Z",
+      "error": null,
+      "latest": {
+        "tag": "2.8.0",
+        "published": "2026-10-26T15:19:27Z",
+        "asset": "Maccy.app.zip",
+        "size": 5288775,
+        "sha256": "e684e1ce0c60d7cffd3a2b182dc37bd7e88c29967a64a431a2c71be65b1d27e0",
+        "url": "https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip"
+      },
+      "status": "new",
+      "name": "maccy"
+    },
+    {
+      "repo": "ParetoSecurity/pareto-mac",
+      "checked": "2026-12-02T08:41:59Z",
+      "error": null,
+      "latest": {
+        "tag": "1.51.0",
+        "published": "2026-11-29T14:54:47Z",
+        "asset": "ParetoSecurity.dmg",
+        "size": 4140868,
+        "sha256": "f78dc9710d03fc6b5d665bead0724d8599e4e84b05acaaad39345225c87c34a2",
+        "url": "https://github.com/ParetoSecurity/pareto-mac/releases/download/1.51.0/ParetoSecurity.dmg"
+      },
+      "status": "new",
+      "name": "pareto"
+    },
+    {
+      "repo": "coteditor/CotEditor",
+      "checked": "2026-12-02T08:41:59Z",
+      "error": null,
+      "latest": {
+        "tag": "7.2.0",
+        "published": "2026-11-28T00:08:31Z",
+        "asset": "CotEditor_7.2.0.dmg",
+        "size": 27885568,
+        "sha256": "7df697c2108e55c1431b6f4563128e1fcb436ee56a7156df9c2846a573d42a27",
+        "url": "https://github.com/coteditor/CotEditor/releases/download/7.2.0/CotEditor_7.2.0.dmg"
+      },
+      "status": "new",
+      "name": "coteditor"
+    },
+    {
+      "repo": "objective-see/LuLu",
+      "checked": "2026-12-02T08:42:00Z",
+      "error": null,
+      "latest": {
+        "tag": "v4.6.0",
+        "published": "2026-11-27T03:02:43Z",
+        "asset": "LuLu_4.6.0.dmg",
+        "size": 6737625,
+        "sha256": "dae17df4829c0974376cba7d4340a6d69f0d54ab02e7f763cac81ba3f735c6f9",
+        "url": "https://github.com/objective-see/LuLu/releases/download/v4.6.0/LuLu_4.6.0.dmg"
+      },
+      "status": "new",
+      "name": "lulu"
+    },
+    {
+      "repo": "maxgoedjen/secretive",
+      "checked": "2026-12-02T08:42:00Z",
+      "error": null,
+      "latest": {
+        "tag": "v4.0.0",
+        "published": "2026-09-21T03:08:01Z",
+        "asset": "Secretive.zip",
+        "size": 22831028,
+        "sha256": "877517e212938ffb7048bc7b6811e992194ba4b3eaa4dae36405b6303d1ac1fa",
+        "url": "https://github.com/maxgoedjen/secretive/releases/download/v4.0.0/Secretive.zip"
+      },
+      "status": "new",
+      "name": "secretive"
+    },
+    {
+      "repo": "MacPass/MacPass",
+      "checked": "2026-12-02T08:42:00Z",
+      "error": null,
+      "latest": {
+        "tag": "0.8.2",
+        "published": "2026-09-04T10:22:26Z",
+        "asset": "MacPass-0.8.2.zip",
+        "size": 5652921,
+        "sha256": "1e130f5322329ee75ed39c921ed4ea366101cd4bfb5c495d15735db90b961a73",
+        "url": "https://github.com/MacPass/MacPass/releases/download/0.8.2/MacPass-0.8.2.zip"
+      },
+      "status": "new",
+      "name": "macpass"
+    },
+    {
+      "repo": "lwouis/alt-tab-macos",
+      "checked": "2026-12-02T08:42:01Z",
+      "error": null,
+      "latest": {
+        "tag": "v11.10.2",
+        "published": "2026-11-16T15:35:17Z",
+        "asset": "AltTab-11.10.2.zip",
+        "size": 4885500,
+        "sha256": "5a2a821a83be1092df0f63d2403359ef2f7d52ad39cec36d930e4c7554cc045b",
+        "url": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.10.2/AltTab-11.10.2.zip"
+      },
+      "status": "new",
+      "name": "alt-tab"
+    },
+    {
+      "repo": "MonitorControl/MonitorControl",
+      "checked": "2026-12-02T08:42:01Z",
+      "error": null,
+      "latest": {
+        "tag": "v4.4.0",
+        "published": "2026-09-15T09:41:29Z",
+        "asset": "MonitorControl.4.4.0.dmg",
+        "size": 20391423,
+        "sha256": "e058da598b92f6ca674f4398c0b6fa49b3b5567ccfddccf6c6a5b23c5c625612",
+        "url": "https://github.com/MonitorControl/MonitorControl/releases/download/v4.4.0/MonitorControl.4.4.0.dmg"
+      },
+      "status": "new",
+      "name": "monitorcontrol"
+    },
+    {
+      "repo": "cinnyapp/cinny-desktop",
+      "checked": "2026-12-02T08:42:02Z",
+      "error": null,
+      "latest": {
+        "tag": "v4.12.8",
+        "published": "2026-10-25T13:40:14Z",
+        "asset": "Cinny_desktop-universal.dmg",
+        "size": 44895079,
+        "sha256": "b869835b68555eedfb3ee1eed02283f3a456d24eecf1847f70814e72027e73b4",
+        "url": "https://github.com/cinnyapp/cinny-desktop/releases/download/v4.12.8/Cinny_desktop-universal.dmg"
+      },
+      "status": "new",
+      "name": "cinny"
+    },
+    {
+      "repo": "janhq/jan",
+      "checked": "2026-12-02T08:42:02Z",
+      "error": null,
+      "latest": {
+        "tag": "v0.8.8",
+        "published": "2026-10-28T03:31:54Z",
+        "asset": "Jan_0.8.8_universal.dmg",
+        "size": 115908917,
+        "sha256": "7467b2c06ab1d2e0812b36ca73aebcbe8377c2d89207edaba266a2a0e39f404b",
+        "url": "https://github.com/janhq/jan/releases/download/v0.8.8/Jan_0.8.8_universal.dmg"
+      },
+      "status": "new",
+      "name": "jan"
+    }
+  ]
+}

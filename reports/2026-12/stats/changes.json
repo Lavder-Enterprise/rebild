@@ -1,0 +1,878 @@
+{
+  "tool": "rebild",
+  "command": "changes",
+  "old": {
+    "name": "Stats.app",
+    "bundle_id": "eu.exelban.Stats",
+    "version": "3.1.1",
+    "build": "858",
+    "minimum_os": "12.0",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "toolchain": {
+      "BuildMachineOSBuild": "26B131",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "26B118",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "27.2",
+      "DTSDKBuild": "26B118",
+      "DTSDKName": "macosx27.2",
+      "DTXcode": "2720",
+      "DTXcodeBuild": "27B52"
+    },
+    "signature": {
+      "signed": true,
+      "team": "RP2S87B72W",
+      "authority": "Developer ID Application: Serhiy Mytrovtsiy (RP2S87B72W)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper": {
+        "com.apple.application-identifier": "RP2S87B72W.eu.exelban.Stats.SMC.Helper"
+      },
+      "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/MacOS/LaunchAtLogin": {
+        "com.apple.security.app-sandbox": true
+      },
+      "Contents/MacOS/Stats": {
+        "com.apple.security.application-groups": [
+          "RP2S87B72W.eu.exelban.Stats.widgets"
+        ],
+        "com.apple.security.cs.disable-library-validation": true,
+        "com.apple.security.personal-information.location": true
+      },
+      "Contents/PlugIns/WidgetsExtension.appex/Contents/MacOS/WidgetsExtension": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.application-groups": [
+          "RP2S87B72W.eu.exelban.Stats.widgets"
+        ]
+      },
+      "Contents/Resources/smc": {
+        "com.apple.application-identifier": "RP2S87B72W.eu.exelban.Stats.SMC"
+      }
+    },
+    "usage_descriptions": {
+      "NSAppleEventsUsageDescription": "This permission allows opening a selected day in the Calendar app",
+      "NSBluetoothAlwaysUsageDescription": "This permission allows obtaining battery level of Bluetooth devices",
+      "NSLocationUsageDescription": "This permission allows displaying the connected Wi-Fi network name and BSSID.",
+      "NSLocationWhenInUseUsageDescription": "This permission allows displaying the connected Wi-Fi network name and BSSID."
+    },
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": true,
+      "exception_domains": []
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [
+        {
+          "file": "eu.exelban.Stats.SMC.Helper.plist",
+          "label": "eu.exelban.Stats.SMC.Helper",
+          "program": "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper",
+          "run_at_load": false,
+          "keep_alive": false
+        }
+      ],
+      "login_items": [
+        "LaunchAtLogin.app"
+      ],
+      "privileged_helpers": [
+        "eu.exelban.Stats.SMC.Helper"
+      ],
+      "system_extensions": [],
+      "app_extensions": [
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex",
+          "point": "com.apple.widgetkit-extension"
+        }
+      ],
+      "xpc_services": [],
+      "background_only": true
+    },
+    "components": [
+      {
+        "path": "Contents/Frameworks/Battery.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Battery",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Bluetooth.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Bluetooth",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/CPU.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.CPU",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Clock.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Clock",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Disk.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Disk",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/GPU.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.GPU",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Kit.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Kit",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Net.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Net",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/RAM.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.RAM",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Remote.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Remote",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Sensors.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Sensors",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Library/LoginItems/LaunchAtLogin.app",
+        "kind": "app",
+        "identifier": "eu.exelban.Stats.LaunchAtLogin",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/PlugIns/WidgetsExtension.appex",
+        "kind": "appex",
+        "identifier": "eu.exelban.Stats.Widgets",
+        "version": "3.1.1"
+      },
+      {
+        "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Net",
+        "version": "1.0"
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "CFNetwork",
+        "Carbon",
+        "Charts",
+        "CoreAudio",
+        "CoreBluetooth",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreLocation",
+        "CoreServices",
+        "CoreWLAN",
+        "DiskArbitration",
+        "Foundation",
+        "IOBluetooth",
+        "IOKit",
+        "Metal",
+        "QuartzCore",
+        "Security",
+        "ServiceManagement",
+        "SwiftUI",
+        "SystemConfiguration",
+        "UserNotifications",
+        "WebKit",
+        "WidgetKit"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libIOReport.dylib",
+        "libSystem.B.dylib",
+        "libc++.1.dylib",
+        "libobjc.A.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreGraphics.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreLocation.dylib",
+        "swift/libswiftDarwin.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftFoundation.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftIntents.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftOSLog.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftSpatial.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswift_Concurrency.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "Battery",
+        "Bluetooth",
+        "CPU",
+        "Clock",
+        "Disk",
+        "GPU",
+        "Kit",
+        "Net",
+        "RAM",
+        "Remote",
+        "Sensors"
+      ]
+    },
+    "hosts": {
+      "api.github.com": 1,
+      "api.mac-stats.com": 1,
+      "api.system-stats.com": 2,
+      "app.system-stats.com": 2,
+      "broker.system-stats.com": 1,
+      "en.wikipedia.org": 2,
+      "github.com": 2,
+      "google.com": 2,
+      "ip.mac-stats.com": 2,
+      "ko-fi.com": 1,
+      "oauth.system-stats.com": 2,
+      "patreon.com": 1,
+      "www.nsdateformatter.com": 1,
+      "www.paypal.com": 1,
+      "www.system-stats.com": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 150,
+      "bytes": 19899722,
+      "not_scanned_for_strings": 0
+    },
+    "input": {
+      "path": "stats-3.1.1/Stats.dmg",
+      "container": "dmg",
+      "dmg_signature": {
+        "signed": false
+      },
+      "dmg_items": [
+        ".DS_Store",
+        ".background/",
+        "Applications@ -> /Applications",
+        "Stats.app/"
+      ],
+      "sha256": "2fbe64690251e5c92102a2091052c76f440561397fcb7e0246821c331386bdd9"
+    }
+  },
+  "new": {
+    "name": "Stats.app",
+    "bundle_id": "eu.exelban.Stats",
+    "version": "3.1.2",
+    "build": "859",
+    "minimum_os": "12.0",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "toolchain": {
+      "BuildMachineOSBuild": "26B131",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "26B118",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "27.2",
+      "DTSDKBuild": "26B118",
+      "DTSDKName": "macosx27.2",
+      "DTXcode": "2720",
+      "DTXcodeBuild": "27B52"
+    },
+    "signature": {
+      "signed": true,
+      "team": "RP2S87B72W",
+      "authority": "Developer ID Application: Serhiy Mytrovtsiy (RP2S87B72W)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper": {
+        "com.apple.application-identifier": "RP2S87B72W.eu.exelban.Stats.SMC.Helper"
+      },
+      "Contents/Library/LoginItems/LaunchAtLogin.app/Contents/MacOS/LaunchAtLogin": {
+        "com.apple.security.app-sandbox": true
+      },
+      "Contents/MacOS/Stats": {
+        "com.apple.security.application-groups": [
+          "RP2S87B72W.eu.exelban.Stats.widgets"
+        ],
+        "com.apple.security.cs.disable-library-validation": true,
+        "com.apple.security.personal-information.location": true
+      },
+      "Contents/PlugIns/WidgetsExtension.appex/Contents/MacOS/WidgetsExtension": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.application-groups": [
+          "RP2S87B72W.eu.exelban.Stats.widgets"
+        ]
+      },
+      "Contents/Resources/smc": {
+        "com.apple.application-identifier": "RP2S87B72W.eu.exelban.Stats.SMC"
+      }
+    },
+    "usage_descriptions": {
+      "NSAppleEventsUsageDescription": "This permission allows opening a selected day in the Calendar app",
+      "NSBluetoothAlwaysUsageDescription": "This permission allows obtaining battery level of Bluetooth devices",
+      "NSLocationUsageDescription": "This permission allows displaying the connected Wi-Fi network name and BSSID.",
+      "NSLocationWhenInUseUsageDescription": "This permission allows displaying the connected Wi-Fi network name and BSSID."
+    },
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": true,
+      "exception_domains": []
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [
+        {
+          "file": "eu.exelban.Stats.SMC.Helper.plist",
+          "label": "eu.exelban.Stats.SMC.Helper",
+          "program": "Contents/Library/LaunchServices/eu.exelban.Stats.SMC.Helper",
+          "run_at_load": false,
+          "keep_alive": false
+        }
+      ],
+      "login_items": [
+        "LaunchAtLogin.app"
+      ],
+      "privileged_helpers": [
+        "eu.exelban.Stats.SMC.Helper"
+      ],
+      "system_extensions": [],
+      "app_extensions": [
+        {
+          "path": "Contents/PlugIns/WidgetsExtension.appex",
+          "point": "com.apple.widgetkit-extension"
+        }
+      ],
+      "xpc_services": [],
+      "background_only": true
+    },
+    "components": [
+      {
+        "path": "Contents/Frameworks/Battery.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Battery",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Bluetooth.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Bluetooth",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/CPU.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.CPU",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Clock.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Clock",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Disk.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Disk",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/GPU.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.GPU",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Kit.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Kit",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Net.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Net",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/RAM.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.RAM",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Remote.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Remote",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Sensors.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Sensors",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Library/LoginItems/LaunchAtLogin.app",
+        "kind": "app",
+        "identifier": "eu.exelban.Stats.LaunchAtLogin",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/PlugIns/WidgetsExtension.appex",
+        "kind": "appex",
+        "identifier": "eu.exelban.Stats.Widgets",
+        "version": "3.1.2"
+      },
+      {
+        "path": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework",
+        "kind": "framework",
+        "identifier": "eu.exelban.Stats.Net",
+        "version": "1.0"
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "CFNetwork",
+        "Carbon",
+        "Charts",
+        "CoreAudio",
+        "CoreBluetooth",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreLocation",
+        "CoreServices",
+        "CoreWLAN",
+        "DiskArbitration",
+        "Foundation",
+        "IOBluetooth",
+        "IOKit",
+        "Metal",
+        "QuartzCore",
+        "Security",
+        "ServiceManagement",
+        "SwiftUI",
+        "SystemConfiguration",
+        "UserNotifications",
+        "WebKit",
+        "WidgetKit"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libIOReport.dylib",
+        "libSystem.B.dylib",
+        "libc++.1.dylib",
+        "libobjc.A.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreGraphics.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreLocation.dylib",
+        "swift/libswiftDarwin.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftFoundation.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftIntents.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftOSLog.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftSpatial.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswift_Concurrency.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "Battery",
+        "Bluetooth",
+        "CPU",
+        "Clock",
+        "Disk",
+        "GPU",
+        "Kit",
+        "Net",
+        "RAM",
+        "Remote",
+        "Sensors"
+      ]
+    },
+    "hosts": {
+      "api.github.com": 1,
+      "api.mac-stats.com": 1,
+      "api.system-stats.com": 2,
+      "app.system-stats.com": 2,
+      "broker.system-stats.com": 1,
+      "en.wikipedia.org": 2,
+      "github.com": 2,
+      "google.com": 2,
+      "ip.mac-stats.com": 2,
+      "ko-fi.com": 1,
+      "oauth.system-stats.com": 2,
+      "patreon.com": 1,
+      "www.nsdateformatter.com": 1,
+      "www.paypal.com": 1,
+      "www.system-stats.com": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 191,
+      "bytes": 21898713,
+      "not_scanned_for_strings": 0
+    },
+    "input": {
+      "path": "stats/Stats.dmg",
+      "container": "dmg",
+      "dmg_signature": {
+        "signed": false
+      },
+      "dmg_items": [
+        ".DS_Store",
+        ".background/",
+        "Applications@ -> /Applications",
+        "Stats.app/"
+      ],
+      "sha256": "9fb5b95bc5dbe28767e88aff3c54e033cb25d5ca14332ac40e24f03a82f2bc44"
+    }
+  },
+  "notable": 0,
+  "unchanged_sections": [
+    "Who signs it",
+    "What it is allowed to do",
+    "What it installs to run in the background",
+    "Hosts it names",
+    "AI components"
+  ],
+  "file_comparison": {
+    "summary": {
+      "files": 134,
+      "identical": 77,
+      "different": 57,
+      "only_a": 0,
+      "only_b": 41,
+      "macho_files": 17,
+      "macho_different": 13,
+      "by_category": {
+        "code": 13,
+        "generated": 1,
+        "info": 2,
+        "resource": 41
+      }
+    },
+    "components": [
+      {
+        "component": "(app)",
+        "files": 53,
+        "different": 44,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Battery.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Bluetooth.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/CPU.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Clock.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Disk.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/GPU.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Kit.framework",
+        "files": 10,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Net.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/RAM.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Remote.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Sensors.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Library/LoginItems/LaunchAtLogin.app",
+        "files": 3,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/PlugIns/WidgetsExtension.appex",
+        "files": 2,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 41,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework",
+        "files": 6,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      }
+    ]
+  },
+  "items": [
+    {
+      "section": "components",
+      "kind": "changed",
+      "what": "bundle Contents/PlugIns/WidgetsExtension.appex",
+      "detail": "version 3.1.1 -> 3.1.2",
+      "notable": false
+    },
+    {
+      "section": "build",
+      "kind": "changed",
+      "what": "version",
+      "detail": "3.1.1 -> 3.1.2",
+      "notable": false
+    },
+    {
+      "section": "build",
+      "kind": "changed",
+      "what": "build number",
+      "detail": "858 -> 859",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "41 files added, 0 removed, 57 changed, 77 the same once signatures are removed",
+      "detail": "size 19899722 -> 21898713 bytes",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "(app)",
+      "detail": "44 of 53 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/Battery.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/Bluetooth.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/CPU.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/Clock.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/Disk.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/GPU.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/Kit.framework",
+      "detail": "1 of 10 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/Net.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/RAM.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/Remote.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/Frameworks/Sensors.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/PlugIns/WidgetsExtension.appex",
+      "detail": "1 of 2 files changed, 41 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "changed",
+      "what": "Contents/PlugIns/WidgetsExtension.appex/Contents/Frameworks/Net.framework",
+      "detail": "1 of 6 files changed, 0 added, 0 removed",
+      "notable": false
+    },
+    {
+      "section": "files",
+      "kind": "same",
+      "what": "unchanged components",
+      "detail": "Contents/Library/LoginItems/LaunchAtLogin.app",
+      "notable": false
+    }
+  ]
+}

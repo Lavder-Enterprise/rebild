@@ -1,0 +1,119 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/secretive",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "Secretive",
+      "project": "Sources/Secretive.xcodeproj"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 27A266a"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes and .github/workflows/release.yml. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "secrets",
+      "text": "the release workflow uses secrets that are not about signing: AGENT_PROFILE_DATA, HOST_PROFILE_DATA",
+      "where": ".github/workflows/nightly.yml"
+    },
+    {
+      "kind": "signing",
+      "text": "6 signing or notarization secrets are used; rebild does not need them, it removes signatures",
+      "where": ""
+    },
+    {
+      "kind": "toolchain",
+      "text": "CI does not pin an Xcode version: read the one that built a release from its Info.plist (rebild inspect)",
+      "where": ""
+    },
+    {
+      "kind": "schemes",
+      "text": "several schemes archive an app: SecretAgent, Secretive; proposed Secretive",
+      "where": ""
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "PackageTests",
+        "container": "Sources/Secretive.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [],
+        "archives_app": false
+      },
+      {
+        "scheme": "SecretAgent",
+        "container": "Sources/Secretive.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "SecretAgent.app"
+        ],
+        "archives_app": true
+      },
+      {
+        "scheme": "Secretive",
+        "container": "Sources/Secretive.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "Secretive.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [
+      {
+        "line": "xcodebuild -project Sources/Secretive.xcodeproj -scheme Secretive -configuration Release -archivePath Archive.xcarchive archive",
+        "settings": [],
+        "args": [],
+        "variables": [],
+        "action": "archive",
+        "project": "Sources/Secretive.xcodeproj",
+        "scheme": "Secretive",
+        "configuration": "Release",
+        "file": ".github/workflows/release.yml"
+      },
+      {
+        "line": "xcodebuild -project Sources/Secretive.xcodeproj -scheme Secretive -configuration Release -archivePath Archive.xcarchive archive",
+        "settings": [],
+        "args": [],
+        "variables": [],
+        "action": "archive",
+        "project": "Sources/Secretive.xcodeproj",
+        "scheme": "Secretive",
+        "configuration": "Release",
+        "file": ".github/workflows/nightly.yml"
+      },
+      {
+        "line": "xcodebuild -project Sources/Secretive.xcodeproj -scheme Secretive -configuration Release -archivePath Archive.xcarchive archive",
+        "settings": [],
+        "args": [],
+        "variables": [],
+        "action": "archive",
+        "project": "Sources/Secretive.xcodeproj",
+        "scheme": "Secretive",
+        "configuration": "Release",
+        "file": ".github/workflows/oneoff.yml"
+      }
+    ],
+    "make_targets_run_by_release_workflows": [],
+    "xcode_versions_in_ci": [],
+    "runners": [
+      "xcode-27"
+    ],
+    "files_read": [
+      ".github/workflows/codeql.yml",
+      ".github/workflows/nightly.yml",
+      ".github/workflows/oneoff.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/test.yml",
+      "configure_team_id.sh"
+    ]
+  },
+  "model": null
+}

@@ -1,0 +1,376 @@
+{
+  "name": "AltTab.app",
+  "bundle_id": "com.lwouis.alt-tab-macos",
+  "version": "11.10.2",
+  "build": "11.10.2",
+  "minimum_os": "12.0",
+  "toolchain": {
+    "BuildMachineOSBuild": "26B123",
+    "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+    "DTPlatformBuild": "26A425",
+    "DTPlatformName": "macosx",
+    "DTPlatformVersion": "27.0",
+    "DTSDKBuild": "26A425",
+    "DTSDKName": "macosx27.0",
+    "DTXcode": "2710",
+    "DTXcodeBuild": "27A9275"
+  },
+  "notarization_ticket": true,
+  "signature": {
+    "signed": true,
+    "authority": [
+      "Developer ID Application: Louis Pontoise (QXD7GW8FHY)",
+      "Developer ID Certification Authority",
+      "Apple Root CA"
+    ],
+    "team": "QXD7GW8FHY",
+    "identifier": "com.lwouis.alt-tab-macos",
+    "timestamp": "16 Nov 2026 at 16:34:11",
+    "flags": "runtime"
+  },
+  "gatekeeper": {
+    "codesign_verify": "valid",
+    "spctl": "accepted, source=Notarized Developer ID",
+    "stapler": "ticket valid"
+  },
+  "executable": "Contents/MacOS/AltTab",
+  "archs": [
+    "x86_64",
+    "arm64"
+  ],
+  "cdhash": {
+    "x86_64": "1027ddff25b7bed83650352d161a7119d94f3069",
+    "arm64": "2a0fa7a772f82ff21c022b46464fb1ab2e25d30c"
+  },
+  "slices": [
+    {
+      "arch": "x86_64",
+      "uuid": "6D5F60FC-7F24-3DA6-B8DF-EF246CB234DA",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "12.0",
+        "sdk": "27.0",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "27037.1"
+          }
+        ]
+      },
+      "signed": true
+    },
+    {
+      "arch": "arm64",
+      "uuid": "C77B407C-56E0-3EC1-8056-93B972913A74",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "12.0",
+        "sdk": "27.0",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "27037.1"
+          }
+        ]
+      },
+      "signed": true
+    }
+  ],
+  "leaked_paths": {
+    "count": 47,
+    "roots": [
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/"
+    ],
+    "examples": [
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/events/DockEvents.swift",
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/events/WindowServerEvents.swift",
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/switcher/state/Applications.swift",
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/switcher/state/Window.swift",
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/window-tracking/AxObserverRegistry.swift",
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+      "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m"
+    ]
+  },
+  "all_build_paths": [
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/events/DockEvents.swift",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/events/WindowServerEvents.swift",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/switcher/state/Applications.swift",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/switcher/state/Window.swift",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/src/window-tracking/AxObserverRegistry.swift",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpCall.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpClient.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACAppCenterIngestion.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACHttpIngestion.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACOneCollectorIngestion.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCSExtensions.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCommonSchemaLog.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACAbstractLog.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACCustomPropertiesLog.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACLogContainer.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Model/Util/MSACAppCenterUserDefaults.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACDBStorage.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACLogDBStorage.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACStorageBindableArray.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACCompression.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACEncrypter.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACKeychainUtil.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+File.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+PropertyValidation.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+StringFormatting.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/MSACAppCenter.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/MSACCustomProperties.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/MSACServiceAbstract.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/MSACWrapperLogger.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenter/Model/MSACDevice.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Internals/MSACWrapperExceptionManager.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAbstractErrorLog.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAppleErrorLog.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACBinary.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACHandledErrorLog.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACThread.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACApplicationForwarder.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACErrorLogFormatter.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/MSACCrashes.mm",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACErrorAttachmentLog.m",
+    "/Users/runner/work/alt-tab-macos/alt-tab-macos/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACExceptionModel.m"
+  ],
+  "nested_bundles": [
+    {
+      "path": "Contents/Frameworks/CrashReporter.framework",
+      "kind": "framework"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework",
+      "kind": "framework"
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app",
+      "kind": "app"
+    },
+    {
+      "path": "Contents/Resources/ShortcutRecorder_ShortcutRecorder.bundle",
+      "kind": "bundle"
+    }
+  ],
+  "macho_files": [
+    {
+      "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    },
+    {
+      "path": "Contents/MacOS/AltTab",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ]
+    }
+  ],
+  "input": {
+    "path": "alt-tab-macos/AltTab-11.10.2.zip",
+    "container": "zip",
+    "sha256": "5a2a821a83be1092df0f63d2403359ef2f7d52ad39cec36d930e4c7554cc045b",
+    "size": 4885500
+  },
+  "profile": {
+    "name": "AltTab.app",
+    "bundle_id": "com.lwouis.alt-tab-macos",
+    "version": "11.10.2",
+    "build": "11.10.2",
+    "minimum_os": "12.0",
+    "signature": {
+      "signed": true,
+      "team": "QXD7GW8FHY",
+      "authority": "Developer ID Application: Louis Pontoise (QXD7GW8FHY)",
+      "flags": "runtime",
+      "notarization_ticket": true,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      }
+    },
+    "entitlements": {
+      "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate": {
+        "com.apple.security.app-sandbox": false,
+        "com.apple.security.cs.disable-library-validation": true
+      },
+      "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater": {
+        "com.apple.security.app-sandbox": false,
+        "com.apple.security.cs.disable-library-validation": true
+      },
+      "Contents/MacOS/AltTab": {
+        "com.apple.security.app-sandbox": false,
+        "com.apple.security.cs.disable-library-validation": true
+      }
+    },
+    "usage_descriptions": {},
+    "url_schemes": [
+      "com.lwouis.alt-tab-macos"
+    ],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [],
+      "background_only": true
+    },
+    "components": [
+      {
+        "path": "Contents/Frameworks/CrashReporter.framework",
+        "kind": "framework",
+        "identifier": "com.microsoft.CrashReporter",
+        "version": "1.11.1"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework",
+        "identifier": "org.sparkle-project.Sparkle",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app",
+        "kind": "app",
+        "identifier": "org.sparkle-project.Sparkle.Updater",
+        "version": "2.9.1"
+      },
+      {
+        "path": "Contents/Resources/ShortcutRecorder_ShortcutRecorder.bundle",
+        "kind": "bundle",
+        "identifier": "shortcutrecorder.ShortcutRecorder.resources",
+        "version": null
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "ApplicationServices",
+        "CFNetwork",
+        "Carbon",
+        "Cocoa",
+        "ColorSync",
+        "CoreData",
+        "CoreFoundation",
+        "CoreGraphics",
+        "CoreMedia",
+        "CoreServices",
+        "CoreTelephony",
+        "CoreText",
+        "CoreVideo",
+        "Foundation",
+        "IOKit",
+        "ImageIO",
+        "QuartzCore",
+        "ScreenCaptureKit",
+        "Security",
+        "ServiceManagement",
+        "SystemConfiguration",
+        "WebKit"
+      ],
+      "private_frameworks": [
+        "SkyLight"
+      ],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libbz2.1.0.dylib",
+        "libc++.1.dylib",
+        "libcompression.dylib",
+        "libobjc.A.dylib",
+        "libsqlite3.dylib",
+        "libxar.1.dylib",
+        "libz.1.dylib",
+        "swift/libswiftAVFoundation.dylib",
+        "swift/libswiftAppKit.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreGraphics.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftCoreMIDI.dylib",
+        "swift/libswiftCoreMedia.dylib",
+        "swift/libswiftDarwin.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftFoundation.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftOSLog.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftSpatial.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": [
+        "CrashReporter",
+        "Sparkle"
+      ]
+    },
+    "hosts": {
+      "certs.apple.com": 5,
+      "github.com": 3,
+      "in.appcenter.ms": 1,
+      "mobile.events.data.microsoft.com": 1,
+      "sparkle-project.org": 2,
+      "www.andymatuschak.org": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 139,
+      "bytes": 11632411,
+      "not_scanned_for_strings": 0
+    }
+  }
+}

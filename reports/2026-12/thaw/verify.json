@@ -1,0 +1,3799 @@
+{
+  "tool": "rebild",
+  "command": "verify",
+  "release": {
+    "name": "Thaw.app",
+    "bundle_id": "com.stonerl.Thaw",
+    "version": "2.1.0",
+    "build": "63",
+    "minimum_os": "26.0",
+    "toolchain": {
+      "BuildMachineOSBuild": "26A434",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "26B5091g",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "27.2",
+      "DTSDKBuild": "26B5091g",
+      "DTSDKName": "macosx27.2",
+      "DTXcode": "2720",
+      "DTXcodeBuild": "27B5028f"
+    },
+    "notarization_ticket": true,
+    "signature": {
+      "signed": true,
+      "authority": [
+        "Developer ID Application: Toni Foerster (456BPWQ6U5)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "team": "456BPWQ6U5",
+      "identifier": "com.stonerl.Thaw",
+      "timestamp": "15 Oct 2026 at 01:22:28",
+      "flags": "runtime"
+    },
+    "gatekeeper": {
+      "codesign_verify": "valid",
+      "spctl": "accepted, source=Notarized Developer ID",
+      "stapler": "ticket valid"
+    },
+    "executable": "Contents/MacOS/Thaw",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "cdhash": {
+      "x86_64": "20444d389f508d2f425e3c14d1d6311221f62a3b",
+      "arm64": "aa4826abef58dfef4ee614f0c70a28e2deda92cd"
+    },
+    "slices": [
+      {
+        "arch": "x86_64",
+        "uuid": "25734702-812A-30A5-87B9-EC99982F4815",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "26.0",
+          "sdk": "27.2",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27105.0"
+            }
+          ]
+        },
+        "signed": true
+      },
+      {
+        "arch": "arm64",
+        "uuid": "FEF0D445-09C1-3825-9529-BE355897F560",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "26.0",
+          "sdk": "27.2",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27105.0"
+            }
+          ]
+        },
+        "signed": true
+      }
+    ],
+    "leaked_paths": {
+      "count": 0,
+      "roots": [],
+      "examples": []
+    },
+    "all_build_paths": [],
+    "nested_bundles": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "kind": "app"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "kind": "xpc"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "kind": "xpc"
+      },
+      {
+        "path": "Contents/Resources/CompactSlider_CompactSlider.bundle",
+        "kind": "bundle"
+      },
+      {
+        "path": "Contents/XPCServices/MenuBarCaptureService.xpc",
+        "kind": "xpc"
+      },
+      {
+        "path": "Contents/XPCServices/MenuBarItemService.xpc",
+        "kind": "xpc"
+      }
+    ],
+    "macho_files": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/MacOS/Thaw",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/MacOS/MenuBarCaptureService",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/XPCServices/MenuBarItemService.xpc/Contents/MacOS/MenuBarItemService",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ],
+    "input": {
+      "path": "Thaw/Thaw.dmg",
+      "container": "dmg",
+      "dmg_signature": {
+        "signed": true,
+        "authority": [
+          "Developer ID Application: Toni Foerster (456BPWQ6U5)",
+          "Developer ID Certification Authority",
+          "Apple Root CA"
+        ],
+        "team": "456BPWQ6U5",
+        "identifier": "Thaw",
+        "timestamp": "15 Oct 2026 at 01:23:30",
+        "flags": "none"
+      },
+      "dmg_items": [
+        ".DS_Store",
+        ".background/",
+        "Applications@ -> /Applications",
+        "Thaw.app/"
+      ]
+    }
+  },
+  "local_toolchain": {
+    "Xcode": "27.2",
+    "DTXcodeBuild": "27B52",
+    "DTSDKBuild": "26B118",
+    "SDKVersion": "27.2",
+    "BuildMachineOSBuild": "26B131",
+    "macOS": "27.2.1",
+    "machine": "arm64"
+  },
+  "warnings": [
+    "DTXcodeBuild: release 27B5028f, this machine 27B52",
+    "DTSDKBuild: release 26B5091g, this machine 26B118",
+    "BuildMachineOSBuild: release 26A434, this machine 26B131"
+  ],
+  "attestation": {
+    "verified": true,
+    "bundle": "Thaw/Thaw.dmg.intoto.jsonl",
+    "attestations": [
+      {
+        "source_repository": "https://github.com/thaw-app/Thaw",
+        "source_ref": "refs/heads/development",
+        "source_commit": "c5ec1337b684d185b3cb3e7f3b75358ec036c412",
+        "signer_workflow": "https://github.com/thaw-app/Thaw/.github/workflows/attest-build-provenance.yml@refs/heads/development",
+        "subjects": [
+          "46d0ce2beecab27f9cfae290a53f300e5d4af2ff777ccf9c2cbeea5541ef6456"
+        ]
+      }
+    ]
+  },
+  "build": {
+    "tool": "rebild",
+    "command": "build",
+    "source": "src/Thaw",
+    "source_commit": "c5ec1337b684d185b3cb3e7f3b75358ec036c412",
+    "scheme": "Thaw",
+    "configuration": null,
+    "workdir": "/private/tmp/rebild",
+    "source_root": "/tmp/rebild/src/",
+    "sign": "adhoc",
+    "xcodebuild": [
+      "xcodebuild",
+      "archive",
+      "-project",
+      "/private/tmp/rebild/src/Thaw.xcodeproj",
+      "-scheme",
+      "Thaw",
+      "-destination",
+      "generic/platform=macOS",
+      "-archivePath",
+      "/private/tmp/rebild/archive/Thaw.xcarchive",
+      "-derivedDataPath",
+      "/private/tmp/rebild/DerivedData",
+      "-onlyUsePackageVersionsFromResolvedFile",
+      "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+      "REBILD_HAS_=NO",
+      "REBILD_ID_NO=",
+      "REBILD_ID_YES=-",
+      "CODE_SIGN_STYLE=Manual",
+      "PROVISIONING_PROFILE_SPECIFIER=",
+      "PROVISIONING_PROFILE=",
+      "ARCHS=x86_64 arm64",
+      "ONLY_ACTIVE_ARCH=NO"
+    ],
+    "exit_code": 0,
+    "seconds": 163.5,
+    "log": "rebuild/xcodebuild.log",
+    "toolchain": {
+      "Xcode": "27.2",
+      "DTXcodeBuild": "27B52",
+      "DTSDKBuild": "26B118",
+      "SDKVersion": "27.2",
+      "BuildMachineOSBuild": "26B131",
+      "macOS": "27.2.1",
+      "machine": "arm64"
+    },
+    "packages": [
+      {
+        "identity": "axswift6",
+        "location": "https://github.com/thaw-app/AXSwift6",
+        "version": "0.5.2",
+        "revision": "798afe6d2929d104beef6118c99bc77a3e45d4da"
+      },
+      {
+        "identity": "compactslider",
+        "location": "https://github.com/buh/CompactSlider",
+        "version": "2.1.0",
+        "revision": "52a01bd09156152881c53ba235c862e3bf5690b1"
+      },
+      {
+        "identity": "ifrit",
+        "location": "https://github.com/ukushu/Ifrit",
+        "version": "4.0.0",
+        "revision": "7c889a67bad90c5efefa56889b2d61bfbb831473"
+      },
+      {
+        "identity": "launchatlogin-modern",
+        "location": "https://github.com/sindresorhus/LaunchAtLogin-Modern",
+        "version": "1.1.0",
+        "revision": "a04ec1c363be3627734f6dad757d82f5d4fa8fcc"
+      },
+      {
+        "identity": "sparkle",
+        "location": "https://github.com/sparkle-project/Sparkle",
+        "version": "2.10.0",
+        "revision": "eef1a539a373c1f1a320624b1130fc5de7b2e100"
+      },
+      {
+        "identity": "swift-algorithms",
+        "location": "https://github.com/apple/swift-algorithms",
+        "version": "1.2.1",
+        "revision": "87e50f483c54e6efd60e885f7f5aa946cee68023"
+      },
+      {
+        "identity": "swift-async-algorithms",
+        "location": "https://github.com/apple/swift-async-algorithms",
+        "version": "1.1.5",
+        "revision": "3da39bbc4e687d4192af7c9cf4eab805745a0b9c"
+      },
+      {
+        "identity": "swift-collections",
+        "location": "https://github.com/apple/swift-collections",
+        "version": "1.6.0",
+        "revision": "a0cb0954ecb21e4e31b0070e6ed5674e8556685a"
+      },
+      {
+        "identity": "swift-numerics",
+        "location": "https://github.com/apple/swift-numerics.git",
+        "version": "1.1.1",
+        "revision": "0c0290ff6b24942dadb83a929ffaaa1481df04a2"
+      },
+      {
+        "identity": "swift-subprocess",
+        "location": "https://github.com/swiftlang/swift-subprocess",
+        "version": "1.0.0",
+        "revision": "b3937ab85dd32f6e9435914599c1519074769c1a"
+      },
+      {
+        "identity": "swift-system",
+        "location": "https://github.com/apple/swift-system",
+        "version": "1.8.1",
+        "revision": "869129b7bf4ecc57b97d0193ad29690ca2134750"
+      }
+    ],
+    "started": "2026-12-01T19:07:27+0100",
+    "app": "rebuild/Thaw.app"
+  },
+  "compare": {
+    "tool": "rebild",
+    "command": "compare",
+    "labels": [
+      "release",
+      "rebuild"
+    ],
+    "a": {
+      "name": "Thaw.app",
+      "bundle_id": "com.stonerl.Thaw",
+      "version": "2.1.0",
+      "build": "63",
+      "minimum_os": "26.0",
+      "toolchain": {
+        "BuildMachineOSBuild": "26A434",
+        "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+        "DTPlatformBuild": "26B5091g",
+        "DTPlatformName": "macosx",
+        "DTPlatformVersion": "27.2",
+        "DTSDKBuild": "26B5091g",
+        "DTSDKName": "macosx27.2",
+        "DTXcode": "2720",
+        "DTXcodeBuild": "27B5028f"
+      },
+      "notarization_ticket": true,
+      "signature": {
+        "signed": true,
+        "authority": [
+          "Developer ID Application: Toni Foerster (456BPWQ6U5)",
+          "Developer ID Certification Authority",
+          "Apple Root CA"
+        ],
+        "team": "456BPWQ6U5",
+        "identifier": "com.stonerl.Thaw",
+        "timestamp": "15 Oct 2026 at 01:22:28",
+        "flags": "runtime"
+      },
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "ticket valid"
+      },
+      "executable": "Contents/MacOS/Thaw",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ],
+      "cdhash": {
+        "x86_64": "20444d389f508d2f425e3c14d1d6311221f62a3b",
+        "arm64": "aa4826abef58dfef4ee614f0c70a28e2deda92cd"
+      },
+      "slices": [
+        {
+          "arch": "x86_64",
+          "uuid": "25734702-812A-30A5-87B9-EC99982F4815",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "26.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27105.0"
+              }
+            ]
+          },
+          "signed": true
+        },
+        {
+          "arch": "arm64",
+          "uuid": "FEF0D445-09C1-3825-9529-BE355897F560",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "26.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27105.0"
+              }
+            ]
+          },
+          "signed": true
+        }
+      ],
+      "leaked_paths": {
+        "count": 0,
+        "roots": [],
+        "examples": []
+      },
+      "all_build_paths": [],
+      "nested_bundles": [
+        {
+          "path": "Contents/Frameworks/Sparkle.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+          "kind": "app"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/Resources/CompactSlider_CompactSlider.bundle",
+          "kind": "bundle"
+        },
+        {
+          "path": "Contents/XPCServices/MenuBarCaptureService.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/XPCServices/MenuBarItemService.xpc",
+          "kind": "xpc"
+        }
+      ],
+      "macho_files": [
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/MacOS/Thaw",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/MacOS/MenuBarCaptureService",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/XPCServices/MenuBarItemService.xpc/Contents/MacOS/MenuBarItemService",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "input": {
+        "path": "Thaw/Thaw.dmg",
+        "container": "dmg",
+        "dmg_signature": {
+          "signed": true,
+          "authority": [
+            "Developer ID Application: Toni Foerster (456BPWQ6U5)",
+            "Developer ID Certification Authority",
+            "Apple Root CA"
+          ],
+          "team": "456BPWQ6U5",
+          "identifier": "Thaw",
+          "timestamp": "15 Oct 2026 at 01:23:30",
+          "flags": "none"
+        },
+        "dmg_items": [
+          ".DS_Store",
+          ".background/",
+          "Applications@ -> /Applications",
+          "Thaw.app/"
+        ]
+      }
+    },
+    "b": {
+      "name": "Thaw.app",
+      "bundle_id": "com.stonerl.Thaw",
+      "version": "2.1.0",
+      "build": "63",
+      "minimum_os": "26.0",
+      "toolchain": {
+        "BuildMachineOSBuild": "26B131",
+        "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+        "DTPlatformBuild": "26B118",
+        "DTPlatformName": "macosx",
+        "DTPlatformVersion": "27.2",
+        "DTSDKBuild": "26B118",
+        "DTSDKName": "macosx27.2",
+        "DTXcode": "2720",
+        "DTXcodeBuild": "27B52"
+      },
+      "notarization_ticket": false,
+      "signature": {
+        "signed": true,
+        "team": "not set",
+        "identifier": "com.stonerl.Thaw",
+        "signature": "adhoc",
+        "flags": "adhoc,runtime"
+      },
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "rejected",
+        "stapler": "no valid stapled ticket"
+      },
+      "executable": "Contents/MacOS/Thaw",
+      "archs": [
+        "x86_64",
+        "arm64"
+      ],
+      "cdhash": {
+        "x86_64": "bdb0d02b84bce7489d57af30a6f805dcfe8c70ab",
+        "arm64": "4decbea5ab7e1b6fd8eb95eb93e9c6c3f3c12d3f"
+      },
+      "slices": [
+        {
+          "arch": "x86_64",
+          "uuid": "7AB53C1E-C4DB-3775-BA73-0A237615D5A5",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "26.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27106.1"
+              }
+            ]
+          },
+          "signed": true
+        },
+        {
+          "arch": "arm64",
+          "uuid": "13D36CD0-438E-382E-B605-ACB60F0B6924",
+          "build_version": {
+            "platform": "macOS",
+            "minos": "26.0",
+            "sdk": "27.2",
+            "tools": [
+              {
+                "tool": "ld",
+                "version": "27106.1"
+              }
+            ]
+          },
+          "signed": true
+        }
+      ],
+      "leaked_paths": {
+        "count": 0,
+        "roots": [],
+        "examples": []
+      },
+      "all_build_paths": [],
+      "nested_bundles": [
+        {
+          "path": "Contents/Frameworks/Sparkle.framework",
+          "kind": "framework"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+          "kind": "app"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/Resources/CompactSlider_CompactSlider.bundle",
+          "kind": "bundle"
+        },
+        {
+          "path": "Contents/XPCServices/MenuBarCaptureService.xpc",
+          "kind": "xpc"
+        },
+        {
+          "path": "Contents/XPCServices/MenuBarItemService.xpc",
+          "kind": "xpc"
+        }
+      ],
+      "macho_files": [
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/MacOS/Thaw",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/MacOS/MenuBarCaptureService",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        },
+        {
+          "path": "Contents/XPCServices/MenuBarItemService.xpc/Contents/MacOS/MenuBarItemService",
+          "kind": "mach-o",
+          "archs": [
+            "x86_64",
+            "arm64"
+          ]
+        }
+      ],
+      "input": {
+        "path": "rebuild/Thaw.app",
+        "container": "app"
+      }
+    },
+    "normalization": {
+      "release": {
+        "signatures_removed": 8,
+        "files_removed": [
+          "Contents/CodeResources",
+          "Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/_CodeSignature/",
+          "Contents/Resources/CompactSlider_CompactSlider.bundle/Contents/_CodeSignature/",
+          "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/_CodeSignature/",
+          "Contents/XPCServices/MenuBarItemService.xpc/Contents/_CodeSignature/"
+        ],
+        "linkedit_vmsize_normalized": 16,
+        "universal_headers_normalized": 0,
+        "failures": []
+      },
+      "rebuild": {
+        "signatures_removed": 8,
+        "files_removed": [
+          "Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/_CodeSignature/",
+          "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/_CodeSignature/",
+          "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/_CodeSignature/",
+          "Contents/XPCServices/MenuBarItemService.xpc/Contents/_CodeSignature/"
+        ],
+        "linkedit_vmsize_normalized": 11,
+        "universal_headers_normalized": 0,
+        "failures": []
+      }
+    },
+    "verdict": "different",
+    "causes": [
+      {
+        "id": "toolchain",
+        "text": "Different toolchain or build machine",
+        "evidence": {
+          "BuildMachineOSBuild": [
+            "26A434",
+            "26B131"
+          ],
+          "DTPlatformBuild": [
+            "26B5091g",
+            "26B118"
+          ],
+          "DTSDKBuild": [
+            "26B5091g",
+            "26B118"
+          ],
+          "DTXcodeBuild": [
+            "27B5028f",
+            "27B52"
+          ]
+        }
+      },
+      {
+        "id": "info-plist",
+        "text": "Info.plist values differ beyond toolchain keys",
+        "evidence": {
+          "GitCommitSHA": [
+            "c5ec1337",
+            "c5ec133"
+          ],
+          "LSMinimumSystemVersion": [
+            "26.0",
+            "12.0"
+          ]
+        }
+      },
+      {
+        "id": "code",
+        "text": "3 Mach-O files differ in content (0 of them also embed different paths)",
+        "evidence": {
+          "Contents/MacOS/Thaw": [
+            "__DATA,__data",
+            "__DATA,__objc_const",
+            "__DATA,__objc_data",
+            "__DATA,__objc_selrefs",
+            "__DATA,__objc_stublist",
+            "__DATA,__s_async_hook",
+            "__DATA,__swift56_hooks",
+            "__DATA_CONST,__const",
+            "__DATA_CONST,__got",
+            "__DATA_CONST,__objc_catlist",
+            "__DATA_CONST,__objc_classlist",
+            "__DATA_CONST,__objc_protolist"
+          ],
+          "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/MacOS/MenuBarCaptureService": [
+            "__DATA,__data",
+            "__DATA,__objc_const",
+            "__DATA,__objc_data",
+            "__DATA,__objc_selrefs",
+            "__DATA_CONST,__const",
+            "__DATA_CONST,__got",
+            "__LINKEDIT:dyld_exports_trie",
+            "__LINKEDIT:function_starts",
+            "__TEXT,__const",
+            "__TEXT,__constg_swiftt",
+            "__TEXT,__eh_frame",
+            "__TEXT,__objc_methlist"
+          ],
+          "Contents/XPCServices/MenuBarItemService.xpc/Contents/MacOS/MenuBarItemService": [
+            "__DATA,__data",
+            "__DATA,__objc_const",
+            "__DATA,__objc_data",
+            "__DATA,__objc_selrefs",
+            "__DATA,__s_async_hook",
+            "__DATA,__swift56_hooks",
+            "__DATA_CONST,__const",
+            "__DATA_CONST,__got",
+            "__DATA_CONST,__objc_classlist",
+            "__DATA_CONST,__objc_protolist",
+            "__DATA_CONST,__objc_protorefs",
+            "__LINKEDIT:data_in_code"
+          ]
+        }
+      },
+      {
+        "id": "generated",
+        "text": "Files that are the same once values generated at build time are masked (storyboard UUIDs, nib table order, asset rendition names)",
+        "evidence": [
+          "Contents/Resources/Assets.car"
+        ]
+      }
+    ],
+    "signed_pages": {
+      "release": {
+        "slices": 16,
+        "header_pages": 21,
+        "header_pages_matching": 0,
+        "other_pages": 4702,
+        "other_pages_matching": 324,
+        "files": 8,
+        "per_slice": [
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 20,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 19,
+            "other_pages_matching": 19,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 82,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 81,
+            "other_pages_matching": 81,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 28,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 27,
+            "other_pages_matching": 27,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 112,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 110,
+            "other_pages_matching": 110,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 9,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 8,
+            "other_pages_matching": 8,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 33,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 32,
+            "other_pages_matching": 32,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 5,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 4,
+            "other_pages_matching": 4,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 12,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 11,
+            "other_pages_matching": 11,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 6,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 5,
+            "other_pages_matching": 5,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 16,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 15,
+            "other_pages_matching": 15,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 766,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 765,
+            "other_pages_matching": 0,
+            "first_mismatch": 1,
+            "path": "Contents/MacOS/Thaw",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 3220,
+            "header_pages": 3,
+            "header_pages_matching": 0,
+            "other_pages": 3217,
+            "other_pages_matching": 2,
+            "first_mismatch": 3,
+            "path": "Contents/MacOS/Thaw",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 21,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 20,
+            "other_pages_matching": 2,
+            "first_mismatch": 1,
+            "path": "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/MacOS/MenuBarCaptureService",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 79,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 77,
+            "other_pages_matching": 8,
+            "first_mismatch": 2,
+            "path": "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/MacOS/MenuBarCaptureService",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 64,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 63,
+            "other_pages_matching": 0,
+            "first_mismatch": 1,
+            "path": "Contents/XPCServices/MenuBarItemService.xpc/Contents/MacOS/MenuBarItemService",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 250,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 248,
+            "other_pages_matching": 0,
+            "first_mismatch": 2,
+            "path": "Contents/XPCServices/MenuBarItemService.xpc/Contents/MacOS/MenuBarItemService",
+            "arch": "x86_64"
+          }
+        ]
+      },
+      "rebuild": {
+        "slices": 16,
+        "header_pages": 21,
+        "header_pages_matching": 0,
+        "other_pages": 4713,
+        "other_pages_matching": 324,
+        "files": 8,
+        "per_slice": [
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 20,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 19,
+            "other_pages_matching": 19,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 82,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 81,
+            "other_pages_matching": 81,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 28,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 27,
+            "other_pages_matching": 27,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 112,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 110,
+            "other_pages_matching": 110,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 9,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 8,
+            "other_pages_matching": 8,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 33,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 32,
+            "other_pages_matching": 32,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 5,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 4,
+            "other_pages_matching": 4,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 12,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 11,
+            "other_pages_matching": 11,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 6,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 5,
+            "other_pages_matching": 5,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 16,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 15,
+            "other_pages_matching": 15,
+            "first_mismatch": null,
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 768,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 767,
+            "other_pages_matching": 0,
+            "first_mismatch": 1,
+            "path": "Contents/MacOS/Thaw",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 3228,
+            "header_pages": 3,
+            "header_pages_matching": 0,
+            "other_pages": 3225,
+            "other_pages_matching": 2,
+            "first_mismatch": 3,
+            "path": "Contents/MacOS/Thaw",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 21,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 20,
+            "other_pages_matching": 2,
+            "first_mismatch": 1,
+            "path": "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/MacOS/MenuBarCaptureService",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 79,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 77,
+            "other_pages_matching": 8,
+            "first_mismatch": 2,
+            "path": "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/MacOS/MenuBarCaptureService",
+            "arch": "x86_64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 16384,
+            "pages": 64,
+            "header_pages": 1,
+            "header_pages_matching": 0,
+            "other_pages": 63,
+            "other_pages_matching": 0,
+            "first_mismatch": 1,
+            "path": "Contents/XPCServices/MenuBarItemService.xpc/Contents/MacOS/MenuBarItemService",
+            "arch": "arm64"
+          },
+          {
+            "hash": "sha256",
+            "page_size": 4096,
+            "pages": 251,
+            "header_pages": 2,
+            "header_pages_matching": 0,
+            "other_pages": 249,
+            "other_pages_matching": 0,
+            "first_mismatch": 2,
+            "path": "Contents/XPCServices/MenuBarItemService.xpc/Contents/MacOS/MenuBarItemService",
+            "arch": "x86_64"
+          }
+        ]
+      }
+    },
+    "summary": {
+      "files": 109,
+      "identical": 99,
+      "different": 10,
+      "only_a": 0,
+      "only_b": 0,
+      "macho_files": 8,
+      "macho_different": 3,
+      "by_category": {
+        "code": 3,
+        "generated": 1,
+        "info": 4,
+        "metadata": 2
+      }
+    },
+    "components": [
+      {
+        "component": "(app)",
+        "files": 48,
+        "different": 5,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework",
+        "files": 48,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "files": 3,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "files": 2,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "files": 2,
+        "different": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "identical"
+      },
+      {
+        "component": "Contents/Resources/CompactSlider_CompactSlider.bundle",
+        "files": 2,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/XPCServices/MenuBarCaptureService.xpc",
+        "files": 2,
+        "different": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      },
+      {
+        "component": "Contents/XPCServices/MenuBarItemService.xpc",
+        "files": 2,
+        "different": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "verdict": "different"
+      }
+    ],
+    "files": [
+      {
+        "kind": "info-plist",
+        "category": "info",
+        "details": {
+          "toolchain_keys": {
+            "BuildMachineOSBuild": [
+              "26A434",
+              "26B131"
+            ],
+            "DTPlatformBuild": [
+              "26B5091g",
+              "26B118"
+            ],
+            "DTSDKBuild": [
+              "26B5091g",
+              "26B118"
+            ],
+            "DTXcodeBuild": [
+              "27B5028f",
+              "27B52"
+            ]
+          },
+          "other_keys": {
+            "GitCommitSHA": [
+              "c5ec1337",
+              "c5ec133"
+            ]
+          }
+        },
+        "path": "Contents/Info.plist"
+      },
+      {
+        "kind": "mach-o",
+        "category": "code",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                13187200,
+                13219616
+              ],
+              "uuid": [
+                "25734702-812A-30A5-87B9-EC99982F4815",
+                "7AB53C1E-C4DB-3775-BA73-0A237615D5A5"
+              ],
+              "build_version": [
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27105.0"
+                    }
+                  ]
+                },
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27106.1"
+                    }
+                  ]
+                }
+              ],
+              "load_commands": [
+                {
+                  "kind": "structure",
+                  "only_a": [],
+                  "only_b": [],
+                  "count": [
+                    80,
+                    81
+                  ]
+                }
+              ],
+              "regions_changed": 42,
+              "regions": [
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    154360,
+                    158265
+                  ],
+                  "moved": true,
+                  "differing_bytes": 21181
+                },
+                {
+                  "name": "__DATA,__objc_const",
+                  "kind": "section",
+                  "size": [
+                    48528,
+                    48528
+                  ],
+                  "moved": true,
+                  "differing_bytes": 5331
+                },
+                {
+                  "name": "__DATA,__objc_data",
+                  "kind": "section",
+                  "size": [
+                    14080,
+                    14080
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1194
+                },
+                {
+                  "name": "__DATA,__objc_selrefs",
+                  "kind": "section",
+                  "size": [
+                    4432,
+                    4432
+                  ],
+                  "moved": true,
+                  "differing_bytes": 649
+                },
+                {
+                  "name": "__DATA,__objc_stublist",
+                  "kind": "section",
+                  "size": [
+                    24,
+                    24
+                  ],
+                  "moved": true,
+                  "differing_bytes": 8
+                },
+                {
+                  "name": "__DATA,__s_async_hook",
+                  "only": "b"
+                },
+                {
+                  "name": "__DATA,__swift56_hooks",
+                  "only": "b"
+                },
+                {
+                  "name": "__DATA_CONST,__const",
+                  "kind": "section",
+                  "size": [
+                    243704,
+                    240760
+                  ],
+                  "moved": true,
+                  "differing_bytes": 51614
+                },
+                {
+                  "name": "__DATA_CONST,__got",
+                  "kind": "section",
+                  "size": [
+                    38656,
+                    38928
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6324
+                },
+                {
+                  "name": "__DATA_CONST,__objc_catlist",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2
+                },
+                {
+                  "name": "__DATA_CONST,__objc_classlist",
+                  "kind": "section",
+                  "size": [
+                    952,
+                    952
+                  ],
+                  "moved": true,
+                  "differing_bytes": 238
+                },
+                {
+                  "name": "__DATA_CONST,__objc_protolist",
+                  "kind": "section",
+                  "size": [
+                    272,
+                    272
+                  ],
+                  "moved": true,
+                  "differing_bytes": 52
+                },
+                {
+                  "name": "__DATA_CONST,__objc_protorefs",
+                  "kind": "section",
+                  "size": [
+                    136,
+                    136
+                  ],
+                  "moved": true,
+                  "differing_bytes": 26
+                },
+                {
+                  "name": "__LINKEDIT:data_in_code",
+                  "kind": "linkedit",
+                  "size": [
+                    8736,
+                    8736
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2191
+                },
+                {
+                  "name": "__LINKEDIT:dyld_chained_fixups",
+                  "kind": "linkedit",
+                  "size": [
+                    192352,
+                    193776
+                  ],
+                  "moved": true,
+                  "differing_bytes": 179232
+                },
+                {
+                  "name": "__LINKEDIT:dyld_exports_trie",
+                  "kind": "linkedit",
+                  "size": [
+                    300288,
+                    300288
+                  ],
+                  "moved": true,
+                  "differing_bytes": 22915
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    53512,
+                    53752
+                  ],
+                  "moved": true,
+                  "differing_bytes": 47336
+                },
+                {
+                  "name": "__LINKEDIT:indirect_symbols",
+                  "kind": "linkedit",
+                  "size": [
+                    28724,
+                    28960
+                  ],
+                  "moved": true,
+                  "differing_bytes": 7607
+                },
+                {
+                  "name": "__LINKEDIT:string_table",
+                  "kind": "linkedit",
+                  "size": [
+                    176560,
+                    177848
+                  ],
+                  "moved": true,
+                  "differing_bytes": 136191
+                },
+                {
+                  "name": "__LINKEDIT:symbol_table",
+                  "kind": "linkedit",
+                  "size": [
+                    65296,
+                    65856
+                  ],
+                  "moved": true,
+                  "differing_bytes": 8337
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    305648,
+                    305728
+                  ],
+                  "moved": true,
+                  "differing_bytes": 117009
+                },
+                {
+                  "name": "__TEXT,__constg_swiftt",
+                  "kind": "section",
+                  "size": [
+                    75920,
+                    75920
+                  ],
+                  "moved": true,
+                  "differing_bytes": 12427
+                },
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    146340,
+                    146542
+                  ],
+                  "moved": true,
+                  "differing_bytes": 202
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    172720,
+                    173880
+                  ],
+                  "moved": true,
+                  "differing_bytes": 121509
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    14094,
+                    14244
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4792
+                },
+                {
+                  "name": "__TEXT,__swift5_assocty",
+                  "kind": "section",
+                  "size": [
+                    23312,
+                    23312
+                  ],
+                  "moved": true,
+                  "differing_bytes": 5586
+                },
+                {
+                  "name": "__TEXT,__swift5_builtin",
+                  "kind": "section",
+                  "size": [
+                    2280,
+                    2280
+                  ],
+                  "moved": true,
+                  "differing_bytes": 214
+                },
+                {
+                  "name": "__TEXT,__swift5_capture",
+                  "kind": "section",
+                  "size": [
+                    46512,
+                    46576
+                  ],
+                  "moved": true,
+                  "differing_bytes": 9263
+                },
+                {
+                  "name": "__TEXT,__swift5_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3
+                },
+                {
+                  "name": "__TEXT,__swift5_fieldmd",
+                  "kind": "section",
+                  "size": [
+                    77032,
+                    77032
+                  ],
+                  "moved": true,
+                  "differing_bytes": 8943
+                },
+                {
+                  "name": "__TEXT,__swift5_mpenum",
+                  "kind": "section",
+                  "size": [
+                    956,
+                    956
+                  ],
+                  "moved": true,
+                  "differing_bytes": 108
+                },
+                {
+                  "name": "__TEXT,__swift5_proto",
+                  "kind": "section",
+                  "size": [
+                    9832,
+                    9832
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4876
+                },
+                {
+                  "name": "__TEXT,__swift5_protos",
+                  "kind": "section",
+                  "size": [
+                    104,
+                    104
+                  ],
+                  "moved": true,
+                  "differing_bytes": 52
+                },
+                {
+                  "name": "__TEXT,__swift5_reflstr",
+                  "kind": "section",
+                  "size": [
+                    69762,
+                    69762
+                  ],
+                  "moved": true,
+                  "differing_bytes": 44
+                },
+                {
+                  "name": "__TEXT,__swift5_typeref",
+                  "kind": "section",
+                  "size": [
+                    347617,
+                    347637
+                  ],
+                  "moved": true,
+                  "differing_bytes": 102700
+                },
+                {
+                  "name": "__TEXT,__swift5_types",
+                  "kind": "section",
+                  "size": [
+                    5124,
+                    5124
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2567
+                },
+                {
+                  "name": "__TEXT,__swift5_types2",
+                  "kind": "section",
+                  "size": [
+                    96,
+                    96
+                  ],
+                  "moved": true,
+                  "differing_bytes": 48
+                },
+                {
+                  "name": "__TEXT,__swift_as_cont",
+                  "kind": "section",
+                  "size": [
+                    7760,
+                    7928
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4899
+                },
+                {
+                  "name": "__TEXT,__swift_as_entry",
+                  "kind": "section",
+                  "size": [
+                    2944,
+                    2964
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1777
+                },
+                {
+                  "name": "__TEXT,__swift_as_ret",
+                  "kind": "section",
+                  "size": [
+                    4104,
+                    4232
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2695
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                12543320,
+                12579824
+              ],
+              "uuid": [
+                "FEF0D445-09C1-3825-9529-BE355897F560",
+                "13D36CD0-438E-382E-B605-ACB60F0B6924"
+              ],
+              "build_version": [
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27105.0"
+                    }
+                  ]
+                },
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27106.1"
+                    }
+                  ]
+                }
+              ],
+              "load_commands": [
+                {
+                  "kind": "structure",
+                  "only_a": [],
+                  "only_b": [],
+                  "count": [
+                    80,
+                    81
+                  ]
+                }
+              ],
+              "regions_changed": 43,
+              "regions": [
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    154360,
+                    158265
+                  ],
+                  "moved": true,
+                  "differing_bytes": 21407
+                },
+                {
+                  "name": "__DATA,__objc_const",
+                  "kind": "section",
+                  "size": [
+                    44616,
+                    44616
+                  ],
+                  "moved": true,
+                  "differing_bytes": 7846
+                },
+                {
+                  "name": "__DATA,__objc_data",
+                  "kind": "section",
+                  "size": [
+                    10528,
+                    10528
+                  ],
+                  "moved": true,
+                  "differing_bytes": 786
+                },
+                {
+                  "name": "__DATA,__objc_selrefs",
+                  "kind": "section",
+                  "size": [
+                    5776,
+                    5776
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1467
+                },
+                {
+                  "name": "__DATA,__objc_stublist",
+                  "kind": "section",
+                  "size": [
+                    24,
+                    24
+                  ],
+                  "moved": true,
+                  "differing_bytes": 9
+                },
+                {
+                  "name": "__DATA,__s_async_hook",
+                  "only": "b"
+                },
+                {
+                  "name": "__DATA,__swift56_hooks",
+                  "only": "b"
+                },
+                {
+                  "name": "__DATA_CONST,__const",
+                  "kind": "section",
+                  "size": [
+                    303112,
+                    300152
+                  ],
+                  "moved": true,
+                  "differing_bytes": 67994
+                },
+                {
+                  "name": "__DATA_CONST,__got",
+                  "kind": "section",
+                  "size": [
+                    34584,
+                    34864
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2686
+                },
+                {
+                  "name": "__DATA_CONST,__objc_catlist",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1
+                },
+                {
+                  "name": "__DATA_CONST,__objc_classlist",
+                  "kind": "section",
+                  "size": [
+                    952,
+                    952
+                  ],
+                  "moved": true,
+                  "differing_bytes": 272
+                },
+                {
+                  "name": "__DATA_CONST,__objc_protolist",
+                  "kind": "section",
+                  "size": [
+                    272,
+                    272
+                  ],
+                  "moved": true,
+                  "differing_bytes": 76
+                },
+                {
+                  "name": "__DATA_CONST,__objc_protorefs",
+                  "kind": "section",
+                  "size": [
+                    136,
+                    136
+                  ],
+                  "moved": true,
+                  "differing_bytes": 38
+                },
+                {
+                  "name": "__LINKEDIT:dyld_chained_fixups",
+                  "kind": "linkedit",
+                  "size": [
+                    191784,
+                    193216
+                  ],
+                  "moved": true,
+                  "differing_bytes": 178583
+                },
+                {
+                  "name": "__LINKEDIT:dyld_exports_trie",
+                  "kind": "linkedit",
+                  "size": [
+                    300176,
+                    300176
+                  ],
+                  "moved": true,
+                  "differing_bytes": 24416
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    52728,
+                    52944
+                  ],
+                  "moved": true,
+                  "differing_bytes": 44743
+                },
+                {
+                  "name": "__LINKEDIT:indirect_symbols",
+                  "kind": "linkedit",
+                  "size": [
+                    26572,
+                    26812
+                  ],
+                  "moved": true,
+                  "differing_bytes": 7075
+                },
+                {
+                  "name": "__LINKEDIT:string_table",
+                  "kind": "linkedit",
+                  "size": [
+                    176296,
+                    177584
+                  ],
+                  "moved": true,
+                  "differing_bytes": 135938
+                },
+                {
+                  "name": "__LINKEDIT:symbol_table",
+                  "kind": "linkedit",
+                  "size": [
+                    64816,
+                    65376
+                  ],
+                  "moved": true,
+                  "differing_bytes": 8272
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    307312,
+                    307392
+                  ],
+                  "moved": true,
+                  "differing_bytes": 121918
+                },
+                {
+                  "name": "__TEXT,__constg_swiftt",
+                  "kind": "section",
+                  "size": [
+                    75920,
+                    75920
+                  ],
+                  "moved": true,
+                  "differing_bytes": 12669
+                },
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    146420,
+                    146622
+                  ],
+                  "moved": true,
+                  "differing_bytes": 202
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    226044,
+                    226916
+                  ],
+                  "moved": true,
+                  "differing_bytes": 164116
+                },
+                {
+                  "name": "__TEXT,__objc_methlist",
+                  "kind": "section",
+                  "size": [
+                    3964,
+                    3964
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1299
+                },
+                {
+                  "name": "__TEXT,__objc_stubs",
+                  "kind": "section",
+                  "size": [
+                    16800,
+                    16800
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2491
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    27840,
+                    28140
+                  ],
+                  "moved": true,
+                  "differing_bytes": 7659
+                },
+                {
+                  "name": "__TEXT,__swift5_assocty",
+                  "kind": "section",
+                  "size": [
+                    23312,
+                    23312
+                  ],
+                  "moved": true,
+                  "differing_bytes": 5575
+                },
+                {
+                  "name": "__TEXT,__swift5_builtin",
+                  "kind": "section",
+                  "size": [
+                    2280,
+                    2280
+                  ],
+                  "moved": true,
+                  "differing_bytes": 210
+                },
+                {
+                  "name": "__TEXT,__swift5_capture",
+                  "kind": "section",
+                  "size": [
+                    46512,
+                    46576
+                  ],
+                  "moved": true,
+                  "differing_bytes": 9294
+                },
+                {
+                  "name": "__TEXT,__swift5_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3
+                },
+                {
+                  "name": "__TEXT,__swift5_fieldmd",
+                  "kind": "section",
+                  "size": [
+                    77032,
+                    77032
+                  ],
+                  "moved": true,
+                  "differing_bytes": 8984
+                },
+                {
+                  "name": "__TEXT,__swift5_mpenum",
+                  "kind": "section",
+                  "size": [
+                    956,
+                    956
+                  ],
+                  "moved": true,
+                  "differing_bytes": 108
+                },
+                {
+                  "name": "__TEXT,__swift5_proto",
+                  "kind": "section",
+                  "size": [
+                    9832,
+                    9832
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4881
+                },
+                {
+                  "name": "__TEXT,__swift5_protos",
+                  "kind": "section",
+                  "size": [
+                    104,
+                    104
+                  ],
+                  "moved": true,
+                  "differing_bytes": 52
+                },
+                {
+                  "name": "__TEXT,__swift5_reflstr",
+                  "kind": "section",
+                  "size": [
+                    69762,
+                    69762
+                  ],
+                  "moved": true,
+                  "differing_bytes": 44
+                },
+                {
+                  "name": "__TEXT,__swift5_typeref",
+                  "kind": "section",
+                  "size": [
+                    347621,
+                    347641
+                  ],
+                  "moved": true,
+                  "differing_bytes": 104714
+                },
+                {
+                  "name": "__TEXT,__swift5_types",
+                  "kind": "section",
+                  "size": [
+                    5124,
+                    5124
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2565
+                },
+                {
+                  "name": "__TEXT,__swift5_types2",
+                  "kind": "section",
+                  "size": [
+                    96,
+                    96
+                  ],
+                  "moved": true,
+                  "differing_bytes": 48
+                },
+                {
+                  "name": "__TEXT,__swift_as_cont",
+                  "kind": "section",
+                  "size": [
+                    7760,
+                    7928
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4689
+                },
+                {
+                  "name": "__TEXT,__swift_as_entry",
+                  "kind": "section",
+                  "size": [
+                    2944,
+                    2964
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1786
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            }
+          ],
+          "paths_differ": false
+        },
+        "path": "Contents/MacOS/Thaw"
+      },
+      {
+        "kind": "asset-catalog",
+        "category": "generated",
+        "details": {
+          "header": {
+            "AssetStorageVersion": [
+              "Xcode 27.2 (27B5028f) via AssetCatalogAgent-AssetRuntime",
+              "Xcode 27.2 (27B52) via AssetCatalogAgent-AssetRuntime"
+            ],
+            "Authoring Tool": [
+              "@(#)PROGRAM:CoreThemeDefinition  PROJECT:CoreThemeDefinition-664 [LAR] [IIO-2851.1.5][LAR] AppleJPEG[1][32]  CMPhoto[1][...",
+              "@(#)PROGRAM:CoreThemeDefinition  PROJECT:CoreThemeDefinition-664 [LAR] [IIO-2851.1.8][LAR] AppleJPEG[1][32]  CMPhoto[1][..."
+            ],
+            "MainVersion": [
+              "@(#)PROGRAM:CoreUI  PROJECT:CoreUI-1011.3 [LAR]",
+              "@(#)PROGRAM:CoreUI  PROJECT:CoreUI-1011.4 [LAR]"
+            ],
+            "Timestamp": [
+              1792020179,
+              1796148503
+            ]
+          },
+          "assets": [
+            41,
+            41
+          ],
+          "renditions": "same after masking 1 generated rendition names (pixel data not compared)"
+        },
+        "path": "Contents/Resources/Assets.car"
+      },
+      {
+        "kind": "info-plist",
+        "category": "info",
+        "details": {
+          "toolchain_keys": {
+            "BuildMachineOSBuild": [
+              "26A434",
+              "26B131"
+            ],
+            "DTPlatformBuild": [
+              "26B5091g",
+              "26B118"
+            ],
+            "DTSDKBuild": [
+              "26B5091g",
+              "26B118"
+            ],
+            "DTXcodeBuild": [
+              "27B5028f",
+              "27B52"
+            ]
+          },
+          "other_keys": {
+            "LSMinimumSystemVersion": [
+              "26.0",
+              "12.0"
+            ]
+          }
+        },
+        "path": "Contents/Resources/CompactSlider_CompactSlider.bundle/Contents/Info.plist"
+      },
+      {
+        "kind": "file",
+        "category": "metadata",
+        "details": {
+          "note": "differs only in toolchain version strings"
+        },
+        "path": "Contents/Resources/Metadata.appintents/extract.actionsdata"
+      },
+      {
+        "kind": "file",
+        "category": "metadata",
+        "details": {
+          "note": "differs only in toolchain version strings"
+        },
+        "path": "Contents/Resources/Metadata.appintents/version.json"
+      },
+      {
+        "kind": "info-plist",
+        "category": "info",
+        "details": {
+          "toolchain_keys": {
+            "BuildMachineOSBuild": [
+              "26A434",
+              "26B131"
+            ],
+            "DTPlatformBuild": [
+              "26B5091g",
+              "26B118"
+            ],
+            "DTSDKBuild": [
+              "26B5091g",
+              "26B118"
+            ],
+            "DTXcodeBuild": [
+              "27B5028f",
+              "27B52"
+            ]
+          },
+          "other_keys": {
+            "GitCommitSHA": [
+              "c5ec1337",
+              "c5ec133"
+            ]
+          }
+        },
+        "path": "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/Info.plist"
+      },
+      {
+        "kind": "mach-o",
+        "category": "code",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                322560,
+                322560
+              ],
+              "uuid": [
+                "05A0E3DA-8C5D-383E-92A6-333837DD6787",
+                "F95CFC75-442F-340F-BDA5-1D6B26B77F35"
+              ],
+              "build_version": [
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27105.0"
+                    }
+                  ]
+                },
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27106.1"
+                    }
+                  ]
+                }
+              ],
+              "load_commands": [
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__TEXT"
+                },
+                {
+                  "command": "LC_UUID"
+                },
+                {
+                  "command": "LC_BUILD_VERSION"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                }
+              ],
+              "regions_changed": 16,
+              "regions": [
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    4200,
+                    4200
+                  ],
+                  "moved": false,
+                  "differing_bytes": 20,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__objc_const",
+                  "kind": "section",
+                  "size": [
+                    2848,
+                    2848
+                  ],
+                  "moved": false,
+                  "differing_bytes": 198,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__objc_data",
+                  "kind": "section",
+                  "size": [
+                    160,
+                    160
+                  ],
+                  "moved": false,
+                  "differing_bytes": 3,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__objc_selrefs",
+                  "kind": "section",
+                  "size": [
+                    256,
+                    256
+                  ],
+                  "moved": false,
+                  "differing_bytes": 39,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA_CONST,__const",
+                  "kind": "section",
+                  "size": [
+                    16672,
+                    16672
+                  ],
+                  "moved": false,
+                  "differing_bytes": 586,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA_CONST,__got",
+                  "kind": "section",
+                  "size": [
+                    4312,
+                    4312
+                  ],
+                  "moved": false,
+                  "differing_bytes": 19,
+                  "paths_only": false
+                },
+                {
+                  "name": "__LINKEDIT:dyld_exports_trie",
+                  "kind": "linkedit",
+                  "size": [
+                    4376,
+                    4376
+                  ],
+                  "moved": false,
+                  "differing_bytes": 118
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    1336,
+                    1336
+                  ],
+                  "moved": false,
+                  "differing_bytes": 21
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    8502,
+                    8502
+                  ],
+                  "moved": true,
+                  "differing_bytes": 994
+                },
+                {
+                  "name": "__TEXT,__constg_swiftt",
+                  "kind": "section",
+                  "size": [
+                    2512,
+                    2512
+                  ],
+                  "moved": true,
+                  "differing_bytes": 89
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    2096,
+                    2096
+                  ],
+                  "moved": true,
+                  "differing_bytes": 77
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    2160,
+                    2160
+                  ],
+                  "moved": true,
+                  "differing_bytes": 483
+                },
+                {
+                  "name": "__TEXT,__swift5_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2
+                },
+                {
+                  "name": "__TEXT,__swift5_typeref",
+                  "kind": "section",
+                  "size": [
+                    2998,
+                    2998
+                  ],
+                  "moved": true,
+                  "differing_bytes": 281
+                },
+                {
+                  "name": "__TEXT,__text",
+                  "kind": "section",
+                  "size": [
+                    192928,
+                    192848
+                  ],
+                  "moved": false,
+                  "differing_bytes": 10114
+                },
+                {
+                  "name": "__TEXT,__unwind_info",
+                  "kind": "section",
+                  "size": [
+                    2448,
+                    2448
+                  ],
+                  "moved": true,
+                  "differing_bytes": 56
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                334344,
+                334344
+              ],
+              "uuid": [
+                "2D7F5E81-2D01-393A-8512-154D37800AE7",
+                "EE8856FD-2687-3C25-AB5F-CE0F1F40A3B1"
+              ],
+              "build_version": [
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27105.0"
+                    }
+                  ]
+                },
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27106.1"
+                    }
+                  ]
+                }
+              ],
+              "load_commands": [
+                {
+                  "command": "LC_SEGMENT_64",
+                  "segment": "__TEXT"
+                },
+                {
+                  "command": "LC_UUID"
+                },
+                {
+                  "command": "LC_BUILD_VERSION"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                },
+                {
+                  "command": "LC_LOAD_WEAK_DYLIB"
+                }
+              ],
+              "regions_changed": 18,
+              "regions": [
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    4200,
+                    4200
+                  ],
+                  "moved": false,
+                  "differing_bytes": 29,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__objc_const",
+                  "kind": "section",
+                  "size": [
+                    2352,
+                    2352
+                  ],
+                  "moved": false,
+                  "differing_bytes": 167,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__objc_data",
+                  "kind": "section",
+                  "size": [
+                    160,
+                    160
+                  ],
+                  "moved": false,
+                  "differing_bytes": 4,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__objc_selrefs",
+                  "kind": "section",
+                  "size": [
+                    416,
+                    416
+                  ],
+                  "moved": false,
+                  "differing_bytes": 64,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA_CONST,__const",
+                  "kind": "section",
+                  "size": [
+                    17728,
+                    17728
+                  ],
+                  "moved": false,
+                  "differing_bytes": 750,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA_CONST,__got",
+                  "kind": "section",
+                  "size": [
+                    3896,
+                    3896
+                  ],
+                  "moved": false,
+                  "differing_bytes": 18,
+                  "paths_only": false
+                },
+                {
+                  "name": "__LINKEDIT:dyld_exports_trie",
+                  "kind": "linkedit",
+                  "size": [
+                    4376,
+                    4376
+                  ],
+                  "moved": false,
+                  "differing_bytes": 201
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    1320,
+                    1320
+                  ],
+                  "moved": false,
+                  "differing_bytes": 28
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    9072,
+                    9072
+                  ],
+                  "moved": true,
+                  "differing_bytes": 928
+                },
+                {
+                  "name": "__TEXT,__constg_swiftt",
+                  "kind": "section",
+                  "size": [
+                    2512,
+                    2512
+                  ],
+                  "moved": true,
+                  "differing_bytes": 90
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    4616,
+                    4616
+                  ],
+                  "moved": true,
+                  "differing_bytes": 304
+                },
+                {
+                  "name": "__TEXT,__objc_methlist",
+                  "kind": "section",
+                  "size": [
+                    260,
+                    260
+                  ],
+                  "moved": true,
+                  "differing_bytes": 31
+                },
+                {
+                  "name": "__TEXT,__objc_stubs",
+                  "kind": "section",
+                  "size": [
+                    1024,
+                    1024
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    4332,
+                    4332
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6
+                },
+                {
+                  "name": "__TEXT,__swift5_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1
+                },
+                {
+                  "name": "__TEXT,__swift5_typeref",
+                  "kind": "section",
+                  "size": [
+                    2998,
+                    2998
+                  ],
+                  "moved": true,
+                  "differing_bytes": 265
+                },
+                {
+                  "name": "__TEXT,__text",
+                  "kind": "section",
+                  "size": [
+                    182236,
+                    182176
+                  ],
+                  "moved": false,
+                  "differing_bytes": 84705
+                },
+                {
+                  "name": "__TEXT,__unwind_info",
+                  "kind": "section",
+                  "size": [
+                    2968,
+                    2968
+                  ],
+                  "moved": true,
+                  "differing_bytes": 357
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            }
+          ],
+          "paths_differ": false
+        },
+        "path": "Contents/XPCServices/MenuBarCaptureService.xpc/Contents/MacOS/MenuBarCaptureService"
+      },
+      {
+        "kind": "info-plist",
+        "category": "info",
+        "details": {
+          "toolchain_keys": {
+            "BuildMachineOSBuild": [
+              "26A434",
+              "26B131"
+            ],
+            "DTPlatformBuild": [
+              "26B5091g",
+              "26B118"
+            ],
+            "DTSDKBuild": [
+              "26B5091g",
+              "26B118"
+            ],
+            "DTXcodeBuild": [
+              "27B5028f",
+              "27B52"
+            ]
+          },
+          "other_keys": {
+            "GitCommitSHA": [
+              "c5ec1337",
+              "c5ec133"
+            ]
+          }
+        },
+        "path": "Contents/XPCServices/MenuBarItemService.xpc/Contents/Info.plist"
+      },
+      {
+        "kind": "mach-o",
+        "category": "code",
+        "details": {
+          "archs": [
+            [
+              "x86_64",
+              "arm64"
+            ],
+            [
+              "x86_64",
+              "arm64"
+            ]
+          ],
+          "slices": [
+            {
+              "arch": "x86_64",
+              "identical": false,
+              "size": [
+                1022688,
+                1027712
+              ],
+              "uuid": [
+                "F6E13D1B-5625-386C-B1D0-7A8B7E2992EE",
+                "2928C710-CC6B-3C1D-8EC6-2F49ED13A118"
+              ],
+              "build_version": [
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27105.0"
+                    }
+                  ]
+                },
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27106.1"
+                    }
+                  ]
+                }
+              ],
+              "load_commands": [
+                {
+                  "kind": "structure",
+                  "only_a": [],
+                  "only_b": [],
+                  "count": [
+                    47,
+                    48
+                  ]
+                }
+              ],
+              "regions_changed": 35,
+              "regions": [
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    15064,
+                    15065
+                  ],
+                  "moved": true,
+                  "differing_bytes": 220
+                },
+                {
+                  "name": "__DATA,__objc_const",
+                  "kind": "section",
+                  "size": [
+                    3312,
+                    3312
+                  ],
+                  "moved": true,
+                  "differing_bytes": 377
+                },
+                {
+                  "name": "__DATA,__objc_data",
+                  "kind": "section",
+                  "size": [
+                    160,
+                    160
+                  ],
+                  "moved": true,
+                  "differing_bytes": 10
+                },
+                {
+                  "name": "__DATA,__objc_selrefs",
+                  "kind": "section",
+                  "size": [
+                    288,
+                    288
+                  ],
+                  "moved": true,
+                  "differing_bytes": 72
+                },
+                {
+                  "name": "__DATA,__s_async_hook",
+                  "only": "b"
+                },
+                {
+                  "name": "__DATA,__swift56_hooks",
+                  "only": "b"
+                },
+                {
+                  "name": "__DATA_CONST,__const",
+                  "kind": "section",
+                  "size": [
+                    26384,
+                    26400
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4348
+                },
+                {
+                  "name": "__DATA_CONST,__got",
+                  "kind": "section",
+                  "size": [
+                    7928,
+                    8032
+                  ],
+                  "moved": true,
+                  "differing_bytes": 212
+                },
+                {
+                  "name": "__DATA_CONST,__objc_classlist",
+                  "kind": "section",
+                  "size": [
+                    80,
+                    80
+                  ],
+                  "moved": true,
+                  "differing_bytes": 10
+                },
+                {
+                  "name": "__DATA_CONST,__objc_protolist",
+                  "kind": "section",
+                  "size": [
+                    48,
+                    48
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6
+                },
+                {
+                  "name": "__DATA_CONST,__objc_protorefs",
+                  "kind": "section",
+                  "size": [
+                    24,
+                    24
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3
+                },
+                {
+                  "name": "__LINKEDIT:data_in_code",
+                  "kind": "linkedit",
+                  "size": [
+                    1784,
+                    1784
+                  ],
+                  "moved": true,
+                  "differing_bytes": 388
+                },
+                {
+                  "name": "__LINKEDIT:dyld_chained_fixups",
+                  "kind": "linkedit",
+                  "size": [
+                    36624,
+                    36928
+                  ],
+                  "moved": true,
+                  "differing_bytes": 33790
+                },
+                {
+                  "name": "__LINKEDIT:dyld_exports_trie",
+                  "kind": "linkedit",
+                  "size": [
+                    52328,
+                    52328
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3358
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    5232,
+                    5288
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3623
+                },
+                {
+                  "name": "__LINKEDIT:indirect_symbols",
+                  "kind": "linkedit",
+                  "size": [
+                    6448,
+                    6552
+                  ],
+                  "moved": true,
+                  "differing_bytes": 720
+                },
+                {
+                  "name": "__LINKEDIT:string_table",
+                  "kind": "linkedit",
+                  "size": [
+                    6128,
+                    6384
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4102
+                },
+                {
+                  "name": "__LINKEDIT:symbol_table",
+                  "kind": "linkedit",
+                  "size": [
+                    4832,
+                    5040
+                  ],
+                  "moved": true,
+                  "differing_bytes": 639
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    29972,
+                    29972
+                  ],
+                  "moved": true,
+                  "differing_bytes": 7878
+                },
+                {
+                  "name": "__TEXT,__constg_swiftt",
+                  "kind": "section",
+                  "size": [
+                    8680,
+                    8680
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1408
+                },
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    11337,
+                    11539
+                  ],
+                  "moved": true,
+                  "differing_bytes": 202
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    6328,
+                    6432
+                  ],
+                  "moved": true,
+                  "differing_bytes": 424
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    3726,
+                    3804
+                  ],
+                  "moved": true,
+                  "differing_bytes": 989
+                },
+                {
+                  "name": "__TEXT,__swift5_assocty",
+                  "kind": "section",
+                  "size": [
+                    4936,
+                    4936
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1117
+                },
+                {
+                  "name": "__TEXT,__swift5_builtin",
+                  "kind": "section",
+                  "size": [
+                    240,
+                    240
+                  ],
+                  "moved": true,
+                  "differing_bytes": 23
+                },
+                {
+                  "name": "__TEXT,__swift5_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2
+                },
+                {
+                  "name": "__TEXT,__swift5_fieldmd",
+                  "kind": "section",
+                  "size": [
+                    9148,
+                    9148
+                  ],
+                  "moved": true,
+                  "differing_bytes": 717
+                },
+                {
+                  "name": "__TEXT,__swift5_mpenum",
+                  "kind": "section",
+                  "size": [
+                    16,
+                    16
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1
+                },
+                {
+                  "name": "__TEXT,__swift5_proto",
+                  "kind": "section",
+                  "size": [
+                    1228,
+                    1228
+                  ],
+                  "moved": true,
+                  "differing_bytes": 552
+                },
+                {
+                  "name": "__TEXT,__swift5_typeref",
+                  "kind": "section",
+                  "size": [
+                    10522,
+                    10522
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1985
+                },
+                {
+                  "name": "__TEXT,__swift_as_cont",
+                  "kind": "section",
+                  "size": [
+                    12,
+                    12
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6
+                },
+                {
+                  "name": "__TEXT,__swift_as_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4
+                },
+                {
+                  "name": "__TEXT,__swift_as_ret",
+                  "kind": "section",
+                  "size": [
+                    4,
+                    4
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2
+                },
+                {
+                  "name": "__TEXT,__text",
+                  "kind": "section",
+                  "size": [
+                    734720,
+                    739439
+                  ],
+                  "moved": true,
+                  "differing_bytes": 662817
+                },
+                {
+                  "name": "__TEXT,__unwind_info",
+                  "kind": "section",
+                  "size": [
+                    8408,
+                    8520
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4587
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            },
+            {
+              "arch": "arm64",
+              "identical": false,
+              "size": [
+                1043736,
+                1044656
+              ],
+              "uuid": [
+                "A0AB32F6-322C-3039-866B-60C5414FAB00",
+                "1C845B4D-30E5-31A0-8936-F8317AA6C4F4"
+              ],
+              "build_version": [
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27105.0"
+                    }
+                  ]
+                },
+                {
+                  "platform": "macOS",
+                  "minos": "26.0",
+                  "sdk": "27.2",
+                  "tools": [
+                    {
+                      "tool": "ld",
+                      "version": "27106.1"
+                    }
+                  ]
+                }
+              ],
+              "load_commands": [
+                {
+                  "kind": "structure",
+                  "only_a": [],
+                  "only_b": [],
+                  "count": [
+                    47,
+                    48
+                  ]
+                }
+              ],
+              "regions_changed": 35,
+              "regions": [
+                {
+                  "name": "__DATA,__data",
+                  "kind": "section",
+                  "size": [
+                    15064,
+                    15065
+                  ],
+                  "moved": false,
+                  "differing_bytes": 187
+                },
+                {
+                  "name": "__DATA,__objc_const",
+                  "kind": "section",
+                  "size": [
+                    2816,
+                    2816
+                  ],
+                  "moved": false,
+                  "differing_bytes": 274,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__objc_data",
+                  "kind": "section",
+                  "size": [
+                    160,
+                    160
+                  ],
+                  "moved": false,
+                  "differing_bytes": 7,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__objc_selrefs",
+                  "kind": "section",
+                  "size": [
+                    448,
+                    448
+                  ],
+                  "moved": false,
+                  "differing_bytes": 112,
+                  "paths_only": false
+                },
+                {
+                  "name": "__DATA,__s_async_hook",
+                  "only": "b"
+                },
+                {
+                  "name": "__DATA,__swift56_hooks",
+                  "only": "b"
+                },
+                {
+                  "name": "__DATA_CONST,__const",
+                  "kind": "section",
+                  "size": [
+                    36184,
+                    36200
+                  ],
+                  "moved": false,
+                  "differing_bytes": 5611
+                },
+                {
+                  "name": "__DATA_CONST,__got",
+                  "kind": "section",
+                  "size": [
+                    6768,
+                    6872
+                  ],
+                  "moved": true,
+                  "differing_bytes": 294
+                },
+                {
+                  "name": "__LINKEDIT:dyld_chained_fixups",
+                  "kind": "linkedit",
+                  "size": [
+                    36280,
+                    36584
+                  ],
+                  "moved": false,
+                  "differing_bytes": 33358
+                },
+                {
+                  "name": "__LINKEDIT:dyld_exports_trie",
+                  "kind": "linkedit",
+                  "size": [
+                    52352,
+                    52352
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3487
+                },
+                {
+                  "name": "__LINKEDIT:function_starts",
+                  "kind": "linkedit",
+                  "size": [
+                    5160,
+                    5208
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3093
+                },
+                {
+                  "name": "__LINKEDIT:indirect_symbols",
+                  "kind": "linkedit",
+                  "size": [
+                    5760,
+                    5864
+                  ],
+                  "moved": true,
+                  "differing_bytes": 670
+                },
+                {
+                  "name": "__LINKEDIT:string_table",
+                  "kind": "linkedit",
+                  "size": [
+                    5912,
+                    6168
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3911
+                },
+                {
+                  "name": "__LINKEDIT:symbol_table",
+                  "kind": "linkedit",
+                  "size": [
+                    4384,
+                    4592
+                  ],
+                  "moved": true,
+                  "differing_bytes": 592
+                },
+                {
+                  "name": "__TEXT,__const",
+                  "kind": "section",
+                  "size": [
+                    30488,
+                    30488
+                  ],
+                  "moved": true,
+                  "differing_bytes": 7789
+                },
+                {
+                  "name": "__TEXT,__constg_swiftt",
+                  "kind": "section",
+                  "size": [
+                    8680,
+                    8680
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1453
+                },
+                {
+                  "name": "__TEXT,__cstring",
+                  "kind": "section",
+                  "size": [
+                    11337,
+                    11539
+                  ],
+                  "moved": true,
+                  "differing_bytes": 202
+                },
+                {
+                  "name": "__TEXT,__eh_frame",
+                  "kind": "section",
+                  "size": [
+                    10652,
+                    10740
+                  ],
+                  "moved": true,
+                  "differing_bytes": 7882
+                },
+                {
+                  "name": "__TEXT,__objc_methlist",
+                  "kind": "section",
+                  "size": [
+                    260,
+                    260
+                  ],
+                  "moved": true,
+                  "differing_bytes": 72
+                },
+                {
+                  "name": "__TEXT,__objc_stubs",
+                  "kind": "section",
+                  "size": [
+                    1152,
+                    1152
+                  ],
+                  "moved": true,
+                  "differing_bytes": 108
+                },
+                {
+                  "name": "__TEXT,__stubs",
+                  "kind": "section",
+                  "size": [
+                    7128,
+                    7284
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1812
+                },
+                {
+                  "name": "__TEXT,__swift5_assocty",
+                  "kind": "section",
+                  "size": [
+                    4936,
+                    4936
+                  ],
+                  "moved": true,
+                  "differing_bytes": 1118
+                },
+                {
+                  "name": "__TEXT,__swift5_builtin",
+                  "kind": "section",
+                  "size": [
+                    240,
+                    240
+                  ],
+                  "moved": true,
+                  "differing_bytes": 14
+                },
+                {
+                  "name": "__TEXT,__swift5_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 3
+                },
+                {
+                  "name": "__TEXT,__swift5_fieldmd",
+                  "kind": "section",
+                  "size": [
+                    9148,
+                    9148
+                  ],
+                  "moved": true,
+                  "differing_bytes": 708
+                },
+                {
+                  "name": "__TEXT,__swift5_mpenum",
+                  "kind": "section",
+                  "size": [
+                    16,
+                    16
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2
+                },
+                {
+                  "name": "__TEXT,__swift5_proto",
+                  "kind": "section",
+                  "size": [
+                    1228,
+                    1228
+                  ],
+                  "moved": true,
+                  "differing_bytes": 562
+                },
+                {
+                  "name": "__TEXT,__swift5_protos",
+                  "kind": "section",
+                  "size": [
+                    16,
+                    16
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4
+                },
+                {
+                  "name": "__TEXT,__swift5_typeref",
+                  "kind": "section",
+                  "size": [
+                    10522,
+                    10522
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2015
+                },
+                {
+                  "name": "__TEXT,__swift5_types",
+                  "kind": "section",
+                  "size": [
+                    556,
+                    556
+                  ],
+                  "moved": true,
+                  "differing_bytes": 144
+                },
+                {
+                  "name": "__TEXT,__swift_as_cont",
+                  "kind": "section",
+                  "size": [
+                    12,
+                    12
+                  ],
+                  "moved": true,
+                  "differing_bytes": 6
+                },
+                {
+                  "name": "__TEXT,__swift_as_entry",
+                  "kind": "section",
+                  "size": [
+                    8,
+                    8
+                  ],
+                  "moved": true,
+                  "differing_bytes": 4
+                },
+                {
+                  "name": "__TEXT,__swift_as_ret",
+                  "kind": "section",
+                  "size": [
+                    4,
+                    4
+                  ],
+                  "moved": true,
+                  "differing_bytes": 2
+                },
+                {
+                  "name": "__TEXT,__text",
+                  "kind": "section",
+                  "size": [
+                    718916,
+                    723212
+                  ],
+                  "moved": true,
+                  "differing_bytes": 620041
+                },
+                {
+                  "name": "__TEXT,__unwind_info",
+                  "kind": "section",
+                  "size": [
+                    9608,
+                    9712
+                  ],
+                  "moved": true,
+                  "differing_bytes": 5453
+                }
+              ],
+              "paths": [
+                0,
+                0
+              ],
+              "paths_differ": false,
+              "metadata_only": false,
+              "paths_only": false
+            }
+          ],
+          "paths_differ": false
+        },
+        "path": "Contents/XPCServices/MenuBarItemService.xpc/Contents/MacOS/MenuBarItemService"
+      }
+    ],
+    "only_a": [],
+    "only_b": []
+  },
+  "verdict": "different"
+}

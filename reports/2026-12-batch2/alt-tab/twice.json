@@ -1,0 +1,2884 @@
+{
+  "tool": "rebild",
+  "command": "twice",
+  "source": "src/alt-tab-macos",
+  "scheme": null,
+  "builds": [
+    {
+      "tool": "rebild",
+      "command": "build",
+      "source": "src/alt-tab-macos",
+      "source_commit": "2a9cbbb5462fbd0a76bb3f5f50d71b357823d6ab",
+      "scheme": "Release",
+      "configuration": null,
+      "workdir": "/private/tmp/rebild",
+      "source_root": "/tmp/rebild/src/",
+      "sign": "adhoc",
+      "recipe": "reports/2026-12-batch2/recipes/alt-tab.json",
+      "action": "build",
+      "packages_pinned": true,
+      "packages_before": null,
+      "toolchain_checks": [
+        {
+          "command": "xcodebuild -version",
+          "expect": "Build version 27A9275",
+          "got": "Xcode 27.2\nBuild version 27B52",
+          "ok": false
+        }
+      ],
+      "xcodebuild": [
+        "xcodebuild",
+        "build",
+        "-project",
+        "/private/tmp/rebild/src/alt-tab-macos.xcodeproj",
+        "-scheme",
+        "Release",
+        "-destination",
+        "generic/platform=macOS",
+        "-derivedDataPath",
+        "/private/tmp/rebild/DerivedData",
+        "-onlyUsePackageVersionsFromResolvedFile",
+        "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+        "REBILD_HAS_=NO",
+        "REBILD_ID_NO=",
+        "REBILD_ID_YES=-",
+        "CODE_SIGN_STYLE=Manual",
+        "PROVISIONING_PROFILE_SPECIFIER=",
+        "PROVISIONING_PROFILE=",
+        "ARCHS=x86_64 arm64",
+        "ONLY_ACTIVE_ARCH=NO"
+      ],
+      "exit_code": 0,
+      "seconds": 75.8,
+      "log": "rebuild/xcodebuild.log",
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "packages": [
+        {
+          "identity": "appcenter",
+          "location": "/tmp/rebild/src/vendor/AppCenter",
+          "version": null,
+          "revision": null
+        },
+        {
+          "identity": "shortcutrecorder",
+          "location": "/tmp/rebild/src/vendor/ShortcutRecorder",
+          "version": null,
+          "revision": null
+        },
+        {
+          "identity": "sparkle",
+          "location": "/tmp/rebild/src/vendor/Sparkle",
+          "version": null,
+          "revision": null
+        }
+      ],
+      "started": "2026-12-02T08:18:46+0100",
+      "app": "rebuild/AltTab.app",
+      "label": "run 1 (reused)"
+    },
+    {
+      "tool": "rebild",
+      "command": "build",
+      "source": "src/alt-tab-macos",
+      "source_commit": "2a9cbbb5462fbd0a76bb3f5f50d71b357823d6ab",
+      "scheme": "Release",
+      "configuration": null,
+      "workdir": "/private/tmp/rebild",
+      "source_root": "/tmp/rebild/src/",
+      "sign": "adhoc",
+      "recipe": "reports/2026-12-batch2/recipes/alt-tab.json",
+      "action": "build",
+      "packages_pinned": true,
+      "packages_before": null,
+      "toolchain_checks": [
+        {
+          "command": "xcodebuild -version",
+          "expect": "Build version 27A9275",
+          "got": "Xcode 27.2\nBuild version 27B52",
+          "ok": false
+        }
+      ],
+      "xcodebuild": [
+        "xcodebuild",
+        "build",
+        "-project",
+        "/private/tmp/rebild/src/alt-tab-macos.xcodeproj",
+        "-scheme",
+        "Release",
+        "-destination",
+        "generic/platform=macOS",
+        "-derivedDataPath",
+        "/private/tmp/rebild/DerivedData",
+        "-onlyUsePackageVersionsFromResolvedFile",
+        "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+        "REBILD_HAS_=NO",
+        "REBILD_ID_NO=",
+        "REBILD_ID_YES=-",
+        "CODE_SIGN_STYLE=Manual",
+        "PROVISIONING_PROFILE_SPECIFIER=",
+        "PROVISIONING_PROFILE=",
+        "ARCHS=x86_64 arm64",
+        "ONLY_ACTIVE_ARCH=NO"
+      ],
+      "exit_code": 0,
+      "seconds": 70.4,
+      "log": "run2/xcodebuild.log",
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "packages": [
+        {
+          "identity": "appcenter",
+          "location": "/tmp/rebild/src/vendor/AppCenter",
+          "version": null,
+          "revision": null
+        },
+        {
+          "identity": "shortcutrecorder",
+          "location": "/tmp/rebild/src/vendor/ShortcutRecorder",
+          "version": null,
+          "revision": null
+        },
+        {
+          "identity": "sparkle",
+          "location": "/tmp/rebild/src/vendor/Sparkle",
+          "version": null,
+          "revision": null
+        }
+      ],
+      "started": "2026-12-02T08:21:49+0100",
+      "app": "run2/AltTab.app",
+      "label": "run 2, same path"
+    },
+    {
+      "tool": "rebild",
+      "command": "build",
+      "source": "src/alt-tab-macos",
+      "source_commit": "2a9cbbb5462fbd0a76bb3f5f50d71b357823d6ab",
+      "scheme": "Release",
+      "configuration": null,
+      "workdir": "/private/tmp/rebild-elsewhere/a/much/longer/path",
+      "source_root": "/tmp/rebild-elsewhere/a/much/longer/path/src/",
+      "sign": "adhoc",
+      "recipe": "reports/2026-12-batch2/recipes/alt-tab.json",
+      "action": "build",
+      "packages_pinned": true,
+      "packages_before": null,
+      "toolchain_checks": [
+        {
+          "command": "xcodebuild -version",
+          "expect": "Build version 27A9275",
+          "got": "Xcode 27.2\nBuild version 27B52",
+          "ok": false
+        }
+      ],
+      "xcodebuild": [
+        "xcodebuild",
+        "build",
+        "-project",
+        "/private/tmp/rebild-elsewhere/a/much/longer/path/src/alt-tab-macos.xcodeproj",
+        "-scheme",
+        "Release",
+        "-destination",
+        "generic/platform=macOS",
+        "-derivedDataPath",
+        "/private/tmp/rebild-elsewhere/a/much/longer/path/DerivedData",
+        "-onlyUsePackageVersionsFromResolvedFile",
+        "CODE_SIGN_IDENTITY=$(REBILD_ID_$(REBILD_HAS_$(inherited:identifier):default=YES))",
+        "REBILD_HAS_=NO",
+        "REBILD_ID_NO=",
+        "REBILD_ID_YES=-",
+        "CODE_SIGN_STYLE=Manual",
+        "PROVISIONING_PROFILE_SPECIFIER=",
+        "PROVISIONING_PROFILE=",
+        "ARCHS=x86_64 arm64",
+        "ONLY_ACTIVE_ARCH=NO"
+      ],
+      "exit_code": 0,
+      "seconds": 114.9,
+      "log": "run3/xcodebuild.log",
+      "toolchain": {
+        "Xcode": "27.2",
+        "DTXcodeBuild": "27B52",
+        "DTSDKBuild": "26B118",
+        "SDKVersion": "27.2",
+        "BuildMachineOSBuild": "26B131",
+        "macOS": "27.2.1",
+        "machine": "arm64"
+      },
+      "packages": [
+        {
+          "identity": "appcenter",
+          "location": "/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter",
+          "version": null,
+          "revision": null
+        },
+        {
+          "identity": "shortcutrecorder",
+          "location": "/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/ShortcutRecorder",
+          "version": null,
+          "revision": null
+        },
+        {
+          "identity": "sparkle",
+          "location": "/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/Sparkle",
+          "version": null,
+          "revision": null
+        }
+      ],
+      "started": "2026-12-02T08:23:01+0100",
+      "app": "run3/AltTab.app",
+      "label": "run 3, other path"
+    }
+  ],
+  "pairs": {
+    "same path (run 1 vs run 2)": {
+      "tool": "rebild",
+      "command": "compare",
+      "labels": [
+        "run1",
+        "run2"
+      ],
+      "a": {
+        "name": "AltTab.app",
+        "bundle_id": "com.lwouis.alt-tab-macos",
+        "version": null,
+        "build": null,
+        "minimum_os": "12.0",
+        "toolchain": {
+          "BuildMachineOSBuild": "26B131",
+          "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+          "DTPlatformBuild": "26B118",
+          "DTPlatformName": "macosx",
+          "DTPlatformVersion": "27.2",
+          "DTSDKBuild": "26B118",
+          "DTSDKName": "macosx27.2",
+          "DTXcode": "2720",
+          "DTXcodeBuild": "27B52"
+        },
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "com.lwouis.alt-tab-macos",
+          "signature": "adhoc",
+          "flags": "adhoc,runtime"
+        },
+        "gatekeeper": {
+          "codesign_verify": "valid",
+          "spctl": "rejected",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/AltTab",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "x86_64": "a1ce5e7324c0ef9ea66cee516a74f3f42637a40c",
+          "arm64": "1362b878b63eec99491acbc47f20764d2f6966b3"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "AC3B952C-25F5-3FDF-A8C6-E2AECFD7D162",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "12.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          },
+          {
+            "arch": "arm64",
+            "uuid": "B5F23A64-AF9A-3E14-B33D-4DB1EBEFF318",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "12.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "leaked_paths": {
+          "count": 47,
+          "roots": [
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/",
+            "/tmp/rebild/src/src/"
+          ],
+          "examples": [
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpCall.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpClient.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACAppCenterIngestion.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACHttpIngestion.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACOneCollectorIngestion.m"
+          ]
+        },
+        "all_build_paths": [
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpCall.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpClient.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACAppCenterIngestion.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACHttpIngestion.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACOneCollectorIngestion.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCSExtensions.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCommonSchemaLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACAbstractLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACCustomPropertiesLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACLogContainer.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/Util/MSACAppCenterUserDefaults.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACDBStorage.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACLogDBStorage.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACStorageBindableArray.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACCompression.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACEncrypter.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACKeychainUtil.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+File.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+PropertyValidation.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+StringFormatting.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACAppCenter.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACCustomProperties.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACServiceAbstract.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACWrapperLogger.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Model/MSACDevice.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/MSACWrapperExceptionManager.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAbstractErrorLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAppleErrorLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACBinary.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACHandledErrorLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACThread.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACApplicationForwarder.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACErrorLogFormatter.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/MSACCrashes.mm",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACErrorAttachmentLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACExceptionModel.m",
+          "/tmp/rebild/src/src/events/DockEvents.swift",
+          "/tmp/rebild/src/src/events/WindowServerEvents.swift",
+          "/tmp/rebild/src/src/switcher/state/Applications.swift",
+          "/tmp/rebild/src/src/switcher/state/Window.swift",
+          "/tmp/rebild/src/src/window-tracking/AxObserverRegistry.swift"
+        ],
+        "nested_bundles": [
+          {
+            "path": "Contents/Frameworks/CrashReporter.framework",
+            "kind": "framework"
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework",
+            "kind": "framework"
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app",
+            "kind": "app"
+          },
+          {
+            "path": "Contents/Resources/ShortcutRecorder_ShortcutRecorder.bundle",
+            "kind": "bundle"
+          }
+        ],
+        "macho_files": [
+          {
+            "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/AltTab",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "rebuild/AltTab.app",
+          "container": "app"
+        }
+      },
+      "b": {
+        "name": "AltTab.app",
+        "bundle_id": "com.lwouis.alt-tab-macos",
+        "version": null,
+        "build": null,
+        "minimum_os": "12.0",
+        "toolchain": {
+          "BuildMachineOSBuild": "26B131",
+          "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+          "DTPlatformBuild": "26B118",
+          "DTPlatformName": "macosx",
+          "DTPlatformVersion": "27.2",
+          "DTSDKBuild": "26B118",
+          "DTSDKName": "macosx27.2",
+          "DTXcode": "2720",
+          "DTXcodeBuild": "27B52"
+        },
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "com.lwouis.alt-tab-macos",
+          "signature": "adhoc",
+          "flags": "adhoc,runtime"
+        },
+        "gatekeeper": {
+          "codesign_verify": "valid",
+          "spctl": "rejected",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/AltTab",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "x86_64": "3eddcedbef0950c7cf0c776d2ca2a37197ff0bbb",
+          "arm64": "cce7be250962b040687c95be5fb57611a845f0ea"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "AC3B952C-25F5-3FDF-A8C6-E2AECFD7D162",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "12.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          },
+          {
+            "arch": "arm64",
+            "uuid": "B5F23A64-AF9A-3E14-B33D-4DB1EBEFF318",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "12.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "leaked_paths": {
+          "count": 47,
+          "roots": [
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/",
+            "/tmp/rebild/src/src/"
+          ],
+          "examples": [
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpCall.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpClient.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACAppCenterIngestion.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACHttpIngestion.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACOneCollectorIngestion.m"
+          ]
+        },
+        "all_build_paths": [
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpCall.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpClient.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACAppCenterIngestion.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACHttpIngestion.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACOneCollectorIngestion.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCSExtensions.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCommonSchemaLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACAbstractLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACCustomPropertiesLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACLogContainer.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/Util/MSACAppCenterUserDefaults.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACDBStorage.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACLogDBStorage.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACStorageBindableArray.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACCompression.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACEncrypter.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACKeychainUtil.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+File.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+PropertyValidation.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+StringFormatting.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACAppCenter.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACCustomProperties.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACServiceAbstract.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACWrapperLogger.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Model/MSACDevice.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/MSACWrapperExceptionManager.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAbstractErrorLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAppleErrorLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACBinary.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACHandledErrorLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACThread.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACApplicationForwarder.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACErrorLogFormatter.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/MSACCrashes.mm",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACErrorAttachmentLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACExceptionModel.m",
+          "/tmp/rebild/src/src/events/DockEvents.swift",
+          "/tmp/rebild/src/src/events/WindowServerEvents.swift",
+          "/tmp/rebild/src/src/switcher/state/Applications.swift",
+          "/tmp/rebild/src/src/switcher/state/Window.swift",
+          "/tmp/rebild/src/src/window-tracking/AxObserverRegistry.swift"
+        ],
+        "nested_bundles": [
+          {
+            "path": "Contents/Frameworks/CrashReporter.framework",
+            "kind": "framework"
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework",
+            "kind": "framework"
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app",
+            "kind": "app"
+          },
+          {
+            "path": "Contents/Resources/ShortcutRecorder_ShortcutRecorder.bundle",
+            "kind": "bundle"
+          }
+        ],
+        "macho_files": [
+          {
+            "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/AltTab",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "run2/AltTab.app",
+          "container": "app"
+        }
+      },
+      "normalization": {
+        "run1": {
+          "signatures_removed": 5,
+          "files_removed": [
+            "Contents/_CodeSignature/",
+            "Contents/Frameworks/CrashReporter.framework/Versions/A/_CodeSignature/",
+            "Contents/Frameworks/Sparkle.framework/Versions/A/_CodeSignature/",
+            "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/_CodeSignature/"
+          ],
+          "linkedit_vmsize_normalized": 4,
+          "universal_headers_normalized": 0,
+          "failures": []
+        },
+        "run2": {
+          "signatures_removed": 5,
+          "files_removed": [
+            "Contents/_CodeSignature/",
+            "Contents/Frameworks/CrashReporter.framework/Versions/A/_CodeSignature/",
+            "Contents/Frameworks/Sparkle.framework/Versions/A/_CodeSignature/",
+            "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/_CodeSignature/"
+          ],
+          "linkedit_vmsize_normalized": 4,
+          "universal_headers_normalized": 0,
+          "failures": []
+        }
+      },
+      "verdict": "different",
+      "causes": [
+        {
+          "id": "nibs",
+          "text": "1 compiled nibs differ in their object graph",
+          "evidence": {
+            "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/SUUpdatePermissionPrompt.nib": [
+              "            NSFrame -> (child)",
+              "            NSFrameSize -> (child)"
+            ]
+          }
+        }
+      ],
+      "signed_pages": {
+        "run1": {
+          "slices": 10,
+          "header_pages": 13,
+          "header_pages_matching": 0,
+          "other_pages": 1532,
+          "other_pages_matching": 1532,
+          "files": 5,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 17,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 16,
+              "other_pages_matching": 16,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 77,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 76,
+              "other_pages_matching": 76,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 20,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 19,
+              "other_pages_matching": 19,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 80,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 79,
+              "other_pages_matching": 79,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 43,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 42,
+              "other_pages_matching": 42,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 162,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 160,
+              "other_pages_matching": 160,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 8,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 7,
+              "other_pages_matching": 7,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 26,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 25,
+              "other_pages_matching": 25,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 208,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 207,
+              "other_pages_matching": 207,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/AltTab",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 904,
+              "header_pages": 3,
+              "header_pages_matching": 0,
+              "other_pages": 901,
+              "other_pages_matching": 901,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/AltTab",
+              "arch": "x86_64"
+            }
+          ]
+        },
+        "run2": {
+          "slices": 10,
+          "header_pages": 13,
+          "header_pages_matching": 0,
+          "other_pages": 1532,
+          "other_pages_matching": 1532,
+          "files": 5,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 17,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 16,
+              "other_pages_matching": 16,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 77,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 76,
+              "other_pages_matching": 76,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 20,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 19,
+              "other_pages_matching": 19,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 80,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 79,
+              "other_pages_matching": 79,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 43,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 42,
+              "other_pages_matching": 42,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 162,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 160,
+              "other_pages_matching": 160,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 8,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 7,
+              "other_pages_matching": 7,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 26,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 25,
+              "other_pages_matching": 25,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 208,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 207,
+              "other_pages_matching": 207,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/AltTab",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 904,
+              "header_pages": 3,
+              "header_pages_matching": 0,
+              "other_pages": 901,
+              "other_pages_matching": 901,
+              "first_mismatch": null,
+              "path": "Contents/MacOS/AltTab",
+              "arch": "x86_64"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "files": 134,
+        "identical": 133,
+        "different": 1,
+        "only_a": 0,
+        "only_b": 0,
+        "macho_files": 5,
+        "macho_different": 0,
+        "by_category": {
+          "resource": 1
+        },
+        "macho_bytes": {
+          "slices_compared": 0,
+          "slices_of_another_size": 0,
+          "total": 0,
+          "uuid": 0,
+          "build-version": 0,
+          "build-path": 0,
+          "other": 0
+        },
+        "other_files_by_category": {
+          "resource": 1
+        }
+      },
+      "components": [
+        {
+          "component": "(app)",
+          "files": 69,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Frameworks/CrashReporter.framework",
+          "files": 5,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Frameworks/Sparkle.framework",
+          "files": 33,
+          "different": 1,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "different"
+        },
+        {
+          "component": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app",
+          "files": 4,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Resources/ShortcutRecorder_ShortcutRecorder.bundle",
+          "files": 23,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        }
+      ],
+      "files": [
+        {
+          "kind": "nib",
+          "category": "resource",
+          "details": {
+            "same_graph": false,
+            "same_after_masking_uuids": false,
+            "objects": [
+              485,
+              485
+            ],
+            "first_difference": [
+              "            NSFrame -> (child)",
+              "            NSFrameSize -> (child)"
+            ],
+            "hints": []
+          },
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/SUUpdatePermissionPrompt.nib"
+        }
+      ],
+      "only_a": [],
+      "only_b": []
+    },
+    "other path (run 1 vs run 3)": {
+      "tool": "rebild",
+      "command": "compare",
+      "labels": [
+        "run1",
+        "run3"
+      ],
+      "a": {
+        "name": "AltTab.app",
+        "bundle_id": "com.lwouis.alt-tab-macos",
+        "version": null,
+        "build": null,
+        "minimum_os": "12.0",
+        "toolchain": {
+          "BuildMachineOSBuild": "26B131",
+          "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+          "DTPlatformBuild": "26B118",
+          "DTPlatformName": "macosx",
+          "DTPlatformVersion": "27.2",
+          "DTSDKBuild": "26B118",
+          "DTSDKName": "macosx27.2",
+          "DTXcode": "2720",
+          "DTXcodeBuild": "27B52"
+        },
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "com.lwouis.alt-tab-macos",
+          "signature": "adhoc",
+          "flags": "adhoc,runtime"
+        },
+        "gatekeeper": {
+          "codesign_verify": "valid",
+          "spctl": "rejected",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/AltTab",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "x86_64": "a1ce5e7324c0ef9ea66cee516a74f3f42637a40c",
+          "arm64": "1362b878b63eec99491acbc47f20764d2f6966b3"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "AC3B952C-25F5-3FDF-A8C6-E2AECFD7D162",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "12.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          },
+          {
+            "arch": "arm64",
+            "uuid": "B5F23A64-AF9A-3E14-B33D-4DB1EBEFF318",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "12.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "leaked_paths": {
+          "count": 47,
+          "roots": [
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/",
+            "/tmp/rebild/src/src/"
+          ],
+          "examples": [
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpCall.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpClient.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACAppCenterIngestion.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACHttpIngestion.m",
+            "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACOneCollectorIngestion.m"
+          ]
+        },
+        "all_build_paths": [
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpCall.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpClient.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACAppCenterIngestion.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACHttpIngestion.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACOneCollectorIngestion.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCSExtensions.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCommonSchemaLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACAbstractLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACCustomPropertiesLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACLogContainer.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/Util/MSACAppCenterUserDefaults.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACDBStorage.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACLogDBStorage.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACStorageBindableArray.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACCompression.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACEncrypter.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACKeychainUtil.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+File.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+PropertyValidation.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+StringFormatting.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACAppCenter.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACCustomProperties.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACServiceAbstract.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/MSACWrapperLogger.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenter/Model/MSACDevice.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/MSACWrapperExceptionManager.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAbstractErrorLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAppleErrorLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACBinary.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACHandledErrorLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACThread.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACApplicationForwarder.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACErrorLogFormatter.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/MSACCrashes.mm",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACErrorAttachmentLog.m",
+          "/private/tmp/rebild/src/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACExceptionModel.m",
+          "/tmp/rebild/src/src/events/DockEvents.swift",
+          "/tmp/rebild/src/src/events/WindowServerEvents.swift",
+          "/tmp/rebild/src/src/switcher/state/Applications.swift",
+          "/tmp/rebild/src/src/switcher/state/Window.swift",
+          "/tmp/rebild/src/src/window-tracking/AxObserverRegistry.swift"
+        ],
+        "nested_bundles": [
+          {
+            "path": "Contents/Frameworks/CrashReporter.framework",
+            "kind": "framework"
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework",
+            "kind": "framework"
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app",
+            "kind": "app"
+          },
+          {
+            "path": "Contents/Resources/ShortcutRecorder_ShortcutRecorder.bundle",
+            "kind": "bundle"
+          }
+        ],
+        "macho_files": [
+          {
+            "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/AltTab",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "rebuild/AltTab.app",
+          "container": "app"
+        }
+      },
+      "b": {
+        "name": "AltTab.app",
+        "bundle_id": "com.lwouis.alt-tab-macos",
+        "version": null,
+        "build": null,
+        "minimum_os": "12.0",
+        "toolchain": {
+          "BuildMachineOSBuild": "26B131",
+          "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+          "DTPlatformBuild": "26B118",
+          "DTPlatformName": "macosx",
+          "DTPlatformVersion": "27.2",
+          "DTSDKBuild": "26B118",
+          "DTSDKName": "macosx27.2",
+          "DTXcode": "2720",
+          "DTXcodeBuild": "27B52"
+        },
+        "notarization_ticket": false,
+        "signature": {
+          "signed": true,
+          "team": "not set",
+          "identifier": "com.lwouis.alt-tab-macos",
+          "signature": "adhoc",
+          "flags": "adhoc,runtime"
+        },
+        "gatekeeper": {
+          "codesign_verify": "valid",
+          "spctl": "rejected",
+          "stapler": "no valid stapled ticket"
+        },
+        "executable": "Contents/MacOS/AltTab",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ],
+        "cdhash": {
+          "x86_64": "6503109457b965b9c53a09d3a2acd4c651066fc0",
+          "arm64": "77225ee60c53549b72bb621ab1471b2a74811b9c"
+        },
+        "slices": [
+          {
+            "arch": "x86_64",
+            "uuid": "C24EA901-1688-32A8-A00F-2FCD2CDA23F2",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "12.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          },
+          {
+            "arch": "arm64",
+            "uuid": "021DDE18-AB8D-3269-8BE1-6E95992BA0BC",
+            "build_version": {
+              "platform": "macOS",
+              "minos": "12.0",
+              "sdk": "27.2",
+              "tools": [
+                {
+                  "tool": "ld",
+                  "version": "27106.1"
+                }
+              ]
+            },
+            "signed": true
+          }
+        ],
+        "leaked_paths": {
+          "count": 47,
+          "roots": [
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/",
+            "/tmp/rebild-elsewhere/a/much/longer/path/src/src/"
+          ],
+          "examples": [
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m",
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpCall.m",
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpClient.m",
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACAppCenterIngestion.m",
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACHttpIngestion.m",
+            "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACOneCollectorIngestion.m"
+          ]
+        },
+        "all_build_paths": [
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACChannelUnitDefault.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Channel/MSACOneCollectorChannelDelegate.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/Session/MSACSessionContext.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Context/UserId/MSACUserIdContext.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/DelegateForwarder/MSACDelegateForwarder.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpCall.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/HttpClient/MSACHttpClient.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACAppCenterIngestion.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACHttpIngestion.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Ingestion/MSACOneCollectorIngestion.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCSExtensions.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/CommonSchema/MSACCommonSchemaLog.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACAbstractLog.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACCustomPropertiesLog.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/MSACLogContainer.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Model/Util/MSACAppCenterUserDefaults.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACDBStorage.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACLogDBStorage.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Storage/MSACStorageBindableArray.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACCompression.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACEncrypter.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACKeychainUtil.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+File.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+PropertyValidation.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility+StringFormatting.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Internals/Util/MSACUtility.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/MSACAppCenter.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/MSACCustomProperties.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/MSACServiceAbstract.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/MSACWrapperLogger.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenter/Model/MSACDevice.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/MSACWrapperExceptionManager.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAbstractErrorLog.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACAppleErrorLog.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACBinary.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACHandledErrorLog.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Model/MSACThread.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACApplicationForwarder.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Internals/Util/MSACErrorLogFormatter.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/MSACCrashes.mm",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACErrorAttachmentLog.m",
+          "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/AppCenterCrashes/Model/MSACExceptionModel.m",
+          "/tmp/rebild-elsewhere/a/much/longer/path/src/src/events/DockEvents.swift",
+          "/tmp/rebild-elsewhere/a/much/longer/path/src/src/events/WindowServerEvents.swift",
+          "/tmp/rebild-elsewhere/a/much/longer/path/src/src/switcher/state/Applications.swift",
+          "/tmp/rebild-elsewhere/a/much/longer/path/src/src/switcher/state/Window.swift",
+          "/tmp/rebild-elsewhere/a/much/longer/path/src/src/window-tracking/AxObserverRegistry.swift"
+        ],
+        "nested_bundles": [
+          {
+            "path": "Contents/Frameworks/CrashReporter.framework",
+            "kind": "framework"
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework",
+            "kind": "framework"
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app",
+            "kind": "app"
+          },
+          {
+            "path": "Contents/Resources/ShortcutRecorder_ShortcutRecorder.bundle",
+            "kind": "bundle"
+          }
+        ],
+        "macho_files": [
+          {
+            "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          },
+          {
+            "path": "Contents/MacOS/AltTab",
+            "kind": "mach-o",
+            "archs": [
+              "x86_64",
+              "arm64"
+            ]
+          }
+        ],
+        "input": {
+          "path": "run3/AltTab.app",
+          "container": "app"
+        }
+      },
+      "normalization": {
+        "run1": {
+          "signatures_removed": 5,
+          "files_removed": [
+            "Contents/_CodeSignature/",
+            "Contents/Frameworks/CrashReporter.framework/Versions/A/_CodeSignature/",
+            "Contents/Frameworks/Sparkle.framework/Versions/A/_CodeSignature/",
+            "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/_CodeSignature/"
+          ],
+          "linkedit_vmsize_normalized": 4,
+          "universal_headers_normalized": 0,
+          "failures": []
+        },
+        "run3": {
+          "signatures_removed": 5,
+          "files_removed": [
+            "Contents/_CodeSignature/",
+            "Contents/Frameworks/CrashReporter.framework/Versions/A/_CodeSignature/",
+            "Contents/Frameworks/Sparkle.framework/Versions/A/_CodeSignature/",
+            "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/_CodeSignature/"
+          ],
+          "linkedit_vmsize_normalized": 4,
+          "universal_headers_normalized": 0,
+          "failures": []
+        }
+      },
+      "verdict": "different",
+      "causes": [
+        {
+          "id": "build-path",
+          "text": "Absolute build paths are embedded in the binaries and differ",
+          "evidence": {
+            "roots_a": [
+              "/private/tmp/rebild/src/vendor/AppCenter/Sources/",
+              "/tmp/rebild/src/src/"
+            ],
+            "roots_b": [
+              "/private/tmp/rebild-elsewhere/a/much/longer/path/src/vendor/AppCenter/Sources/",
+              "/tmp/rebild-elsewhere/a/much/longer/path/src/src/"
+            ],
+            "files_with_paths": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "id": "code",
+          "text": "1 Mach-O files differ in content (1 of them also embed different paths)",
+          "evidence": {
+            "Contents/MacOS/AltTab": [
+              "__DATA,__data",
+              "__DATA,__objc_classrefs",
+              "__DATA,__objc_const",
+              "__DATA,__objc_data",
+              "__DATA,__objc_protorefs",
+              "__DATA,__objc_selrefs",
+              "__DATA,__objc_superrefs",
+              "__DATA,__s_async_hook",
+              "__DATA_CONST,__cfstring",
+              "__DATA_CONST,__const",
+              "__DATA_CONST,__got",
+              "__DATA_CONST,__objc_arraydata"
+            ]
+          }
+        },
+        {
+          "id": "macho-metadata",
+          "text": "Mach-O files that differ only in UUID or build version load commands",
+          "evidence": [
+            "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle"
+          ]
+        },
+        {
+          "id": "nibs",
+          "text": "1 compiled nibs differ in their object graph",
+          "evidence": {
+            "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/SUUpdatePermissionPrompt.nib": [
+              "            NSFrame -> (child)",
+              "            NSFrameSize -> (child)"
+            ]
+          }
+        }
+      ],
+      "signed_pages": {
+        "run1": {
+          "slices": 10,
+          "header_pages": 13,
+          "header_pages_matching": 0,
+          "other_pages": 1532,
+          "other_pages_matching": 472,
+          "files": 5,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 17,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 16,
+              "other_pages_matching": 16,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 77,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 76,
+              "other_pages_matching": 76,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 20,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 19,
+              "other_pages_matching": 19,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 80,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 79,
+              "other_pages_matching": 79,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 43,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 42,
+              "other_pages_matching": 42,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 162,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 160,
+              "other_pages_matching": 160,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 8,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 7,
+              "other_pages_matching": 7,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 26,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 25,
+              "other_pages_matching": 25,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 208,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 207,
+              "other_pages_matching": 3,
+              "first_mismatch": 1,
+              "path": "Contents/MacOS/AltTab",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 904,
+              "header_pages": 3,
+              "header_pages_matching": 0,
+              "other_pages": 901,
+              "other_pages_matching": 45,
+              "first_mismatch": 3,
+              "path": "Contents/MacOS/AltTab",
+              "arch": "x86_64"
+            }
+          ]
+        },
+        "run3": {
+          "slices": 10,
+          "header_pages": 13,
+          "header_pages_matching": 0,
+          "other_pages": 1534,
+          "other_pages_matching": 472,
+          "files": 5,
+          "per_slice": [
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 17,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 16,
+              "other_pages_matching": 16,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 77,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 76,
+              "other_pages_matching": 76,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/CrashReporter.framework/Versions/A/CrashReporter",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 20,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 19,
+              "other_pages_matching": 19,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 80,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 79,
+              "other_pages_matching": 79,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Autoupdate",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 43,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 42,
+              "other_pages_matching": 42,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 162,
+              "header_pages": 2,
+              "header_pages_matching": 0,
+              "other_pages": 160,
+              "other_pages_matching": 160,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 8,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 7,
+              "other_pages_matching": 7,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 26,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 25,
+              "other_pages_matching": 25,
+              "first_mismatch": null,
+              "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app/Contents/MacOS/Updater",
+              "arch": "x86_64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 16384,
+              "pages": 209,
+              "header_pages": 1,
+              "header_pages_matching": 0,
+              "other_pages": 208,
+              "other_pages_matching": 3,
+              "first_mismatch": 1,
+              "path": "Contents/MacOS/AltTab",
+              "arch": "arm64"
+            },
+            {
+              "hash": "sha256",
+              "page_size": 4096,
+              "pages": 905,
+              "header_pages": 3,
+              "header_pages_matching": 0,
+              "other_pages": 902,
+              "other_pages_matching": 45,
+              "first_mismatch": 3,
+              "path": "Contents/MacOS/AltTab",
+              "arch": "x86_64"
+            }
+          ]
+        }
+      },
+      "summary": {
+        "files": 134,
+        "identical": 131,
+        "different": 3,
+        "only_a": 0,
+        "only_b": 0,
+        "macho_files": 5,
+        "macho_different": 2,
+        "by_category": {
+          "code": 1,
+          "metadata": 1,
+          "resource": 1
+        },
+        "macho_bytes": {
+          "slices_compared": 2,
+          "slices_of_another_size": 2,
+          "total": 32,
+          "uuid": 32,
+          "build-version": 0,
+          "build-path": 0,
+          "other": 0
+        },
+        "other_files_by_category": {
+          "resource": 1
+        }
+      },
+      "components": [
+        {
+          "component": "(app)",
+          "files": 69,
+          "different": 1,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "different"
+        },
+        {
+          "component": "Contents/Frameworks/CrashReporter.framework",
+          "files": 5,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Frameworks/Sparkle.framework",
+          "files": 33,
+          "different": 2,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "different"
+        },
+        {
+          "component": "Contents/Frameworks/Sparkle.framework/Versions/A/Updater.app",
+          "files": 4,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        },
+        {
+          "component": "Contents/Resources/ShortcutRecorder_ShortcutRecorder.bundle",
+          "files": 23,
+          "different": 0,
+          "only_a": 0,
+          "only_b": 0,
+          "verdict": "identical"
+        }
+      ],
+      "files": [
+        {
+          "kind": "nib",
+          "category": "resource",
+          "details": {
+            "same_graph": false,
+            "same_after_masking_uuids": false,
+            "objects": [
+              485,
+              485
+            ],
+            "first_difference": [
+              "            NSFrame -> (child)",
+              "            NSFrameSize -> (child)"
+            ],
+            "hints": []
+          },
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Resources/SUUpdatePermissionPrompt.nib"
+        },
+        {
+          "kind": "mach-o",
+          "category": "metadata",
+          "details": {
+            "archs": [
+              [
+                "x86_64",
+                "arm64"
+              ],
+              [
+                "x86_64",
+                "arm64"
+              ]
+            ],
+            "slices": [
+              {
+                "arch": "x86_64",
+                "identical": false,
+                "size": [
+                  662904,
+                  662904
+                ],
+                "uuid": [
+                  "AE796624-DD34-3F0B-B413-1A6C7DDF2C0A",
+                  "FC53BB2C-FE0F-305D-8CBF-0956116C5718"
+                ],
+                "bytes": {
+                  "total": 16,
+                  "uuid": 16,
+                  "build-version": 0,
+                  "build-path": 0,
+                  "other": 0
+                },
+                "load_commands": [
+                  {
+                    "command": "LC_UUID"
+                  }
+                ],
+                "regions_changed": 0,
+                "regions": [],
+                "paths": [
+                  0,
+                  0
+                ],
+                "paths_differ": false,
+                "metadata_only": true,
+                "paths_only": false
+              },
+              {
+                "arch": "arm64",
+                "identical": false,
+                "size": [
+                  702960,
+                  702960
+                ],
+                "uuid": [
+                  "1ED3C5EF-ED8D-3E3A-A40C-8E8FB756C14B",
+                  "A23106AB-38F7-3817-9016-C571B98B6497"
+                ],
+                "bytes": {
+                  "total": 16,
+                  "uuid": 16,
+                  "build-version": 0,
+                  "build-path": 0,
+                  "other": 0
+                },
+                "load_commands": [
+                  {
+                    "command": "LC_UUID"
+                  }
+                ],
+                "regions_changed": 0,
+                "regions": [],
+                "paths": [
+                  0,
+                  0
+                ],
+                "paths_differ": false,
+                "metadata_only": true,
+                "paths_only": false
+              }
+            ],
+            "paths_differ": false
+          },
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/A/Sparkle"
+        },
+        {
+          "kind": "mach-o",
+          "category": "code",
+          "details": {
+            "archs": [
+              [
+                "x86_64",
+                "arm64"
+              ],
+              [
+                "x86_64",
+                "arm64"
+              ]
+            ],
+            "slices": [
+              {
+                "arch": "x86_64",
+                "identical": false,
+                "size": [
+                  3700200,
+                  3704296
+                ],
+                "uuid": [
+                  "AC3B952C-25F5-3FDF-A8C6-E2AECFD7D162",
+                  "C24EA901-1688-32A8-A00F-2FCD2CDA23F2"
+                ],
+                "bytes": null,
+                "load_commands": [
+                  {
+                    "command": "LC_SEGMENT_64",
+                    "segment": "__TEXT"
+                  },
+                  {
+                    "command": "LC_SEGMENT_64",
+                    "segment": "__DATA_CONST"
+                  },
+                  {
+                    "command": "LC_SEGMENT_64",
+                    "segment": "__DATA"
+                  },
+                  {
+                    "command": "LC_SEGMENT_64",
+                    "segment": "__LINKEDIT"
+                  },
+                  {
+                    "command": "LC_DYLD_INFO_ONLY"
+                  },
+                  {
+                    "command": "LC_SYMTAB"
+                  },
+                  {
+                    "command": "LC_DYSYMTAB"
+                  },
+                  {
+                    "command": "LC_UUID"
+                  },
+                  {
+                    "command": "LC_FUNCTION_STARTS"
+                  },
+                  {
+                    "command": "LC_DATA_IN_CODE"
+                  }
+                ],
+                "regions_changed": 35,
+                "regions": [
+                  {
+                    "name": "__DATA,__data",
+                    "kind": "section",
+                    "size": [
+                      60224,
+                      60224
+                    ],
+                    "moved": true,
+                    "differing_bytes": 1275
+                  },
+                  {
+                    "name": "__DATA,__objc_classrefs",
+                    "kind": "section",
+                    "size": [
+                      2136,
+                      2136
+                    ],
+                    "moved": true,
+                    "differing_bytes": 107
+                  },
+                  {
+                    "name": "__DATA,__objc_const",
+                    "kind": "section",
+                    "size": [
+                      146560,
+                      146560
+                    ],
+                    "moved": true,
+                    "differing_bytes": 2914
+                  },
+                  {
+                    "name": "__DATA,__objc_data",
+                    "kind": "section",
+                    "size": [
+                      65224,
+                      65224
+                    ],
+                    "moved": true,
+                    "differing_bytes": 2453
+                  },
+                  {
+                    "name": "__DATA,__objc_protorefs",
+                    "kind": "section",
+                    "size": [
+                      176,
+                      176
+                    ],
+                    "moved": true,
+                    "differing_bytes": 22
+                  },
+                  {
+                    "name": "__DATA,__objc_superrefs",
+                    "kind": "section",
+                    "size": [
+                      696,
+                      696
+                    ],
+                    "moved": true,
+                    "differing_bytes": 87
+                  },
+                  {
+                    "name": "__DATA_CONST,__cfstring",
+                    "kind": "section",
+                    "size": [
+                      29632,
+                      29632
+                    ],
+                    "moved": true,
+                    "differing_bytes": 1842
+                  },
+                  {
+                    "name": "__DATA_CONST,__const",
+                    "kind": "section",
+                    "size": [
+                      79960,
+                      79960
+                    ],
+                    "moved": true,
+                    "differing_bytes": 3242
+                  },
+                  {
+                    "name": "__DATA_CONST,__got",
+                    "kind": "section",
+                    "size": [
+                      5072,
+                      5072
+                    ],
+                    "moved": true,
+                    "differing_bytes": 6
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_arraydata",
+                    "kind": "section",
+                    "size": [
+                      1184,
+                      1184
+                    ],
+                    "moved": true,
+                    "differing_bytes": 148
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_arrayobj",
+                    "kind": "section",
+                    "size": [
+                      288,
+                      288
+                    ],
+                    "moved": true,
+                    "differing_bytes": 12
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_catlist",
+                    "kind": "section",
+                    "size": [
+                      24,
+                      24
+                    ],
+                    "moved": true,
+                    "differing_bytes": 3
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_classlist",
+                    "kind": "section",
+                    "size": [
+                      2664,
+                      2664
+                    ],
+                    "moved": true,
+                    "differing_bytes": 355
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_dictobj",
+                    "kind": "section",
+                    "size": [
+                      40,
+                      40
+                    ],
+                    "moved": true,
+                    "differing_bytes": 2
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_intobj",
+                    "kind": "section",
+                    "size": [
+                      3312,
+                      3312
+                    ],
+                    "moved": true,
+                    "differing_bytes": 276
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_nlclslist",
+                    "kind": "section",
+                    "size": [
+                      32,
+                      32
+                    ],
+                    "moved": true,
+                    "differing_bytes": 4
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_protolist",
+                    "kind": "section",
+                    "size": [
+                      488,
+                      488
+                    ],
+                    "moved": true,
+                    "differing_bytes": 61
+                  },
+                  {
+                    "name": "__LINKEDIT:data_in_code",
+                    "kind": "linkedit",
+                    "size": [
+                      1032,
+                      1032
+                    ],
+                    "moved": true,
+                    "differing_bytes": 116
+                  },
+                  {
+                    "name": "__LINKEDIT:export_info",
+                    "kind": "linkedit",
+                    "size": [
+                      7968,
+                      7968
+                    ],
+                    "moved": true,
+                    "differing_bytes": 279
+                  },
+                  {
+                    "name": "__LINKEDIT:function_starts",
+                    "kind": "linkedit",
+                    "size": [
+                      17344,
+                      17344
+                    ],
+                    "moved": true,
+                    "differing_bytes": 8970
+                  },
+                  {
+                    "name": "__LINKEDIT:symbol_table",
+                    "kind": "linkedit",
+                    "size": [
+                      25344,
+                      25344
+                    ],
+                    "moved": true,
+                    "differing_bytes": 6
+                  },
+                  {
+                    "name": "__TEXT,__const",
+                    "kind": "section",
+                    "size": [
+                      53552,
+                      53552
+                    ],
+                    "moved": false,
+                    "differing_bytes": 2556,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__constg_swiftt",
+                    "kind": "section",
+                    "size": [
+                      33460,
+                      33460
+                    ],
+                    "moved": false,
+                    "differing_bytes": 1113,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__cstring",
+                    "kind": "section",
+                    "size": [
+                      73221,
+                      74599
+                    ],
+                    "moved": false,
+                    "differing_bytes": 66132
+                  },
+                  {
+                    "name": "__TEXT,__eh_frame",
+                    "kind": "section",
+                    "size": [
+                      10808,
+                      10808
+                    ],
+                    "moved": true,
+                    "differing_bytes": 550
+                  },
+                  {
+                    "name": "__TEXT,__gcc_except_tab",
+                    "kind": "section",
+                    "size": [
+                      11068,
+                      11068
+                    ],
+                    "moved": true,
+                    "differing_bytes": 28
+                  },
+                  {
+                    "name": "__TEXT,__stub_helper",
+                    "kind": "section",
+                    "size": [
+                      11246,
+                      11246
+                    ],
+                    "moved": false,
+                    "differing_bytes": 2,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__stubs",
+                    "kind": "section",
+                    "size": [
+                      5628,
+                      5628
+                    ],
+                    "moved": false,
+                    "differing_bytes": 938,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__swift5_mpenum",
+                    "kind": "section",
+                    "size": [
+                      160,
+                      160
+                    ],
+                    "moved": true,
+                    "differing_bytes": 20
+                  },
+                  {
+                    "name": "__TEXT,__swift5_proto",
+                    "kind": "section",
+                    "size": [
+                      1976,
+                      1976
+                    ],
+                    "moved": true,
+                    "differing_bytes": 992
+                  },
+                  {
+                    "name": "__TEXT,__swift5_protos",
+                    "kind": "section",
+                    "size": [
+                      36,
+                      36
+                    ],
+                    "moved": true,
+                    "differing_bytes": 18
+                  },
+                  {
+                    "name": "__TEXT,__swift5_typeref",
+                    "kind": "section",
+                    "size": [
+                      21873,
+                      21873
+                    ],
+                    "moved": false,
+                    "differing_bytes": 1178,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__swift5_types",
+                    "kind": "section",
+                    "size": [
+                      1928,
+                      1928
+                    ],
+                    "moved": true,
+                    "differing_bytes": 988
+                  },
+                  {
+                    "name": "__TEXT,__text",
+                    "kind": "section",
+                    "size": [
+                      2607711,
+                      2607711
+                    ],
+                    "moved": false,
+                    "differing_bytes": 1614781,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__unwind_info",
+                    "kind": "section",
+                    "size": [
+                      29352,
+                      29344
+                    ],
+                    "moved": true,
+                    "differing_bytes": 5856
+                  }
+                ],
+                "paths": [
+                  47,
+                  47
+                ],
+                "paths_differ": true,
+                "metadata_only": false,
+                "paths_only": false
+              },
+              {
+                "arch": "arm64",
+                "identical": false,
+                "size": [
+                  3403128,
+                  3419512
+                ],
+                "uuid": [
+                  "B5F23A64-AF9A-3E14-B33D-4DB1EBEFF318",
+                  "021DDE18-AB8D-3269-8BE1-6E95992BA0BC"
+                ],
+                "bytes": null,
+                "load_commands": [
+                  {
+                    "command": "LC_SEGMENT_64",
+                    "segment": "__TEXT"
+                  },
+                  {
+                    "command": "LC_SEGMENT_64",
+                    "segment": "__DATA_CONST"
+                  },
+                  {
+                    "command": "LC_SEGMENT_64",
+                    "segment": "__DATA"
+                  },
+                  {
+                    "command": "LC_SEGMENT_64",
+                    "segment": "__LINKEDIT"
+                  },
+                  {
+                    "command": "LC_DYLD_CHAINED_FIXUPS"
+                  },
+                  {
+                    "command": "LC_DYLD_EXPORTS_TRIE"
+                  },
+                  {
+                    "command": "LC_SYMTAB"
+                  },
+                  {
+                    "command": "LC_DYSYMTAB"
+                  },
+                  {
+                    "command": "LC_UUID"
+                  },
+                  {
+                    "command": "LC_FUNCTION_STARTS"
+                  },
+                  {
+                    "command": "LC_DATA_IN_CODE"
+                  }
+                ],
+                "regions_changed": 38,
+                "regions": [
+                  {
+                    "name": "__DATA,__data",
+                    "kind": "section",
+                    "size": [
+                      60217,
+                      60217
+                    ],
+                    "moved": true,
+                    "differing_bytes": 1138
+                  },
+                  {
+                    "name": "__DATA,__objc_classrefs",
+                    "kind": "section",
+                    "size": [
+                      2136,
+                      2136
+                    ],
+                    "moved": true,
+                    "differing_bytes": 107
+                  },
+                  {
+                    "name": "__DATA,__objc_const",
+                    "kind": "section",
+                    "size": [
+                      95328,
+                      95328
+                    ],
+                    "moved": true,
+                    "differing_bytes": 7756
+                  },
+                  {
+                    "name": "__DATA,__objc_data",
+                    "kind": "section",
+                    "size": [
+                      40736,
+                      40736
+                    ],
+                    "moved": true,
+                    "differing_bytes": 1687
+                  },
+                  {
+                    "name": "__DATA,__objc_protorefs",
+                    "kind": "section",
+                    "size": [
+                      176,
+                      176
+                    ],
+                    "moved": true,
+                    "differing_bytes": 32
+                  },
+                  {
+                    "name": "__DATA,__objc_selrefs",
+                    "kind": "section",
+                    "size": [
+                      22504,
+                      22504
+                    ],
+                    "moved": true,
+                    "differing_bytes": 5676
+                  },
+                  {
+                    "name": "__DATA,__objc_superrefs",
+                    "kind": "section",
+                    "size": [
+                      696,
+                      696
+                    ],
+                    "moved": true,
+                    "differing_bytes": 87
+                  },
+                  {
+                    "name": "__DATA,__s_async_hook",
+                    "kind": "section",
+                    "size": [
+                      416,
+                      416
+                    ],
+                    "moved": true,
+                    "differing_bytes": 3
+                  },
+                  {
+                    "name": "__DATA_CONST,__cfstring",
+                    "kind": "section",
+                    "size": [
+                      32992,
+                      32992
+                    ],
+                    "moved": true,
+                    "differing_bytes": 2052
+                  },
+                  {
+                    "name": "__DATA_CONST,__const",
+                    "kind": "section",
+                    "size": [
+                      84880,
+                      84880
+                    ],
+                    "moved": true,
+                    "differing_bytes": 2477
+                  },
+                  {
+                    "name": "__DATA_CONST,__got",
+                    "kind": "section",
+                    "size": [
+                      11648,
+                      11648
+                    ],
+                    "moved": true,
+                    "differing_bytes": 3
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_arraydata",
+                    "kind": "section",
+                    "size": [
+                      1184,
+                      1184
+                    ],
+                    "moved": true,
+                    "differing_bytes": 154
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_arrayobj",
+                    "kind": "section",
+                    "size": [
+                      288,
+                      288
+                    ],
+                    "moved": true,
+                    "differing_bytes": 12
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_catlist",
+                    "kind": "section",
+                    "size": [
+                      24,
+                      24
+                    ],
+                    "moved": true,
+                    "differing_bytes": 4
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_classlist",
+                    "kind": "section",
+                    "size": [
+                      2664,
+                      2664
+                    ],
+                    "moved": true,
+                    "differing_bytes": 433
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_dictobj",
+                    "kind": "section",
+                    "size": [
+                      40,
+                      40
+                    ],
+                    "moved": true,
+                    "differing_bytes": 2
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_intobj",
+                    "kind": "section",
+                    "size": [
+                      3312,
+                      3312
+                    ],
+                    "moved": true,
+                    "differing_bytes": 276
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_nlclslist",
+                    "kind": "section",
+                    "size": [
+                      32,
+                      32
+                    ],
+                    "moved": true,
+                    "differing_bytes": 4
+                  },
+                  {
+                    "name": "__DATA_CONST,__objc_protolist",
+                    "kind": "section",
+                    "size": [
+                      488,
+                      488
+                    ],
+                    "moved": true,
+                    "differing_bytes": 71
+                  },
+                  {
+                    "name": "__LINKEDIT:dyld_chained_fixups",
+                    "kind": "linkedit",
+                    "size": [
+                      58904,
+                      58904
+                    ],
+                    "moved": true,
+                    "differing_bytes": 3
+                  },
+                  {
+                    "name": "__LINKEDIT:dyld_exports_trie",
+                    "kind": "linkedit",
+                    "size": [
+                      7600,
+                      7600
+                    ],
+                    "moved": true,
+                    "differing_bytes": 282
+                  },
+                  {
+                    "name": "__LINKEDIT:function_starts",
+                    "kind": "linkedit",
+                    "size": [
+                      20984,
+                      20984
+                    ],
+                    "moved": true,
+                    "differing_bytes": 4
+                  },
+                  {
+                    "name": "__TEXT,__const",
+                    "kind": "section",
+                    "size": [
+                      54864,
+                      54864
+                    ],
+                    "moved": false,
+                    "differing_bytes": 3084,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__constg_swiftt",
+                    "kind": "section",
+                    "size": [
+                      33460,
+                      33460
+                    ],
+                    "moved": false,
+                    "differing_bytes": 835,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__cstring",
+                    "kind": "section",
+                    "size": [
+                      73230,
+                      74608
+                    ],
+                    "moved": false,
+                    "differing_bytes": 66145
+                  },
+                  {
+                    "name": "__TEXT,__eh_frame",
+                    "kind": "section",
+                    "size": [
+                      16360,
+                      16360
+                    ],
+                    "moved": true,
+                    "differing_bytes": 615
+                  },
+                  {
+                    "name": "__TEXT,__gcc_except_tab",
+                    "kind": "section",
+                    "size": [
+                      10976,
+                      10976
+                    ],
+                    "moved": true,
+                    "differing_bytes": 37
+                  },
+                  {
+                    "name": "__TEXT,__init_offsets",
+                    "kind": "section",
+                    "size": [
+                      12,
+                      12
+                    ],
+                    "moved": false,
+                    "differing_bytes": 3,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__objc_methlist",
+                    "kind": "section",
+                    "size": [
+                      39976,
+                      39976
+                    ],
+                    "moved": false,
+                    "differing_bytes": 6764,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__objc_stubs",
+                    "kind": "section",
+                    "size": [
+                      69440,
+                      69440
+                    ],
+                    "moved": false,
+                    "differing_bytes": 5602,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__stubs",
+                    "kind": "section",
+                    "size": [
+                      11232,
+                      11232
+                    ],
+                    "moved": true,
+                    "differing_bytes": 938
+                  },
+                  {
+                    "name": "__TEXT,__swift5_mpenum",
+                    "kind": "section",
+                    "size": [
+                      160,
+                      160
+                    ],
+                    "moved": true,
+                    "differing_bytes": 20
+                  },
+                  {
+                    "name": "__TEXT,__swift5_proto",
+                    "kind": "section",
+                    "size": [
+                      1976,
+                      1976
+                    ],
+                    "moved": true,
+                    "differing_bytes": 1001
+                  },
+                  {
+                    "name": "__TEXT,__swift5_protos",
+                    "kind": "section",
+                    "size": [
+                      36,
+                      36
+                    ],
+                    "moved": true,
+                    "differing_bytes": 18
+                  },
+                  {
+                    "name": "__TEXT,__swift5_typeref",
+                    "kind": "section",
+                    "size": [
+                      21873,
+                      21873
+                    ],
+                    "moved": false,
+                    "differing_bytes": 1952,
+                    "paths_only": false
+                  },
+                  {
+                    "name": "__TEXT,__swift5_types",
+                    "kind": "section",
+                    "size": [
+                      1928,
+                      1928
+                    ],
+                    "moved": true,
+                    "differing_bytes": 988
+                  },
+                  {
+                    "name": "__TEXT,__text",
+                    "kind": "section",
+                    "size": [
+                      2276016,
+                      2276008
+                    ],
+                    "moved": false,
+                    "differing_bytes": 1414295
+                  },
+                  {
+                    "name": "__TEXT,__unwind_info",
+                    "kind": "section",
+                    "size": [
+                      35320,
+                      35320
+                    ],
+                    "moved": true,
+                    "differing_bytes": 1780
+                  }
+                ],
+                "paths": [
+                  47,
+                  47
+                ],
+                "paths_differ": true,
+                "metadata_only": false,
+                "paths_only": false
+              }
+            ],
+            "paths_differ": true
+          },
+          "path": "Contents/MacOS/AltTab"
+        }
+      ],
+      "only_a": [],
+      "only_b": []
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "xcodebuild": {"workspace": "lulu.xcworkspace", "scheme": "LuLu"},
+  "toolchain": [{"command": "xcodebuild -version", "expect": "Build version 17F113"}],
+  "notes": "LuLu 4.6.0. The project is in LuLu/LuLu.xcodeproj, opened through lulu.xcworkspace. No workflow or script in the repository builds the release; DMG/createDMG.sh only packs it."
+}

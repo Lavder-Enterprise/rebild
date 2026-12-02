@@ -1,0 +1,5 @@
+{
+  "xcodebuild": {"scheme": "CotEditor-Sparkle"},
+  "toolchain": [{"command": "xcodebuild -version", "expect": "Build version 27B52"}],
+  "notes": "CotEditor 7.2.0, the version distributed outside the Mac App Store (with Sparkle). No workflow or script in the repository builds the release."
+}

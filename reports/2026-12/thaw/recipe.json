@@ -1,0 +1,132 @@
+{
+  "tool": "rebild",
+  "command": "recipe",
+  "source": "src/Thaw",
+  "recipe": {
+    "xcodebuild": {
+      "scheme": "Thaw"
+    },
+    "toolchain": [
+      {
+        "command": "xcodebuild -version",
+        "expect": "Build version 27B5028f"
+      }
+    ],
+    "notes": "Proposed by rebild from the Xcode schemes. Check it against how the release is really built."
+  },
+  "alternatives": [],
+  "findings": [
+    {
+      "kind": "external-step",
+      "text": "a build step runs in an action or workflow outside this repository: thaw-app/org-ci/actions/build",
+      "where": ".github/workflows/build-dmg.yml, .github/workflows/release.yml"
+    },
+    {
+      "kind": "external-step",
+      "text": "a build step runs in an action or workflow outside this repository: thaw-app/org-ci/actions/export-and-package",
+      "where": ".github/workflows/build-dmg.yml, .github/workflows/release.yml"
+    },
+    {
+      "kind": "external-step",
+      "text": "a build step runs in an action or workflow outside this repository: thaw-app/org-ci/actions/pr-build-command",
+      "where": ".github/workflows/pr-trigger.yml"
+    },
+    {
+      "kind": "secrets",
+      "text": "the release workflow uses secrets that are not about signing: LEGACY_APPCAST_TOKEN",
+      "where": ".github/workflows/release.yml"
+    },
+    {
+      "kind": "signing",
+      "text": "8 signing or notarization secrets are used; rebild does not need them, it removes signatures",
+      "where": ""
+    },
+    {
+      "kind": "toolchain",
+      "text": "CI does not pin an Xcode version: read the one that built a release from its Info.plist (rebild inspect)",
+      "where": ""
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abStamp Git SHA\u00bb reads git: a shallow clone or another history gives other values",
+      "where": "Thaw.xcodeproj"
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abStamp Git SHA\u00bb writes values into a plist",
+      "where": "Thaw.xcodeproj"
+    },
+    {
+      "kind": "build-script",
+      "text": "build phase \u00abSwiftLint\u00bb needs a tool that the repository may not pin",
+      "where": "Thaw.xcodeproj"
+    }
+  ],
+  "evidence": {
+    "schemes": [
+      {
+        "scheme": "MenuBarCaptureService",
+        "container": "Thaw.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "MenuBarCaptureService.xpc"
+        ],
+        "archives_app": false
+      },
+      {
+        "scheme": "MenuBarItemService",
+        "container": "Thaw.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "MenuBarItemService.xpc"
+        ],
+        "archives_app": false
+      },
+      {
+        "scheme": "Thaw",
+        "container": "Thaw.xcodeproj",
+        "archive_configuration": "Release",
+        "products": [
+          "Thaw.app"
+        ],
+        "archives_app": true
+      }
+    ],
+    "archive_commands": [],
+    "xcode_versions_in_ci": [
+      "26.6",
+      "latest"
+    ],
+    "runners": [
+      "macos-26",
+      "ubuntu-latest",
+      "ubuntu-slim",
+      "xcode-27"
+    ],
+    "files_read": [
+      ".github/workflows/assign-agentic-issues.yml",
+      ".github/workflows/attest-build-provenance.yml",
+      ".github/workflows/block-translation.yml",
+      ".github/workflows/build-dmg.yml",
+      ".github/workflows/ci.yml",
+      ".github/workflows/codeql.yml",
+      ".github/workflows/copilot-setup-steps.yml",
+      ".github/workflows/dependency-sca.yml",
+      ".github/workflows/fuzz.yml",
+      ".github/workflows/issue-triage.lock.yml",
+      ".github/workflows/pr-cache-cleanup.yml",
+      ".github/workflows/pr-metadata.yml",
+      ".github/workflows/pr-trigger.yml",
+      ".github/workflows/promote.yml",
+      ".github/workflows/release.yml",
+      ".github/workflows/remove.yml",
+      ".github/workflows/scorecard.yml",
+      ".github/workflows/stale.yml",
+      "scripts/generate-swiftlint-inputs.sh",
+      "scripts/release.sh",
+      "Scripts/generate-swiftlint-inputs.sh",
+      "Scripts/release.sh"
+    ]
+  },
+  "model": null
+}

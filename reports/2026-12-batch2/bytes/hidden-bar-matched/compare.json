@@ -1,0 +1,842 @@
+{
+  "tool": "rebild",
+  "command": "compare",
+  "labels": [
+    "release",
+    "rebuild"
+  ],
+  "a": {
+    "name": "Hidden Bar.app",
+    "bundle_id": "com.dwarvesv.minimalbar",
+    "version": "1.13.4",
+    "build": "25",
+    "minimum_os": "13.0",
+    "toolchain": {
+      "BuildMachineOSBuild": "26B131",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "26B118",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "27.2",
+      "DTSDKBuild": "26B118",
+      "DTSDKName": "macosx27.2",
+      "DTXcode": "2720",
+      "DTXcodeBuild": "27B52"
+    },
+    "notarization_ticket": true,
+    "signature": {
+      "signed": true,
+      "authority": [
+        "Developer ID Application: Dwarves Foundation Company Limited (W777S7V8TN)",
+        "Developer ID Certification Authority",
+        "Apple Root CA"
+      ],
+      "team": "W777S7V8TN",
+      "identifier": "com.dwarvesv.minimalbar",
+      "timestamp": "23 Nov 2026 at 04:32:10",
+      "flags": "runtime"
+    },
+    "built": "2026-11-23T03:31:49Z",
+    "gatekeeper": {
+      "codesign_verify": "valid",
+      "spctl": "accepted, source=Notarized Developer ID",
+      "stapler": "ticket valid"
+    },
+    "executable": "Contents/MacOS/Hidden Bar",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "cdhash": {
+      "x86_64": "d44b81697d6ff4989f9bd3d95e9721301f1b108c",
+      "arm64": "27796c72e3ab538c3ca24f85b4a0a27b620eb998"
+    },
+    "slices": [
+      {
+        "arch": "x86_64",
+        "uuid": "D7931F6B-6A95-3842-AF95-980E2BACE841",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "13.0",
+          "sdk": "27.2",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27106.1"
+            }
+          ]
+        },
+        "signed": true
+      },
+      {
+        "arch": "arm64",
+        "uuid": "1303579E-DB20-3729-AD7E-6E40B1F61518",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "13.0",
+          "sdk": "27.2",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27106.1"
+            }
+          ]
+        },
+        "signed": true
+      }
+    ],
+    "leaked_paths": {
+      "count": 0,
+      "roots": [],
+      "examples": []
+    },
+    "all_build_paths": [],
+    "nested_bundles": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "kind": "app"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "kind": "xpc"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "kind": "xpc"
+      }
+    ],
+    "macho_files": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/MacOS/Hidden Bar",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ],
+    "input": {
+      "path": "hidden/Hidden-Bar-v1.13.4-macos.zip",
+      "container": "zip"
+    }
+  },
+  "b": {
+    "name": "Hidden Bar.app",
+    "bundle_id": "com.dwarvesv.minimalbar",
+    "version": "1.13.4",
+    "build": "25",
+    "minimum_os": "13.0",
+    "toolchain": {
+      "BuildMachineOSBuild": "26B131",
+      "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+      "DTPlatformBuild": "26B118",
+      "DTPlatformName": "macosx",
+      "DTPlatformVersion": "27.2",
+      "DTSDKBuild": "26B118",
+      "DTSDKName": "macosx27.2",
+      "DTXcode": "2720",
+      "DTXcodeBuild": "27B52"
+    },
+    "notarization_ticket": false,
+    "signature": {
+      "signed": true,
+      "team": "not set",
+      "identifier": "com.dwarvesv.minimalbar",
+      "signature": "adhoc",
+      "flags": "adhoc,runtime"
+    },
+    "built": "2026-12-01T17:58:11Z",
+    "gatekeeper": {
+      "codesign_verify": "valid",
+      "spctl": "rejected",
+      "stapler": "no valid stapled ticket"
+    },
+    "executable": "Contents/MacOS/Hidden Bar",
+    "archs": [
+      "x86_64",
+      "arm64"
+    ],
+    "cdhash": {
+      "x86_64": "74a15898ab4f86f16a96f463ec464ff9be0defbc",
+      "arm64": "02d78ce2b320ce484853c88c7243638a5d73fb87"
+    },
+    "slices": [
+      {
+        "arch": "x86_64",
+        "uuid": "FF6F216C-B11A-32AF-AE99-18FCEC418AF4",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "13.0",
+          "sdk": "27.2",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27106.1"
+            }
+          ]
+        },
+        "signed": true
+      },
+      {
+        "arch": "arm64",
+        "uuid": "05F09195-C4E4-38C2-9D82-0D649BA9BB20",
+        "build_version": {
+          "platform": "macOS",
+          "minos": "13.0",
+          "sdk": "27.2",
+          "tools": [
+            {
+              "tool": "ld",
+              "version": "27106.1"
+            }
+          ]
+        },
+        "signed": true
+      }
+    ],
+    "leaked_paths": {
+      "count": 0,
+      "roots": [],
+      "examples": []
+    },
+    "all_build_paths": [],
+    "nested_bundles": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework",
+        "kind": "framework"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+        "kind": "app"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+        "kind": "xpc"
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+        "kind": "xpc"
+      }
+    ],
+    "macho_files": [
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "path": "Contents/MacOS/Hidden Bar",
+        "kind": "mach-o",
+        "archs": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ],
+    "input": {
+      "path": "rebuild/Hidden Bar.app",
+      "container": "app"
+    }
+  },
+  "normalization": {
+    "release": {
+      "signatures_removed": 6,
+      "files_removed": [
+        "Contents/CodeResources",
+        "Contents/_CodeSignature/",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/_CodeSignature/",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/_CodeSignature/",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/_CodeSignature/",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/_CodeSignature/"
+      ],
+      "linkedit_vmsize_normalized": 12,
+      "universal_headers_normalized": 0,
+      "failures": []
+    },
+    "rebuild": {
+      "signatures_removed": 6,
+      "files_removed": [
+        "Contents/_CodeSignature/",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/_CodeSignature/",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/_CodeSignature/",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/_CodeSignature/",
+        "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/_CodeSignature/"
+      ],
+      "linkedit_vmsize_normalized": 8,
+      "universal_headers_normalized": 0,
+      "failures": []
+    }
+  },
+  "verdict": "equivalent",
+  "causes": [
+    {
+      "id": "macho-metadata",
+      "text": "Mach-O files that differ only in UUID or build version load commands",
+      "evidence": [
+        "Contents/MacOS/Hidden Bar"
+      ]
+    },
+    {
+      "id": "generated",
+      "text": "Files that are the same once values generated at build time are masked (storyboard UUIDs, nib table order, asset rendition names)",
+      "evidence": [
+        "Contents/Resources/Base.lproj/Main.storyboardc/MainMenu.nib"
+      ]
+    }
+  ],
+  "signed_pages": {
+    "release": {
+      "slices": 12,
+      "header_pages": 14,
+      "header_pages_matching": 0,
+      "other_pages": 663,
+      "other_pages_matching": 663,
+      "files": 6,
+      "per_slice": [
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 20,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 19,
+          "other_pages_matching": 19,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 82,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 81,
+          "other_pages_matching": 81,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 28,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 27,
+          "other_pages_matching": 27,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 112,
+          "header_pages": 2,
+          "header_pages_matching": 0,
+          "other_pages": 110,
+          "other_pages_matching": 110,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 9,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 8,
+          "other_pages_matching": 8,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 33,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 32,
+          "other_pages_matching": 32,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 5,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 4,
+          "other_pages_matching": 4,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 12,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 11,
+          "other_pages_matching": 11,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 6,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 5,
+          "other_pages_matching": 5,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 16,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 15,
+          "other_pages_matching": 15,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 67,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 66,
+          "other_pages_matching": 66,
+          "first_mismatch": null,
+          "path": "Contents/MacOS/Hidden Bar",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 287,
+          "header_pages": 2,
+          "header_pages_matching": 0,
+          "other_pages": 285,
+          "other_pages_matching": 285,
+          "first_mismatch": null,
+          "path": "Contents/MacOS/Hidden Bar",
+          "arch": "x86_64"
+        }
+      ]
+    },
+    "rebuild": {
+      "slices": 12,
+      "header_pages": 14,
+      "header_pages_matching": 0,
+      "other_pages": 663,
+      "other_pages_matching": 663,
+      "files": 6,
+      "per_slice": [
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 20,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 19,
+          "other_pages_matching": 19,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 82,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 81,
+          "other_pages_matching": 81,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 28,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 27,
+          "other_pages_matching": 27,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 112,
+          "header_pages": 2,
+          "header_pages_matching": 0,
+          "other_pages": 110,
+          "other_pages_matching": 110,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Sparkle",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 9,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 8,
+          "other_pages_matching": 8,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 33,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 32,
+          "other_pages_matching": 32,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app/Contents/MacOS/Updater",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 5,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 4,
+          "other_pages_matching": 4,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 12,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 11,
+          "other_pages_matching": 11,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc/Contents/MacOS/Downloader",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 6,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 5,
+          "other_pages_matching": 5,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 16,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 15,
+          "other_pages_matching": 15,
+          "first_mismatch": null,
+          "path": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc/Contents/MacOS/Installer",
+          "arch": "x86_64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 16384,
+          "pages": 67,
+          "header_pages": 1,
+          "header_pages_matching": 0,
+          "other_pages": 66,
+          "other_pages_matching": 66,
+          "first_mismatch": null,
+          "path": "Contents/MacOS/Hidden Bar",
+          "arch": "arm64"
+        },
+        {
+          "hash": "sha256",
+          "page_size": 4096,
+          "pages": 287,
+          "header_pages": 2,
+          "header_pages_matching": 0,
+          "other_pages": 285,
+          "other_pages_matching": 285,
+          "first_mismatch": null,
+          "path": "Contents/MacOS/Hidden Bar",
+          "arch": "x86_64"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "files": 87,
+    "identical": 85,
+    "different": 2,
+    "only_a": 0,
+    "only_b": 0,
+    "macho_files": 6,
+    "macho_different": 1,
+    "by_category": {
+      "generated": 1,
+      "metadata": 1
+    },
+    "macho_bytes": {
+      "slices_compared": 2,
+      "slices_of_another_size": 0,
+      "total": 32,
+      "uuid": 32,
+      "build-version": 0,
+      "build-path": 0,
+      "other": 0
+    },
+    "other_files_by_category": {
+      "generated": 1
+    }
+  },
+  "components": [
+    {
+      "component": "(app)",
+      "files": 32,
+      "different": 2,
+      "only_a": 0,
+      "only_b": 0,
+      "verdict": "equivalent"
+    },
+    {
+      "component": "Contents/Frameworks/Sparkle.framework",
+      "files": 48,
+      "different": 0,
+      "only_a": 0,
+      "only_b": 0,
+      "verdict": "identical"
+    },
+    {
+      "component": "Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app",
+      "files": 3,
+      "different": 0,
+      "only_a": 0,
+      "only_b": 0,
+      "verdict": "identical"
+    },
+    {
+      "component": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc",
+      "files": 2,
+      "different": 0,
+      "only_a": 0,
+      "only_b": 0,
+      "verdict": "identical"
+    },
+    {
+      "component": "Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc",
+      "files": 2,
+      "different": 0,
+      "only_a": 0,
+      "only_b": 0,
+      "verdict": "identical"
+    }
+  ],
+  "files": [
+    {
+      "kind": "mach-o",
+      "category": "metadata",
+      "details": {
+        "archs": [
+          [
+            "x86_64",
+            "arm64"
+          ],
+          [
+            "x86_64",
+            "arm64"
+          ]
+        ],
+        "slices": [
+          {
+            "arch": "x86_64",
+            "identical": false,
+            "size": [
+              1173560,
+              1173560
+            ],
+            "uuid": [
+              "D7931F6B-6A95-3842-AF95-980E2BACE841",
+              "FF6F216C-B11A-32AF-AE99-18FCEC418AF4"
+            ],
+            "bytes": {
+              "total": 16,
+              "uuid": 16,
+              "build-version": 0,
+              "build-path": 0,
+              "other": 0
+            },
+            "load_commands": [
+              {
+                "command": "LC_UUID"
+              }
+            ],
+            "regions_changed": 0,
+            "regions": [],
+            "paths": [
+              0,
+              0
+            ],
+            "paths_differ": false,
+            "metadata_only": true,
+            "paths_only": false
+          },
+          {
+            "arch": "arm64",
+            "identical": false,
+            "size": [
+              1086704,
+              1086704
+            ],
+            "uuid": [
+              "1303579E-DB20-3729-AD7E-6E40B1F61518",
+              "05F09195-C4E4-38C2-9D82-0D649BA9BB20"
+            ],
+            "bytes": {
+              "total": 16,
+              "uuid": 16,
+              "build-version": 0,
+              "build-path": 0,
+              "other": 0
+            },
+            "load_commands": [
+              {
+                "command": "LC_UUID"
+              }
+            ],
+            "regions_changed": 0,
+            "regions": [],
+            "paths": [
+              0,
+              0
+            ],
+            "paths_differ": false,
+            "metadata_only": true,
+            "paths_only": false
+          }
+        ],
+        "paths_differ": false
+      },
+      "path": "Contents/MacOS/Hidden Bar"
+    },
+    {
+      "kind": "nib",
+      "category": "generated",
+      "details": {
+        "same_graph": false,
+        "same_after_masking_uuids": true,
+        "note": "same objects, values and references once UUIDs are masked; ibtool wrote the connection and object tables in a different order"
+      },
+      "path": "Contents/Resources/Base.lproj/Main.storyboardc/MainMenu.nib"
+    }
+  ],
+  "only_a": [],
+  "only_b": []
+}

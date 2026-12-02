@@ -1,0 +1,1050 @@
+{
+  "name": "Secretive.app",
+  "bundle_id": "com.maxgoedjen.Secretive.Host",
+  "version": "4.0.0",
+  "build": "1.35554366823",
+  "minimum_os": "15.0",
+  "toolchain": {
+    "BuildMachineOSBuild": "26A5406e",
+    "DTCompiler": "com.apple.compilers.llvm.clang.1_0",
+    "DTPlatformBuild": "26A425",
+    "DTPlatformName": "macosx",
+    "DTPlatformVersion": "27.0",
+    "DTSDKBuild": "26A425",
+    "DTSDKName": "macosx27.0",
+    "DTXcode": "2700",
+    "DTXcodeBuild": "27A266a"
+  },
+  "notarization_ticket": false,
+  "signature": {
+    "signed": true,
+    "authority": [
+      "Developer ID Application: Max Goedjen (Z72PRUAWF6)",
+      "Developer ID Certification Authority",
+      "Apple Root CA"
+    ],
+    "team": "Z72PRUAWF6",
+    "identifier": "com.maxgoedjen.Secretive.Host",
+    "timestamp": "21 Sep 2026 at 04:32:20",
+    "flags": "runtime"
+  },
+  "built": "2026-09-21T01:32:22Z",
+  "gatekeeper": {
+    "codesign_verify": "valid",
+    "spctl": "accepted, source=Notarized Developer ID",
+    "stapler": "no valid stapled ticket"
+  },
+  "executable": "Contents/MacOS/Secretive",
+  "archs": [
+    "x86_64",
+    "arm64",
+    "arm64e"
+  ],
+  "cdhash": {
+    "x86_64": "b2e8cbd40264ea0f30c7fec322ff1e97fc3abb18",
+    "arm64": "5ba0482a16dd2d32dba9f66a538f0042468062cf",
+    "arm64e": "c891915d27e56d1a04bc67655bbc07f05be72ac3"
+  },
+  "slices": [
+    {
+      "arch": "x86_64",
+      "uuid": "02818228-84EA-36F6-8D33-62C170C30542",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "15.0",
+        "sdk": "27.0",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "27037.1"
+          }
+        ]
+      },
+      "signed": true
+    },
+    {
+      "arch": "arm64",
+      "uuid": "09338666-300C-3D8A-BFDC-3E5739C17035",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "15.0",
+        "sdk": "27.0",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "27037.1"
+          }
+        ]
+      },
+      "signed": true
+    },
+    {
+      "arch": "arm64e",
+      "uuid": "5F82A1EF-D837-3517-A00A-1364C502A640",
+      "build_version": {
+        "platform": "macOS",
+        "minos": "15.0",
+        "sdk": "27.0",
+        "tools": [
+          {
+            "tool": "ld",
+            "version": "27037.1"
+          }
+        ]
+      },
+      "signed": true
+    }
+  ],
+  "leaked_paths": {
+    "count": 284,
+    "roots": [
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/"
+    ],
+    "examples": [
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/DerivedSources/",
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/Objects-normal/arm64/AboutView.o",
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/Objects-normal/arm64/AgentStatusChecker.o",
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/Objects-normal/arm64/AgentStatusView.o",
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/Objects-normal/arm64/App.o",
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/Objects-normal/arm64/ApplicationDirectoryController.o",
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/Objects-normal/arm64/BoxBackgroundStyle.o",
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/Objects-normal/arm64/CertificateDetailView.o",
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/Objects-normal/arm64/CertificateListItemView.o",
+      "/Users/runner/Library/Developer/Xcode/DerivedData/Secretive-bhwmgvowsfypcafuddduluirnnum/Build/Intermediates.noindex/ArchiveIntermediates/Secretive/IntermediateBuildFilesPath/Secretive.build/Release/Secretive.build/Objects-normal/arm64/ConfigurationItemView.o"
+    ]
+  },
+  "all_build_paths": [],
+  "nested_bundles": [
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app",
+      "kind": "app"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_Brief.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_Common.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_Formatters.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SecretAgentKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SecureEnclaveSecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SharedXPCServices.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SmartCardSecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_Common.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SecretAgentKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_Brief.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_Brief.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_CertificateKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_Common.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_Formatters.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_SecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_SecureEnclaveSecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_SettingsKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_SharedXPCServices.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/Resources/SecretivePackages_SmartCardSecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretAgentInputParser.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveCertificateParser.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveUpdater.xpc",
+      "kind": "xpc"
+    },
+    {
+      "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_Common.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SecretAgentKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_Brief.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+      "kind": "bundle"
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+      "kind": "bundle"
+    }
+  ],
+  "macho_files": [
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/MacOS/SecretAgent",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64",
+        "arm64e"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/MacOS/SecretAgentHostsfileReader",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64",
+        "arm64e"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/MacOS/SecretAgentInputParser",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64",
+        "arm64e"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/MacOS/SecretiveCertificateParser",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64",
+        "arm64e"
+      ]
+    },
+    {
+      "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/MacOS/SecretiveUpdater",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64",
+        "arm64e"
+      ]
+    },
+    {
+      "path": "Contents/MacOS/Secretive",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64",
+        "arm64e"
+      ]
+    },
+    {
+      "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/MacOS/SecretAgentInputParser",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64",
+        "arm64e"
+      ]
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/MacOS/SecretiveCertificateParser",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64",
+        "arm64e"
+      ]
+    },
+    {
+      "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/MacOS/SecretiveUpdater",
+      "kind": "mach-o",
+      "archs": [
+        "x86_64",
+        "arm64",
+        "arm64e"
+      ]
+    }
+  ],
+  "input": {
+    "path": "secretive/Secretive.zip",
+    "container": "zip",
+    "sha256": "877517e212938ffb7048bc7b6811e992194ba4b3eaa4dae36405b6303d1ac1fa",
+    "size": 22831028
+  },
+  "profile": {
+    "name": "Secretive.app",
+    "bundle_id": "com.maxgoedjen.Secretive.Host",
+    "version": "4.0.0",
+    "build": "1.35554366823",
+    "minimum_os": "15.0",
+    "signature": {
+      "signed": true,
+      "team": "Z72PRUAWF6",
+      "authority": "Developer ID Application: Max Goedjen (Z72PRUAWF6)",
+      "flags": "runtime",
+      "notarization_ticket": false,
+      "gatekeeper": {
+        "codesign_verify": "valid",
+        "spctl": "accepted, source=Notarized Developer ID",
+        "stapler": "no valid stapled ticket"
+      }
+    },
+    "entitlements": {
+      "Contents/Library/LoginItems/SecretAgent.app/Contents/MacOS/SecretAgent": {
+        "com.apple.application-identifier": "Z72PRUAWF6.com.maxgoedjen.Secretive.SecretAgent",
+        "com.apple.developer.team-identifier": "Z72PRUAWF6",
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.enable-pure-data": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2",
+        "com.apple.security.smartcard": true,
+        "keychain-access-groups": [
+          "Z72PRUAWF6.com.maxgoedjen.Secretive"
+        ]
+      },
+      "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/MacOS/SecretAgentHostsfileReader": {
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.enable-pure-data": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2"
+      },
+      "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/MacOS/SecretAgentInputParser": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.enable-pure-data": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2"
+      },
+      "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/MacOS/SecretiveCertificateParser": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.enable-pure-data": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2"
+      },
+      "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/MacOS/SecretiveUpdater": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.enable-pure-data": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2",
+        "com.apple.security.network.client": true
+      },
+      "Contents/MacOS/Secretive": {
+        "com.apple.application-identifier": "Z72PRUAWF6.com.maxgoedjen.Secretive.Host",
+        "com.apple.developer.team-identifier": "Z72PRUAWF6",
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.enable-pure-data": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2",
+        "com.apple.security.smartcard": true,
+        "keychain-access-groups": [
+          "Z72PRUAWF6.com.maxgoedjen.Secretive"
+        ]
+      },
+      "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/MacOS/SecretAgentInputParser": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.enable-pure-data": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2"
+      },
+      "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/MacOS/SecretiveCertificateParser": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.enable-pure-data": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2"
+      },
+      "Contents/XPCServices/SecretiveUpdater.xpc/Contents/MacOS/SecretiveUpdater": {
+        "com.apple.security.app-sandbox": true,
+        "com.apple.security.hardened-process": true,
+        "com.apple.security.hardened-process.checked-allocations": true,
+        "com.apple.security.hardened-process.checked-allocations.enable-pure-data": true,
+        "com.apple.security.hardened-process.checked-allocations.no-tagged-receive": true,
+        "com.apple.security.hardened-process.dyld-ro": true,
+        "com.apple.security.hardened-process.enhanced-security-version-string": "2",
+        "com.apple.security.hardened-process.hardened-heap": true,
+        "com.apple.security.hardened-process.platform-restrictions-string": "2",
+        "com.apple.security.network.client": true
+      }
+    },
+    "usage_descriptions": {},
+    "url_schemes": [],
+    "transport_security": {
+      "allows_arbitrary_loads": false,
+      "exception_domains": []
+    },
+    "update_feed": null,
+    "helpers": {
+      "launch_agents": [],
+      "launch_daemons": [],
+      "login_items": [
+        "SecretAgent.app"
+      ],
+      "privileged_helpers": [],
+      "system_extensions": [],
+      "app_extensions": [],
+      "xpc_services": [
+        "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc",
+        "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc",
+        "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc",
+        "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc",
+        "Contents/XPCServices/SecretAgentInputParser.xpc",
+        "Contents/XPCServices/SecretiveCertificateParser.xpc",
+        "Contents/XPCServices/SecretiveUpdater.xpc"
+      ],
+      "background_only": false
+    },
+    "components": [
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app",
+        "kind": "app",
+        "identifier": "com.maxgoedjen.Secretive.SecretAgent",
+        "version": "4.0.0"
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_Brief.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Brief.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.CertificateKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_Common.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Common.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_Formatters.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Formatters.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SSHProtocolKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SecretAgentKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretAgentKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SecureEnclaveSecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecureEnclaveSecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SharedXPCServices.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SharedXPCServices.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/Resources/SecretivePackages_SmartCardSecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SmartCardSecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc",
+        "kind": "xpc",
+        "identifier": "com.maxgoedjen.Secretive.SecretAgentHostsfileReader",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc",
+        "kind": "xpc",
+        "identifier": "com.maxgoedjen.Secretive.SecretAgentInputParser",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc",
+        "kind": "xpc",
+        "identifier": "com.maxgoedjen.Secretive.SecretiveCertificateParser",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc",
+        "kind": "xpc",
+        "identifier": "com.maxgoedjen.Secretive.SecretiveUpdater",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.CertificateKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Formatters.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SSHProtocolKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentHostsfileReader.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.CertificateKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_Common.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Common.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Formatters.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SSHProtocolKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SecretAgentKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretAgentKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.CertificateKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Formatters.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SSHProtocolKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_Brief.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Brief.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.CertificateKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Formatters.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SSHProtocolKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Library/LoginItems/SecretAgent.app/Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_Brief.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Brief.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_CertificateKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.CertificateKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_Common.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Common.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_Formatters.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Formatters.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SSHProtocolKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_SecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_SecureEnclaveSecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecureEnclaveSecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_SettingsKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SettingsKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_SharedXPCServices.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SharedXPCServices.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/Resources/SecretivePackages_SmartCardSecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SmartCardSecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretAgentInputParser.xpc",
+        "kind": "xpc",
+        "identifier": "com.maxgoedjen.Secretive.SecretAgentInputParser",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveCertificateParser.xpc",
+        "kind": "xpc",
+        "identifier": "com.maxgoedjen.Secretive.SecretiveCertificateParser",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveUpdater.xpc",
+        "kind": "xpc",
+        "identifier": "com.maxgoedjen.Secretive.SecretiveUpdater",
+        "version": "1.0"
+      },
+      {
+        "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.CertificateKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_Common.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Common.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Formatters.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SSHProtocolKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SecretAgentKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretAgentKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretAgentInputParser.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.CertificateKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Formatters.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SSHProtocolKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveCertificateParser.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_Brief.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Brief.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_CertificateKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.CertificateKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_Formatters.bundle",
+        "kind": "bundle",
+        "identifier": "packages.Formatters.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_SSHProtocolKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SSHProtocolKit.resources",
+        "version": null
+      },
+      {
+        "path": "Contents/XPCServices/SecretiveUpdater.xpc/Contents/Resources/SecretivePackages_SecretKit.bundle",
+        "kind": "bundle",
+        "identifier": "packages.SecretKit.resources",
+        "version": null
+      }
+    ],
+    "linked": {
+      "system_frameworks": [
+        "AppKit",
+        "CoreFoundation",
+        "CoreTransferable",
+        "CryptoKit",
+        "CryptoTokenKit",
+        "Foundation",
+        "LocalAuthentication",
+        "Security",
+        "ServiceManagement",
+        "SwiftUI",
+        "UserNotifications"
+      ],
+      "private_frameworks": [],
+      "system_libraries": [
+        "libSystem.B.dylib",
+        "libobjc.A.dylib",
+        "swift/libswiftCore.dylib",
+        "swift/libswiftCoreAudio.dylib",
+        "swift/libswiftCoreFoundation.dylib",
+        "swift/libswiftCoreImage.dylib",
+        "swift/libswiftDispatch.dylib",
+        "swift/libswiftIOKit.dylib",
+        "swift/libswiftMetal.dylib",
+        "swift/libswiftOSLog.dylib",
+        "swift/libswiftObjectiveC.dylib",
+        "swift/libswiftObservation.dylib",
+        "swift/libswiftQuartzCore.dylib",
+        "swift/libswiftSpatial.dylib",
+        "swift/libswiftUniformTypeIdentifiers.dylib",
+        "swift/libswiftXPC.dylib",
+        "swift/libswift_Builtin_float.dylib",
+        "swift/libswift_Concurrency.dylib",
+        "swift/libswift_StringProcessing.dylib",
+        "swift/libswiftos.dylib",
+        "swift/libswiftsimd.dylib"
+      ],
+      "embedded": []
+    },
+    "hosts": {
+      "api.github.com": 2,
+      "certs.apple.com": 11,
+      "git-scm.com": 1,
+      "github.com": 6,
+      "man.openbsd.org": 1,
+      "www.yubico.com": 1
+    },
+    "ai": {
+      "models": [],
+      "tokenizers": [],
+      "frameworks": [],
+      "libraries": [],
+      "services": {}
+    },
+    "files": {
+      "count": 1775,
+      "bytes": 103978903,
+      "not_scanned_for_strings": 0
+    }
+  }
+}
