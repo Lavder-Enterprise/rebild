@@ -107,7 +107,7 @@ class Tmp(unittest.TestCase):
 
 class PureFunctions(unittest.TestCase):
     def test_reports_hide_private_paths(self):
-        home = str(Path.home())
+        home = "/Users/tester"  # a made-up home, so the test does not depend on the machine
         data = {
             "input": {"path": home + "/Work Folder/lab/downloads/Demo/Demo 1.0.zip"},
             "log": home + "/Work Folder/lab/runs/demo/rebuild/xcodebuild.log",
@@ -115,7 +115,7 @@ class PureFunctions(unittest.TestCase):
             "line": "| Input | " + home + "/a/b/c/Demo.dmg | " + home + "/a/b/rebuild/Demo.app |",
             "bare": home,
         }
-        out = report_module.redact(data)
+        out = report_module.redact(data, home=home)
         text = json.dumps(out)
         self.assertNotIn(home, text)
         self.assertNotIn("Work Folder", text)
@@ -124,6 +124,8 @@ class PureFunctions(unittest.TestCase):
         self.assertEqual(out["log"], "rebuild/xcodebuild.log")
         self.assertEqual(out["roots"], ["/Users/[user]/Projects/demo/Kit/", "/Users/runner/work/demo/demo/", "/Users/Shared/x/"])
         self.assertEqual(out["line"], "| Input | c/Demo.dmg | rebuild/Demo.app |")
+        # With the real home of a CI runner, its own paths are shortened too.
+        self.assertEqual(report_module.redact_text("/Users/runner/work/x/y/z.zip", home="/Users/runner"), "y/z.zip")
 
     def test_component_of(self):
         self.assertEqual(compare.component_of("Contents/MacOS/App"), "")

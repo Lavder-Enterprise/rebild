@@ -340,33 +340,42 @@ def twice_md(r: dict) -> List[str]:
 
 
 _HOME = str(Path.home())
-# One path under the home folder: components may hold spaces, never these delimiters.
-_HOME_PATH = re.compile(re.escape(_HOME) + r"(?:/[^/\n|`\x22\x27()<>\\]+)+") if _HOME not in ("/", "") else None
 # User names in the build paths that a release embeds. CI accounts and shared folders are not personal.
 _OTHER_USER = re.compile(r"/Users/(?!runner/|Shared/|\[user\]/)[^/\s\x22\x27|`\\]+/")
+_HOME_PATTERNS: dict = {}
 
 
-def redact_text(text: str) -> str:
+def _home_pattern(home: str):
+    """One path under the home folder: components may hold spaces, never these delimiters."""
+    if home in ("/", ""):
+        return None
+    if home not in _HOME_PATTERNS:
+        _HOME_PATTERNS[home] = re.compile(re.escape(home) + r"(?:/[^/\n|`\x22\x27()<>\\]+)+")
+    return _HOME_PATTERNS[home]
+
+
+def redact_text(text: str, home: str = _HOME) -> str:
     """Keep private paths out of a report.
 
     A path under the home folder of whoever runs rebild is cut to its last two components
     (`src/Rectangle`, `rebuild/Rectangle.app`): folder names say where and how someone
     works. The user name inside a build path found in a release becomes `[user]`.
     """
-    if _HOME_PATH is not None:
-        text = _HOME_PATH.sub(lambda m: "/".join(m.group(0)[len(_HOME):].strip("/").split("/")[-2:]), text)
-        text = text.replace(_HOME, "~")
+    pattern = _home_pattern(home)
+    if pattern is not None:
+        text = pattern.sub(lambda m: "/".join(m.group(0)[len(home):].strip("/").split("/")[-2:]), text)
+        text = text.replace(home, "~")
     return _OTHER_USER.sub("/Users/[user]/", text)
 
 
-def redact(obj):
+def redact(obj, home: str = _HOME):
     """Apply redact_text to every string of a report."""
     if isinstance(obj, str):
-        return redact_text(obj)
+        return redact_text(obj, home)
     if isinstance(obj, dict):
-        return {redact(k) if isinstance(k, str) else k: redact(v) for k, v in obj.items()}
+        return {redact(k, home) if isinstance(k, str) else k: redact(v, home) for k, v in obj.items()}
     if isinstance(obj, (list, tuple)):
-        return [redact(v) for v in obj]
+        return [redact(v, home) for v in obj]
     return obj
 
 
